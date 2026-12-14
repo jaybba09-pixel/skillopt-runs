@@ -83,17 +83,25 @@ jobs:
           sed -i "s#/home/hatch/workspace#$GITHUB_WORKSPACE#g" "${{ inputs.tasks_file }}"
           python akee-bridge/route-proxy.py >> akee-bridge/route-proxy.log 2>&1 &
           for i in 1 2 3 4 5; do curl -s -m 2 http://127.0.0.1:18910/v1/models >/dev/null 2>&1 && break; sleep 2; done
+          # Fail fast if the proxy never came up (2026-12-14: proxy died on a
+          # missing env var and the runner silently scored 0.000 for 25 min).
+          curl -s -m 2 http://127.0.0.1:18910/v1/models >/dev/null 2>&1 || { echo "route-proxy did not come up:"; cat akee-bridge/route-proxy.log; exit 1; }
           SKILLOPT_SLEEP_WORKERS=1 SKILLOPT_GATE_REGRESSION_GAIN=0.10 \
             python -m skillopt_sleep run --project "$GITHUB_WORKSPACE" --backend azure_openai \
             --tasks-file "${{ inputs.tasks_file }}" --max-tasks 16 --progress \
             | tee "akee-bridge/queue-${{ inputs.run_name }}.log"
           test ${PIPESTATUS[0]} -eq 0
+      - name: Collect staging report
+        if: always()
+        run: |
+          mkdir -p akee-bridge/staging-report
+          cp -r ~/.skillopt-sleep/staging/* akee-bridge/staging-report/ 2>/dev/null || echo "no staging dir to copy"
       - name: Upload staging report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: staging-${{ inputs.run_name }}
           path: |
-            ~/.skillopt-sleep/staging/
+            akee-bridge/staging-report/
             akee-bridge/queue-${{ inputs.run_name }}.log
             akee-bridge/route-proxy.log

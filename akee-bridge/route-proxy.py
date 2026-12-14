@@ -203,7 +203,12 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    if not NVIDIA_KEYS or not os.environ.get("ROUTE_PROXY_FREELLM_KEY"):
+    # FREELLM_KEY is only needed for auto:* routing (line ~180); it must not
+    # block startup for meta:* (OpenRouter) / optimizer (NVIDIA) runs, which
+    # never touch FreeLLMAPI. Fixed 2026-12-14: the gate killed the proxy on
+    # GitHub Actions (no FreeLLMAPI there) and the runner scored 0.000
+    # against a dead proxy for 25 min.
+    if not NVIDIA_KEYS:
         sys.exit("route-proxy: missing key env vars")
     print(f"[route-proxy] starting with {len(NVIDIA_KEYS)} nvidia key(s), round-robin", flush=True)
     ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
