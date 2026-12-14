@@ -101,6 +101,11 @@ def _next_key_index():
 
 
 def _call(url, key, raw):
+    if not key.isascii():
+        print("[route-proxy] key error: non-ASCII characters in key (paste corruption?)", flush=True)
+        body = json.dumps({"error": {"message": "proxy key error: key contains non-ASCII characters — re-enter the key cleanly, no extra formatting",
+                                      "type": "proxy_error"}}).encode()
+        return 502, body
     req = urllib.request.Request(
         url, data=raw, method="POST",
         headers={"Content-Type": "application/json",
