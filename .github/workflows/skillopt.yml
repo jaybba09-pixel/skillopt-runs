@@ -21,6 +21,11 @@ on:
         description: "Budget per run"
         required: false
         default: "1000000"
+      probe_only:
+        description: "Probe keys only: start proxy, test Kimi + Ember with tiny calls, no SkillOpt run"
+        required: false
+        default: false
+        type: boolean
 jobs:
   skillopt:
     runs-on: ubuntu-latest
@@ -71,6 +76,7 @@ jobs:
         env:
           MAX_TOKENS: ${{ inputs.max_tokens }}
       - name: Run SkillOpt (proxy + runner)
+        if: ${{ !inputs.probe_only }}
         env:
           ROUTE_PROXY_NVIDIA_KEYS: ${{ secrets.NVIDIA_KEYS }}
           ROUTE_PROXY_OPENROUTER_KEYS: ${{ secrets.OPENROUTER_KEYS }}
@@ -91,13 +97,34 @@ jobs:
             --tasks-file "${{ inputs.tasks_file }}" --max-tasks 16 --progress \
             | tee "akee-bridge/queue-${{ inputs.run_name }}.log"
           test ${PIPESTATUS[0]} -eq 0
+      - name: Probe keys (no SkillOpt run)
+        if: ${{ inputs.probe_only }}
+        env:
+          ROUTE_PROXY_NVIDIA_KEYS: ${{ secrets.NVIDIA_KEYS }}
+          ROUTE_PROXY_OPENROUTER_KEYS: ${{ secrets.OPENROUTER_KEYS }}
+          ROUTE_PROXY_OPENCODE_KEY: ${{ secrets.OPENCODE_KEY }}
+          ROUTE_PROXY_CACHE: "0"
+        run: |
+          python akee-bridge/route-proxy.py >> akee-bridge/route-proxy.log 2>&1 &
+          for i in 1 2 3 4 5; do curl -s -m 2 http://127.0.0.1:18910/v1/models >/dev/null 2>&1 && break; sleep 2; done
+          curl -s -m 2 http://127.0.0.1:18910/v1/models >/dev/null 2>&1 || { echo "PROXY_DOWN"; cat akee-bridge/route-proxy.log; exit 1; }
+          echo "PROBE_KIMI_START"
+          KIMI_CODE=$(curl -s -o /tmp/kimi.out -w '%{http_code}' -m 40 -X POST http://127.0.0.1:18910/v1/chat/completions -H 'Content-Type: application/json' -d '{"model":"moonshotai/kimi-k3.1-pro","messages":[{"role":"user","content":"say 5"}],"max_tokens":5}')
+          echo "KIMI_HTTP=$KIMI_CODE"
+          head -c 150 /tmp/kimi.out; echo
+          echo "PROBE_EMBER_START"
+          EMBER_CODE=$(curl -s -o /tmp/ember.out -w '%{http_code}' -m 40 -X POST http://127.0.0.1:18910/v1/chat/completions -H 'Content-Type: application/json' -d '{"model":"meta/muse-ember-1.1:free","messages":[{"role":"user","content":"say 5"}],"max_tokens":5}')
+          echo "EMBER_HTTP=$EMBER_CODE"
+          head -c 150 /tmp/ember.out; echo
+          echo "PROXY_LOG:"
+          cat akee-bridge/route-proxy.log
       - name: Collect staging report
-        if: always()
+        if: ${{ always() && !inputs.probe_only }}
         run: |
           mkdir -p akee-bridge/staging-report
           cp -r ~/.skillopt-sleep/staging/* akee-bridge/staging-report/ 2>/dev/null || echo "no staging dir to copy"
       - name: Upload staging report
-        if: always()
+        if: ${{ always() && !inputs.probe_only }}
         uses: actions/upload-artifact@v4
         with:
           name: staging-${{ inputs.run_name }}
