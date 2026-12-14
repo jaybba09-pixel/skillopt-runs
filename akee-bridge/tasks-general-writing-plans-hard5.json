@@ -1,0 +1,714 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-writing-plans draft tasks; experimental only; private side chats excluded)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-writing-plans/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard5-wp1",
+   "project": "/home/hatch/workspace",
+   "intent": "BGMI newbie se good TDM player ka plan guidance ke saath, improvement na dikhe to backup plan",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp2",
+   "project": "/home/hatch/workspace",
+   "intent": "7 din AI content plan trending topics aur audience building strategy ke saath",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp3",
+   "project": "/home/hatch/workspace",
+   "intent": "Bilkul newbie ke liye content creation ka effective strategic adaptive plan zero experience se",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp4",
+   "project": "/home/hatch/workspace",
+   "intent": "15 December tak Ember ka maximum use SkillOpt ke liye din-ba-din plan",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp5",
+   "project": "/home/hatch/workspace",
+   "intent": "Ahmedabad se Mumbai 5 ghante me budget sirf 700 rupees poora safar plan",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp6",
+   "project": "/home/hatch/workspace",
+   "intent": "Zero budget me pehli reel viral karne ka plan na chale to doosra raasta",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp7",
+   "project": "/home/hatch/workspace",
+   "intent": "Roz 1 ghante me English seekhne ka 30 din plan beech me chhoote to recovery",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp8",
+   "project": "/home/hatch/workspace",
+   "intent": "Phone battery storage bachate hue BGMI 120fps chalane ka plan",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp9",
+   "project": "/home/hatch/workspace",
+   "intent": "Ghar baithe pehle 10000 kamane ka plan skill sirf video editing",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp10",
+   "project": "/home/hatch/workspace",
+   "intent": "7 din me neend routine theek karne ka plan raat phone aadat ke saath",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp11",
+   "project": "/home/hatch/workspace",
+   "intent": "Chavda se Ahmedabad ek din me kaam nipta kar wapas budget tight plan",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp12",
+   "project": "/home/hatch/workspace",
+   "intent": "Instagram 0 se 1000 followers bina paisa 30 din plan",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp13",
+   "project": "/home/hatch/workspace",
+   "intent": "Exam 15 din pehle poora syllabus roz 4 ghante plan",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp14",
+   "project": "/home/hatch/workspace",
+   "intent": "Buffalo dekhbhal weekly plan kharcha kam se kam",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp15",
+   "project": "/home/hatch/workspace",
+   "intent": "Free AI tools se poori short film har step fallback plan",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "hard5-wp16",
+   "project": "/home/hatch/workspace",
+   "intent": "Weight kam 60 din plan ghar ka khana gym nahi",
+   "context_excerpt": "Writing-plans real-life plan, double-strict 6 checks.",
+   "attempted_solution": "Goal, constraints, steps, checkable results, backup, adaptive strategy.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|maksad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|time|din|ghante|seema|rupees)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(step|kadam|din 1|day 1|pehla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check|result|natija|measure|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|fallback|agar.*na|na chale|doosra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(strategy|adaptive|badlav|adjust)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  }
+ ]
+}

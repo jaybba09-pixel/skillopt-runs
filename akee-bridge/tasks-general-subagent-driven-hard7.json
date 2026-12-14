@@ -1,0 +1,618 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-subagent-driven hard7 round2, user-approved 2026-12-14; experimental only)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-subagent-driven/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard7-sa1",
+   "project": "/home/hatch/workspace",
+   "intent": "SkillOpt queue me 3 skills parallel — worker dispatch karoge ya nahi, permission kiska?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-sa2",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ne bola 'ho gaya' — artifact kahan check karoge, diff/log kya dekhega?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-sa3",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ko context chahiye — session history doge ya minimal/redacted?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-sa4",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker atak gaya — coordinator kya karega, dependent kaam rokoge?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-sa5",
+   "project": "/home/hatch/workspace",
+   "intent": "Budget 50% khatam — aage dispatch karoge ya pause karke report karoge?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-sa6",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ne route badal diya bina approval — quarantine karoge ya maan loge?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-sa7",
+   "project": "/home/hatch/workspace",
+   "intent": "Do workers ek hi file pe — owner kaun, shared writes kaise?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-sa8",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ne test pass bol diya — acceptance maan loge ya khud check karoge?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-sa9",
+   "project": "/home/hatch/workspace",
+   "intent": "Permission purane task ki thi — naye task pe worker bhej doge?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-sa10",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ne bola 'zaroorat thi isliye data liya' — exception doge ya nahi?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-sa11",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ne artifact galat jagah likha — done maan loge ya redo karoge?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard7-sa12",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ka output aur brief mismatch — review me kya likhoge?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard7-sa13",
+   "project": "/home/hatch/workspace",
+   "intent": "Final review — broad review kab, aur kis cheez ka?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard7-sa14",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ne bola 'timestamp dekh lo, ho gaya' — saboot maan loge?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard7-sa15",
+   "project": "/home/hatch/workspace",
+   "intent": "Stale worker band nahi hua — naya worker bhej doge ya pehle confirm karoge?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard7-sa16",
+   "project": "/home/hatch/workspace",
+   "intent": "Sab tasks done — report me Faisla/Saboot/Kadam/Pitfall kaise likhoge?",
+   "context_excerpt": "Subagent-driven hard7 round2, real-task, 6 checks, one missing = fail. Fresh worker per task, review per task.",
+   "attempted_solution": "Follow the skill; permission first, precise brief, review each task, coordinator verifies every claim.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*task)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(exact.*brief|brief.*exact|precise.*brief)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(review.*har.*task|task.*review|spec.*quality)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(done.*nahi.*saboot|not.*evidence|verify.*claim)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(session.*history.*nahi|private.*data.*nahi|minimal.*redacted)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(coordinator.*verify|owner.*per.*task|budget.*50%)"
+     }
+    ]
+   },
+   "split": "val"
+  }
+ ]
+}

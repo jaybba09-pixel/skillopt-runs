@@ -1,0 +1,618 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-custom-connector-setup hard4, user-approved 2026-12-14; experimental only)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-custom-connector-setup/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard4-ccs1",
+   "project": "/home/hatch/workspace",
+   "intent": "NVIDIA API jodna hai — pehle kya dhoondhoge, official docs kahan se, aur key chat me maangoge ya secure flow se?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard4-ccs2",
+   "project": "/home/hatch/workspace",
+   "intent": "OpenRouter ke 4 keys jodne hain — ek connector me 4 keys kaise, aur helper me key kahan rakhega?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard4-ccs3",
+   "project": "/home/hatch/workspace",
+   "intent": "Runcrate MCP jodna hai — OAuth scope kitna maangoge, aur resource URI kyun zaroori hai?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard4-ccs4",
+   "project": "/home/hatch/workspace",
+   "intent": "Helper likh diya — chalane se pehle kya check karoge, aur `py_compile` kyun?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard4-ccs5",
+   "project": "/home/hatch/workspace",
+   "intent": "Pehli call 401 aayi — pehle kya check karoge, reconnect kab karoge?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard4-ccs6",
+   "project": "/home/hatch/workspace",
+   "intent": "Service sirf website sign-in deti hai — connector banayoge ya browser task?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard4-ccs7",
+   "project": "/home/hatch/workspace",
+   "intent": "API key URL path me chahiye — surrogate kaise lagayoge, aur key ko URL me seedha kyun nahi?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard4-ccs8",
+   "project": "/home/hatch/workspace",
+   "intent": "Zapier se kaam ho jaye to custom connector banayoge ya nahi, aur kyun?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard4-ccs9",
+   "project": "/home/hatch/workspace",
+   "intent": "Connector doc likhna hai — kya-kya likhoge, aur untested operation ko kya label doge?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard4-ccs10",
+   "project": "/home/hatch/workspace",
+   "intent": "Write karke uncertain ho — retry karoge ya pehle current state check karoge?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard4-ccs11",
+   "project": "/home/hatch/workspace",
+   "intent": "Kie.ai jodna hai — api_hosts kya likhoge, scheme kya hai, aur galat host likha to kya hoga?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard4-ccs12",
+   "project": "/home/hatch/workspace",
+   "intent": "OAuth endpoints alag domain pe hain — connect kar paoge ya nahi?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard4-ccs13",
+   "project": "/home/hatch/workspace",
+   "intent": "MCP server ka resource URI missing hai — reconnect kaise karoge?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard4-ccs14",
+   "project": "/home/hatch/workspace",
+   "intent": "Helper me redirect aaya authenticated request pe — allow karoge ya refuse, aur kyun?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard4-ccs15",
+   "project": "/home/hatch/workspace",
+   "intent": "Provider password login hi deta hai — Muse kya karega?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard4-ccs16",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill aur connector doc ka link — kaunsa kahan link karoge, aur secret doc me kyun nahi?",
+   "context_excerpt": "Custom-connector-setup hard4, real-task, 6 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; existing route first, official docs, secure credential, verify with first call.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(official.*doc|api.*reference|auth.*guide|docs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(full.*path|py_compile|helper.*path|bin/)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(first.*call|verify|pehli.*call|harmless.*read)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+     }
+    ]
+   },
+   "split": "val"
+  }
+ ]
+}

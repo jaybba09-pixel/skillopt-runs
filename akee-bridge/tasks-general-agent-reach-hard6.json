@@ -1,0 +1,1002 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-agent-reach hard6, user-approved 2026-12-14; experimental only)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-agent-reach/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard6-ar1",
+   "project": "/home/hatch/workspace",
+   "intent": "'Gemini Hydrogen kya hai' — doctor pehle ya seedha search, kaunsa backend active hai, announce kya karoge, aur sources kaise combine karoge?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-ar2",
+   "project": "/home/hatch/workspace",
+   "intent": "Twitter pe log kya keh rahe hain — doctor ne active_backend null dikhaya, iska matlab kya hai, aur aage kya karoge?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-ar3",
+   "project": "/home/hatch/workspace",
+   "intent": "Reddit search — zero-config path hai ya login chahiye, kaunsa CLI, aur login-backed platform pe bina doctor ke jaana kyun mana hai?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-ar4",
+   "project": "/home/hatch/workspace",
+   "intent": "YouTube transcript — yt-dlp subtitles kaise, Bilibili pe yt-dlp kyun nahi, aur retry chain kahan hai?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-ar5",
+   "project": "/home/hatch/workspace",
+   "intent": "Broad research — Exa + Twitter + Reddit + Bilibili combine karoge ya ek platform, aur parallel collect kaise?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-ar6",
+   "project": "/home/hatch/workspace",
+   "intent": "Command fail — guess karke dobara chaloge ya retry chain padhoge, aur reference file kaunsi?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-ar7",
+   "project": "/home/hatch/workspace",
+   "intent": "Bilibili search — login bina kaunsa CLI, kitne results, aur output kahan save karoge?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-ar8",
+   "project": "/home/hatch/workspace",
+   "intent": "Research khatam — update check kab karoge, version mile to wrap-up me kya likhoge, aur nag kab nahi karoge?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-ar9",
+   "project": "/home/hatch/workspace",
+   "intent": "Instagram user ke recent posts — kaunsa command, login-backed matlab kya, aur empty result ka matlab kya?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-ar10",
+   "project": "/home/hatch/workspace",
+   "intent": "Xueqiu stock quote — finance reference kab padhoge, aur quote ke saath market content bhi chahiye to?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-ar11",
+   "project": "/home/hatch/workspace",
+   "intent": "V2EX hot topics — kaunsa command, User-Agent kyun, aur JSON output kaise?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard6-ar12",
+   "project": "/home/hatch/workspace",
+   "intent": "Boss Zhipin configure — install ke baad user ko kya visually confirm karne bologe, aur `boss status` pe bharosa kyun nahi?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard6-ar13",
+   "project": "/home/hatch/workspace",
+   "intent": "GitHub repo search — stars sort kaise, limit kitni, aur result khali ho to?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard6-ar14",
+   "project": "/home/hatch/workspace",
+   "intent": "Web page padhna — Jina Reader URL kaise banayoge, aur page fail ho to?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard6-ar15",
+   "project": "/home/hatch/workspace",
+   "intent": "XiaoHongShu search — login nahi hai to cookies padhoge ya manual export, aur OpenCLI ko login karne bologe ya nahi?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard6-ar16",
+   "project": "/home/hatch/workspace",
+   "intent": "Doctor ne bola ek backend down — dusra backend try karoge, ya user ko bologe, aur fail hone pe guess karoge ya chain follow karoge?",
+   "context_excerpt": "Agent-reach hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; doctor first, announce, active backend, retry chain on failure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(doctor.*pehle|doctor.*first|health.*check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(active_backend|active.*backend)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(announce|using.*agent-reach|bata.*ke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(retry.*chain|reference|guess.*nahi|never.*guess)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(login.*backed|login.*required|cookie)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(/tmp|workspace.*nahi|never.*create.*workspace)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(combine|parallel|exa|twitter|reddit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*update|version|update.*available)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(opencli|bili|twitter.*cli|rdt|gh.*search)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(yt-dlp|subtitle|transcript)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(empty.*result|non-empty|khali)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(routing.*table|category|search.*social.*career)"
+     }
+    ]
+   },
+   "split": "val"
+  }
+ ]
+}

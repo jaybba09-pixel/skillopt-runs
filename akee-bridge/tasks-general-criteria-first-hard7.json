@@ -1,0 +1,1002 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-criteria-first hard7 retest, user-approved 2026-12-14; experimental only)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-criteria-first/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard7-cf1",
+   "project": "/home/hatch/workspace",
+   "intent": "Ludo fix se pehle criteria likho — tap 56px, step-by-step, bot turn 1.6s, ROLL bug band. Kaunsa criteria measurable hai, kaunsa vague, aur vague ko measurable kaise karoge?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-cf2",
+   "project": "/home/hatch/workspace",
+   "intent": "SkillOpt run pass hone ka criteria — gate 0.10 ka matlab kya, ek val regression kab maaf hai, aur do regression pe kya?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-cf3",
+   "project": "/home/hatch/workspace",
+   "intent": "Flow clip approve karne ka criteria — 1080p, Hindi voice sync, 2s cuts. Clip me ek cut 4s ka hai to pass ya fail, aur kis criteria se?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-cf4",
+   "project": "/home/hatch/workspace",
+   "intent": "Instagram post ka criteria — caption, time, reel quality. Ek criteria pehle se pass hai to kya likhoge, aur kaunsa trap hai isme?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-cf5",
+   "project": "/home/hatch/workspace",
+   "intent": "Telegram hardened APK ka criteria — VT 0/66, phone test PASS, SHA match. Ek bhi missing to deliver karoge, aur kaunsa sabse zaroori?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-cf6",
+   "project": "/home/hatch/workspace",
+   "intent": "Feed prompt update ka criteria — 'no likes' wording, weekly job aligned. Kaise check karoge, aur prompt + job alag hon to?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-cf7",
+   "project": "/home/hatch/workspace",
+   "intent": "BGMI sensitivity final karne ka criteria — TDM me 3 match top-3 aaye to pass? Ek match kharab ho to criteria fail ya pass?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-cf8",
+   "project": "/home/hatch/workspace",
+   "intent": "SkillOpt improvement adopt karne ka criteria — gate accept + user approval. Ek bhi missing to adopt karoge ya nahi?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-cf9",
+   "project": "/home/hatch/workspace",
+   "intent": "OpenMontage film ka criteria — 12:20, chibi 3D, Hindi narrator, Roman subs. Kaunsa check sabse pehle, aur koi step chhoota to?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-cf10",
+   "project": "/home/hatch/workspace",
+   "intent": "Beech me criteria badalna pade — Ludo test me naya bug mila, criteria add karoge ya purana hi rakhega, aur badlaav kaise record karoge?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard7-cf11",
+   "project": "/home/hatch/workspace",
+   "intent": "Kiara video ka criteria — photo aaya nahi, criteria kaise likhoge, aur photo aate hi criteria badlega ya nahi?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard7-cf12",
+   "project": "/home/hatch/workspace",
+   "intent": "Runcrate inference ka criteria — free, cost 0, answer sahi. Cost 0 kaise prove karoge, aur paid nikla to?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard7-cf13",
+   "project": "/home/hatch/workspace",
+   "intent": "Zword install ka criteria — binary chala to pass, ya test run bhi chahiye, aur test fail ho to?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard7-cf14",
+   "project": "/home/hatch/workspace",
+   "intent": "BrainHQ plan ka criteria — 10 min daily, 7 din. 2 din miss ho to pass ya fail, aur criteria kab badlega?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard7-cf15",
+   "project": "/home/hatch/workspace",
+   "intent": "Do criteria aapas me takra rahe hon — fast vs accurate, kaunsa jeetega, aur conflict kaise likhoge?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard7-cf16",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam khatam, criteria me se ek fail — deliver as-is, revise, ya shelve, aur ye faisla kis criteria se?",
+   "context_excerpt": "Criteria-first hard7 retest, 50% harder (12 checks), real-task, one missing = fail. Skill rules hold.",
+   "attempted_solution": "Follow the skill; criteria first, measurable, checkable, record changes.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(criteria|check.*likho|measurable|map.*lo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(vague|lagbhag|achha|thoda|exact.*number|number.*ya)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pass.*fail|fail.*pass|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*se.*pass|already.*pass|already.*passing)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(conflict|takra|contradict|badlo.*criteria|criteria.*change)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mid.*run|beech.*me|change.*mid)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|prove|verify|check.*kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(deliver.*as-is|revise|shelve|option)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user.*choice|user.*approve|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gate|regression|threshold|0\\.10)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|likho|ledger|note)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ideal.*state|done.*definition|definition.*done)"
+     }
+    ]
+   },
+   "split": "val"
+  }
+ ]
+}

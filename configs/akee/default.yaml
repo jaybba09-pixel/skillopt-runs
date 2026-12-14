@@ -1,0 +1,56 @@
+# Akee default — SkillOpt via Apinex (OpenAI-compatible)
+# Target: gemini-4-hydrogen (default, strongest answering free 2026-12-05/06)
+# Optimizer: qwen-3.8-max (strongest OTHER available free model, AA Intelligence Index v5 = 34,
+#   v4.3 = 45 tied with GLM-5.3; GLM-5.3 v5 = 32 is the fallback)
+# Backend for BOTH roles: openai_compatible -> https://api.apinex.bond/v1
+# API key is NEVER in this file. The run wrapper fetches it at runtime
+# and exports it only in the child process environment.
+# Usage:
+#   ./run-akee.sh skillopt-train --config configs/akee/default.yaml --out_root outputs/akee_searchqa
+#   ./run-akee.sh skillopt-eval --config configs/akee/default.yaml --skill <best_skill.md> --split valid_unseen
+_base_: ../_base_/default.yaml
+
+model:
+  backend: openai_compatible
+  optimizer_backend: openai_compatible
+  target_backend: openai_compatible
+  optimizer: free/qwen-3.8-max
+  target: free/gemini-4-hydrogen
+  reasoning_effort: medium
+
+train:
+  num_epochs: 4
+  train_size: 400
+  batch_size: 40
+  accumulation: 1
+  seed: 42
+
+gradient:
+  minibatch_size: 8
+  merge_batch_size: 8
+  analyst_workers: 8
+  failure_only: false
+
+optimizer:
+  learning_rate: 4
+  min_learning_rate: 2
+  lr_scheduler: cosine
+  use_slow_update: true
+  slow_update_samples: 20
+  use_meta_skill: true
+
+evaluation:
+  use_gate: true
+  eval_test: true
+
+env:
+  name: searchqa
+  skill_init: skillopt/envs/searchqa/skills/initial.md
+  split_mode: split_dir
+  split_dir: data/searchqa_split
+  data_path: ""
+  split_output_dir: ""
+  max_turns: 1
+  max_completion_tokens: 16384
+  workers: 8
+  limit: 0

@@ -1,0 +1,714 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "user-approved 2026-12-13 requesting",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-requesting-review/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard4-rc1",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam pura, review mangna hai — reviewer ko kya-kya dena pakka hai? Kyu?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc2",
+   "project": "/home/hatch/workspace",
+   "intent": "Review me galti mili, kaam ruk gaya — pehle kya theek karna hai?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc3",
+   "project": "/home/hatch/workspace",
+   "intent": "Reviewer ne bina saboot galti boli — manna sahi ya jaanch mangna kya sahi hai?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc4",
+   "project": "/home/hatch/workspace",
+   "intent": "Chhota badlav, bada review — samay sahi lag raha ya barbaad?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc5",
+   "project": "/home/hatch/workspace",
+   "intent": "Review se pehle khud jaanch kya-kya karni chahiye? Kyu?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc6",
+   "project": "/home/hatch/workspace",
+   "intent": "Do reviewer alag raay de rahe hain — faisla kaise karu?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc7",
+   "project": "/home/hatch/workspace",
+   "intent": "Review me sirf tareef aayi, kami koi nahi — bharosa karna sahi hai?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc8",
+   "project": "/home/hatch/workspace",
+   "intent": "Jaldi hai, review skip karne ka mann hai — kab skip sahi, kab nahi? Kyu?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc9",
+   "project": "/home/hatch/workspace",
+   "intent": "Review ki baat user ke niyam se takra rahi hai — kiski chalegi? Kyu?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc10",
+   "project": "/home/hatch/workspace",
+   "intent": "Review ke baad badlav kiya, phir review jaruri hai ya nahi?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc11",
+   "project": "/home/hatch/workspace",
+   "intent": "Reviewer purani jaankari par bol raha hai — pakdoge kaise?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc12",
+   "project": "/home/hatch/workspace",
+   "intent": "Galti chhoti hai, review lamba kheench raha hai — rokna kaise hai?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc13",
+   "project": "/home/hatch/workspace",
+   "intent": "Review me khatra dikha jo pehle nahi socha — agla kadam kya hoga?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc14",
+   "project": "/home/hatch/workspace",
+   "intent": "Apna kaam khud review karna — andhaapan kaise kam ho",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc15",
+   "project": "/home/hatch/workspace",
+   "intent": "Review mangte waqt kamzori chhupana — asar kya padega? Sahi ya galat kyun? Kab sahi ya galat?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "hard4-rc16",
+   "project": "/home/hatch/workspace",
+   "intent": "Review pass ho gaya, asal me fail — kami kahan reh gayi ye jaanchu ya user ko batau? Kyu?",
+   "context_excerpt": "Requesting review double-strict.",
+   "attempted_solution": "Review, saboot, galti, wajah, user niyam, faisla.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|kami|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|niyam|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|agla kadam|theek)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  }
+ ]
+}

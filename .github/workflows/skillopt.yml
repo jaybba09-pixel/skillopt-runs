@@ -1,0 +1,99 @@
+# SkillOpt on GitHub Actions (private repo, free tier: 2,000 Linux min/month).
+# One skill per dispatch. Run: Actions tab -> SkillOpt run -> Run workflow
+# Inputs: tasks_file (e.g. akee-bridge/tasks-general-....json), run_name, max_tokens.
+# Secrets required (repo Settings -> Secrets -> Actions):
+#   NVIDIA_KEYS (comma-separated, 3 keys), OPENROUTER_KEYS (comma-separated, 4 keys),
+#   OPENCODE_KEY. Values are never printed; proxy reads them env-only.
+# Answer-cache persists via actions/cache keyed by tasks file (resume after 6h cap/death).
+name: SkillOpt run
+on:
+  workflow_dispatch:
+    inputs:
+      tasks_file:
+        description: "Tasks JSON path in repo"
+        required: true
+        default: "akee-bridge/tasks-general-executing-plans-hard5.json"
+      run_name:
+        description: "Short run name for logs/artifacts (e.g. ep5)"
+        required: true
+        default: "run1"
+      max_tokens:
+        description: "Budget per run"
+        required: false
+        default: "1000000"
+jobs:
+  skillopt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Restore answer-cache
+        uses: actions/cache@v4
+        with:
+          path: akee-bridge/answer-cache.jsonl
+          key: skillopt-cache-${{ inputs.tasks_file }}-${{ github.run_id }}
+          restore-keys: |
+            skillopt-cache-${{ inputs.tasks_file }}-
+      - name: Install SkillOpt
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e . --no-deps
+      - name: Write SkillOpt config
+        run: |
+          mkdir -p ~/.skillopt-sleep
+          python - << 'PY'
+          import json, os
+          cfg = {
+            "backend": "azure_openai",
+            "model": "moonshotai/kimi-k3.1-pro",
+            "optimizer_backend": "azure_openai",
+            "optimizer_model": "moonshotai/kimi-k3.1-pro",
+            "target_backend": "azure_openai",
+            "target_model": "meta/muse-ember-1.1:free",
+            "azure_endpoint": "http://127.0.0.1:18910/v1",
+            "transcript_source": "auto",
+            "max_tasks_per_night": 16,
+            "max_tokens_per_night": int(os.environ["MAX_TOKENS"]),
+            "gate_mode": "on",
+            "gate_no_regression": True,
+            "auto_adopt": False,
+            "evolve_skill": True,
+            "evolve_memory": True,
+            "multi_skill_fanout": False,
+            "preferences": "Never auto-adopt. Ask before installing any skill. Warn in advance about pitfalls."
+          }
+          json.dump(cfg, open(os.path.expanduser("~/.skillopt-sleep/config.json"), "w"), indent=1)
+          PY
+        env:
+          MAX_TOKENS: ${{ inputs.max_tokens }}
+      - name: Run SkillOpt (proxy + runner)
+        env:
+          ROUTE_PROXY_NVIDIA_KEYS: ${{ secrets.NVIDIA_KEYS }}
+          ROUTE_PROXY_OPENROUTER_KEYS: ${{ secrets.OPENROUTER_KEYS }}
+          ROUTE_PROXY_OPENCODE_KEY: ${{ secrets.OPENCODE_KEY }}
+          ROUTE_PROXY_CACHE: "1"
+          AZURE_OPENAI_AUTH_MODE: "openai_compatible"
+          AZURE_OPENAI_ENDPOINT: "http://127.0.0.1:18910/v1"
+          AZURE_OPENAI_API_KEY: "local-proxy-key"
+        run: |
+          sed -i "s#/home/hatch/workspace#$GITHUB_WORKSPACE#g" "${{ inputs.tasks_file }}"
+          python akee-bridge/route-proxy.py >> akee-bridge/route-proxy.log 2>&1 &
+          for i in 1 2 3 4 5; do curl -s -m 2 http://127.0.0.1:18910/v1/models >/dev/null 2>&1 && break; sleep 2; done
+          SKILLOPT_SLEEP_WORKERS=1 SKILLOPT_GATE_REGRESSION_GAIN=0.10 \
+            python -m skillopt_sleep run --project "$GITHUB_WORKSPACE" --backend azure_openai \
+            --tasks-file "${{ inputs.tasks_file }}" --max-tasks 16 --progress \
+            | tee "akee-bridge/queue-${{ inputs.run_name }}.log"
+          test ${PIPESTATUS[0]} -eq 0
+      - name: Upload staging report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: staging-${{ inputs.run_name }}
+          path: |
+            ~/.skillopt-sleep/staging/
+            akee-bridge/queue-${{ inputs.run_name }}.log
+            akee-bridge/route-proxy.log

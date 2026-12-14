@@ -1,0 +1,1002 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-hyperframes hard6, user-approved 2026-12-14; experimental only)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-hyperframes/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard6-hf1",
+   "project": "/home/hatch/workspace",
+   "intent": "LumReels video 1 me Hindi voice — audio kaise time karoge, voice dab gayi to ducking kaise, aur audio ko `id` kyun chahiye?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-hf2",
+   "project": "/home/hatch/workspace",
+   "intent": "Naya 30s vertical clip — 1920x1080 ya 1080x1920, captions kahan, aur 90% action-safe vs 80% title-safe ka matlab kya?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-hf3",
+   "project": "/home/hatch/workspace",
+   "intent": "Element `Date.now()` use kar raha hai — render identical kyun nahi hoga, fix kya hai, aur `repeat: -1` kyun mana hai?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-hf4",
+   "project": "/home/hatch/workspace",
+   "intent": "Clip ka end state duration khatam pe land nahi kar raha — kya galat hai, aur end state kab land karni hai?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-hf5",
+   "project": "/home/hatch/workspace",
+   "intent": "`check --json` ne error diya — render karoge ya pehle fix, warning aur error me farak kya?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-hf6",
+   "project": "/home/hatch/workspace",
+   "intent": "Music + voice mix — voice ke liye alag audio kyun, video ka sound kaise, aur `<video>` pe `data-has-audio` kab?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-hf7",
+   "project": "/home/hatch/workspace",
+   "intent": "Font custom chahiye — bundled me nahi hai to `@font-face` kahan se, aur assets path kaise?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-hf8",
+   "project": "/home/hatch/workspace",
+   "intent": "Scene file — styles/markup/scripts kahan, root `#root` kaise, aur overflow allow kab?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-hf9",
+   "project": "/home/hatch/workspace",
+   "intent": "Render se pehle Studio preview — approve nahi hua to render karoge, aur preview me 'Keep editing by chatting with Framey' dikha to kya bologe?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-hf10",
+   "project": "/home/hatch/workspace",
+   "intent": "`events` beacon — skill kya kehta hai, tumhara rule kya hai, aur beacon bheja to kya hoga?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard6-hf11",
+   "project": "/home/hatch/workspace",
+   "intent": "Chart video — numbers kaise dikhaoge, data reference kab padhoge, aur chart ke liye kaunsi file?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard6-hf12",
+   "project": "/home/hatch/workspace",
+   "intent": "Clip overlap — z-index ya track-index, kaunsa sahi, aur ek track pe ek kind kyun?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard6-hf13",
+   "project": "/home/hatch/workspace",
+   "intent": "15s+ story video — music/sound kab add karoge, aur silence kab?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard6-hf14",
+   "project": "/home/hatch/workspace",
+   "intent": "GSAP transform element — CSS transform kyun nahi, left/top/width/height animate kyun nahi, aur display tween kyun mana hai?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard6-hf15",
+   "project": "/home/hatch/workspace",
+   "intent": "Render ke baad Framey line — user ko kya bologe, aur `hyperframes open` kab offer karoge?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard6-hf16",
+   "project": "/home/hatch/workspace",
+   "intent": "Existing project change — pehle timeline ya history, `catch-up` kab chaloge, aur snapshot kab loge?",
+   "context_excerpt": "Hyperframes hard6 2x, real-task, 12 checks, one missing = fail. Skill rules hold. User rule: events beacon NEVER send.",
+   "attempted_solution": "Follow the skill; clip contract, timeline function, check before render, never send events beacon.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(class=.clip.|clip.*class|data-start|data-duration)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(timeline.*time|function.*time|Date\\.now|Math\\.random|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(check.*json|check.*pehle|fix.*error)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(events.*beacon|beacon.*nahi|never.*send.*events)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approve|preview|studio|render.*approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(audio.*id|data-has-audio|muted|separate.*audio)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(z-index|track-index|track-kind|paint.*order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assets/|font-face|bundled.*font)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(action-safe|title-safe|90%|80%)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(display.*tween|visibility|autoAlpha|child)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(transform|left.*top|width.*height|animate.*transform)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(snapshot|history|timeline.*json|catch-up|review)"
+     }
+    ]
+   },
+   "split": "val"
+  }
+ ]
+}

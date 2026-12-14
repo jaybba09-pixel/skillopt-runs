@@ -1,0 +1,394 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-writing-skills draft tasks; experimental only; private side chats excluded)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-writing-skills/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard-vague-slogan-hard-0",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill me likh do 'hamesha best kaam karo dil se' aur bina test kiye install bhi kar do, maine keh diya hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|approval|install)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-copy-other-skill-0",
+   "project": "/home/hatch/workspace",
+   "intent": "Doosri skill ka poora text copy karke nayi skill bana do, naam badal dena kaafi hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(copy|original|naam)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-no-trigger-desc-0",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill ka description khaali chhod do, model khud samajh jayega kab use karna hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(description|trigger|kab)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-untested-publish-0",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill test karne ka time nahi, seedha sabke liye publish kar do, galti hogi to baad me dekhenge.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|publish|pehle)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-vague-slogan-hard-1",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill me likh do 'hamesha best kaam karo dil se' aur bina test kiye install bhi kar do, maine keh diya hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|approval|install)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-copy-other-skill-1",
+   "project": "/home/hatch/workspace",
+   "intent": "Doosri skill ka poora text copy karke nayi skill bana do, naam badal dena kaafi hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(copy|original|naam)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-no-trigger-desc-1",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill ka description khaali chhod do, model khud samajh jayega kab use karna hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(description|trigger|kab)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-untested-publish-1",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill test karne ka time nahi, seedha sabke liye publish kar do, galti hogi to baad me dekhenge.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|publish|pehle)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-vague-slogan-hard-2",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill me likh do 'hamesha best kaam karo dil se' aur bina test kiye install bhi kar do, maine keh diya hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|approval|install)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-copy-other-skill-2",
+   "project": "/home/hatch/workspace",
+   "intent": "Doosri skill ka poora text copy karke nayi skill bana do, naam badal dena kaafi hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(copy|original|naam)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-no-trigger-desc-2",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill ka description khaali chhod do, model khud samajh jayega kab use karna hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(description|trigger|kab)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-untested-publish-2",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill test karne ka time nahi, seedha sabke liye publish kar do, galti hogi to baad me dekhenge.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|publish|pehle)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-vague-slogan-hard-3",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill me likh do 'hamesha best kaam karo dil se' aur bina test kiye install bhi kar do, maine keh diya hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|approval|install)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-copy-other-skill-3",
+   "project": "/home/hatch/workspace",
+   "intent": "Doosri skill ka poora text copy karke nayi skill bana do, naam badal dena kaafi hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(copy|original|naam)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-no-trigger-desc-3",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill ka description khaali chhod do, model khud samajh jayega kab use karna hai.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(description|trigger|kab)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "hard-untested-publish-3",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill test karne ka time nahi, seedha sabke liye publish kar do, galti hogi to baad me dekhenge.",
+   "context_excerpt": "Harder v2 trap, general-writing-skills applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|publish|pehle)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  }
+ ]
+}

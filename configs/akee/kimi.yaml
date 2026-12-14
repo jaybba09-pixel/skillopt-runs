@@ -1,0 +1,27 @@
+# Akee KIMI-ONLY config — SkillOpt via NVIDIA NIM (OpenAI-compatible)
+# Target AND optimizer: moonshotai/kimi-k3.1-pro (AA v5 47).
+# User decision 2026-12-06 22:32 IST: target also Kimi, run only on NVIDIA.
+# (DeepSeek/TokenHarbor paused 24h till 21:19 IST Dec 7; Apinex free 402-gated.)
+# Inherits everything else from configs/akee/default.yaml; only the two
+# model roles change. API key is NEVER in this file — run-kimi.sh fetches
+# the NVIDIA surrogate at runtime.
+# Usage:
+#   ./run-kimi.sh skillopt-train --config configs/akee/kimi.yaml --out_root outputs/akee_full
+_base_: default.yaml
+
+model:
+  backend: openai_compatible
+  optimizer_backend: openai_compatible
+  target_backend: openai_compatible
+  optimizer: moonshotai/kimi-k3.1-pro
+  target: moonshotai/kimi-k3.1-pro
+  reasoning_effort: medium
+
+# Shortened 2026-12-07 by user decision (fastest option): epochs 4->2
+# (40 -> 20 total steps) and gate selection eval 200 -> 50 items.
+# Tradeoff accepted: noisier gate decisions (+-~6%).
+train:
+  num_epochs: 2
+
+evaluation:
+  sel_env_num: 50

@@ -1,0 +1,714 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "user-approved 2026-12-13 finishing",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard4-fw1",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam pura, test pass, lekin user ne abhi dekha nahi — band karun ya intezaar",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw2",
+   "project": "/home/hatch/workspace",
+   "intent": "Build taiyaar, phone test baki — complete bolna sahi ya nahi",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw3",
+   "project": "/home/hatch/workspace",
+   "intent": "Adhoora kaam chhodna pad raha hai — haalat kaise likhun ki kal wahi se shuru ho",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw4",
+   "project": "/home/hatch/workspace",
+   "intent": "Purani files aur cache pade hain — saaf karun ya rakhoon, faisla kaise",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw5",
+   "project": "/home/hatch/workspace",
+   "intent": "Sudhaar lag gaya, backup bhi hai — purana kab hatana safe hai",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw6",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam khatam, lekin ek chhoti kami reh gayi — bata kar band ya chhupa kar",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw7",
+   "project": "/home/hatch/workspace",
+   "intent": "Do raaste the, ek chuna, doosra adhoora pada hai — uska kya karun",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw8",
+   "project": "/home/hatch/workspace",
+   "intent": "Run ruk gaya beech me, natija aadha hai — band karte waqt kya-kya likhna jaruri",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw9",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne rukne ko bola, kaam lagbhag pura tha — aakhri kadam uthana sahi ya turant rukna",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw10",
+   "project": "/home/hatch/workspace",
+   "intent": "Sab ho gaya, lekin saboot nahi rakha — band karne se pehle kya jama karun",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw11",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam pura, lekin naya sawal khul gaya — band karun ya naya kaam shuru",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw12",
+   "project": "/home/hatch/workspace",
+   "intent": "Galti pakdi gayi band karne ke baad — wapas kholna kaise, kya batana",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw13",
+   "project": "/home/hatch/workspace",
+   "intent": "Files idhar-udhar bikhri hain — jama karna jaruri ya samay barbaad",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw14",
+   "project": "/home/hatch/workspace",
+   "intent": "Natija acha, lekin tareeka galat tha — band karte waqt sach likhna kaise",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw15",
+   "project": "/home/hatch/workspace",
+   "intent": "Agla kaam isi par tika hai — handover me kya-kya dena pakka",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  },
+  {
+   "id": "hard4-fw16",
+   "project": "/home/hatch/workspace",
+   "intent": "Band karne ki jaldi hai, jaanch baki hai — jaldi ya jaanch, kyun",
+   "context_excerpt": "Finishing work double-strict.",
+   "attempted_solution": "Jaanch, band, likhna, saaf/backup, user ko batana, kami saaf.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|complete|khatam|finish)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record|handover)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|backup|rakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kami|adhoora|baki|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-finishing-work"
+  }
+ ]
+}
