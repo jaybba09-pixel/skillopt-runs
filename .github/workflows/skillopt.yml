@@ -122,7 +122,13 @@ jobs:
         if: ${{ always() && !inputs.probe_only }}
         run: |
           mkdir -p akee-bridge/staging-report
-          cp -r ~/.skillopt-sleep/staging/* akee-bridge/staging-report/ 2>/dev/null || echo "no staging dir to copy"
+          # SkillOpt writes staging under the PROJECT dir (<project>/.skillopt-sleep/staging),
+          # not under HOME — the 2026-12-15 EP5 test lost its report.json because this step
+          # copied from ~/.skillopt-sleep/staging (which only holds config.json).
+          for src in "$GITHUB_WORKSPACE/.skillopt-sleep/staging" "$HOME/.skillopt-sleep/staging"; do
+            if [ -d "$src" ]; then cp -r "$src"/. akee-bridge/staging-report/ 2>/dev/null && echo "collected staging from $src"; fi
+          done
+          ls -R akee-bridge/staging-report | head -40
       - name: Upload staging report
         if: ${{ always() && !inputs.probe_only }}
         uses: actions/upload-artifact@v4
