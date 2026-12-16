@@ -49,14 +49,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Compute student slug for cache key
+        id: slug
+        run: |
+          slug=$(printf '%s' "${{ inputs.target_model }}" | tr '/:' '--' | tr -cd 'a-zA-Z0-9-_')
+          echo "slug=$slug" >> "$GITHUB_OUTPUT"
       - name: Restore answer-cache
         if: ${{ !inputs.cold_cache }}
         uses: actions/cache@v4
         with:
           path: akee-bridge/answer-cache.jsonl
-          key: skillopt-cache-${{ inputs.tasks_file }}-${{ replace(replace(inputs.target_model, '/', '-'), ':', '-') }}-${{ github.run_id }}
+          key: skillopt-cache-${{ inputs.tasks_file }}-${{ steps.slug.outputs.slug }}-${{ github.run_id }}
           restore-keys: |
-            skillopt-cache-${{ inputs.tasks_file }}-${{ replace(replace(inputs.target_model, '/', '-'), ':', '-') }}-
+            skillopt-cache-${{ inputs.tasks_file }}-${{ steps.slug.outputs.slug }}-
       - name: Install SkillOpt
         run: |
           python -m pip install --upgrade pip
