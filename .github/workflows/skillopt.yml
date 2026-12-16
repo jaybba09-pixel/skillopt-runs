@@ -31,6 +31,10 @@ on:
         required: false
         default: false
         type: boolean
+      target_model:
+        description: "Student model id (routed by proxy: meta/* -> OpenRouter, auto:* -> FreeLLMAPI, else NVIDIA)"
+        required: false
+        default: "stepfun-ai/step-5-preview"
 jobs:
   skillopt:
     runs-on: ubuntu-latest
@@ -64,7 +68,7 @@ jobs:
             "optimizer_backend": "azure_openai",
             "optimizer_model": "moonshotai/kimi-k3.1-pro",
             "target_backend": "azure_openai",
-            "target_model": "meta/muse-ember-1.1:free",
+            "target_model": os.environ.get("TARGET_MODEL", "stepfun-ai/step-5-preview"),
             "azure_endpoint": "http://127.0.0.1:18910/v1",
             "transcript_source": "auto",
             "max_tasks_per_night": 16,
@@ -81,6 +85,7 @@ jobs:
           PY
         env:
           MAX_TOKENS: ${{ inputs.max_tokens }}
+          TARGET_MODEL: ${{ inputs.target_model }}
       - name: Run SkillOpt (proxy + runner)
         if: ${{ !inputs.probe_only }}
         env:
@@ -110,6 +115,7 @@ jobs:
           ROUTE_PROXY_OPENROUTER_KEYS: ${{ secrets.OPENROUTER_KEYS }}
           ROUTE_PROXY_OPENCODE_KEY: ${{ secrets.OPENCODE_KEY }}
           ROUTE_PROXY_CACHE: "0"
+          TARGET_MODEL: ${{ inputs.target_model }}
         run: |
           python akee-bridge/route-proxy.py >> akee-bridge/route-proxy.log 2>&1 &
           for i in 1 2 3 4 5; do curl -s -m 2 http://127.0.0.1:18910/v1/models >/dev/null 2>&1 && break; sleep 2; done
@@ -118,10 +124,10 @@ jobs:
           KIMI_CODE=$(curl -s -o /tmp/kimi.out -w '%{http_code}' -m 40 -X POST http://127.0.0.1:18910/v1/chat/completions -H 'Content-Type: application/json' -d '{"model":"moonshotai/kimi-k3.1-pro","messages":[{"role":"user","content":"say 5"}],"max_tokens":5}')
           echo "KIMI_HTTP=$KIMI_CODE"
           head -c 150 /tmp/kimi.out; echo
-          echo "PROBE_EMBER_START"
-          EMBER_CODE=$(curl -s -o /tmp/ember.out -w '%{http_code}' -m 40 -X POST http://127.0.0.1:18910/v1/chat/completions -H 'Content-Type: application/json' -d '{"model":"meta/muse-ember-1.1:free","messages":[{"role":"user","content":"say 5"}],"max_tokens":5}')
-          echo "EMBER_HTTP=$EMBER_CODE"
-          head -c 150 /tmp/ember.out; echo
+          echo "PROBE_STUDENT_START model=$TARGET_MODEL"
+          STUDENT_CODE=$(curl -s -o /tmp/student.out -w '%{http_code}' -m 60 -X POST http://127.0.0.1:18910/v1/chat/completions -H 'Content-Type: application/json' -d "{\"model\":\"$TARGET_MODEL\",\"messages\":[{\"role\":\"user\",\"content\":\"say 5\"}],\"max_tokens\":200}")
+          echo "STUDENT_HTTP=$STUDENT_CODE"
+          head -c 150 /tmp/student.out; echo
           echo "PROXY_LOG:"
           cat akee-bridge/route-proxy.log
       - name: Collect staging report
