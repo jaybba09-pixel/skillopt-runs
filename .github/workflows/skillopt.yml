@@ -34,7 +34,7 @@ on:
       target_model:
         description: "Student model id (routed by proxy: meta/* -> OpenRouter, auto:* -> FreeLLMAPI, else NVIDIA)"
         required: false
-        default: "stepfun-ai/step-5-preview"
+        default: "thinkingmachines/inkling-2-small"
 jobs:
   skillopt:
     runs-on: ubuntu-latest
@@ -68,7 +68,7 @@ jobs:
             "optimizer_backend": "azure_openai",
             "optimizer_model": "moonshotai/kimi-k3.1-pro",
             "target_backend": "azure_openai",
-            "target_model": os.environ.get("TARGET_MODEL", "stepfun-ai/step-5-preview"),
+            "target_model": os.environ.get("TARGET_MODEL", "thinkingmachines/inkling-2-small"),
             "azure_endpoint": "http://127.0.0.1:18910/v1",
             "transcript_source": "auto",
             "max_tasks_per_night": 16,
