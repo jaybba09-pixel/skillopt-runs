@@ -169,15 +169,14 @@ class Handler(BaseHTTPRequestHandler):
                 _log_usage("openrouter-student", idx, model, status,
                            (time.time() - t0) * 1000, body)
                 print(f"[route-proxy] openrouter-student model={model} key={idx} status={status}", flush=True)
-                if status != 429:
+                if status not in (429, 502, 503):
                     break
-            if status == 429 and os.environ.get("ROUTE_PROXY_OPENCODE_KEY"):
-                # 5th failover: OpenCode Zen Ember free (user decision 2026-12-09).
-                oc = json.loads(raw); oc["model"] = "muse-ember-1.1-free"
-                t0 = time.time()
-                status, body = _call(OPENCODE_URL, os.environ["ROUTE_PROXY_OPENCODE_KEY"], json.dumps(oc).encode())
-                _log_usage("opencode-student", 0, model, status, (time.time() - t0) * 1000, body)
-                print(f"[route-proxy] opencode-student model={model} status={status}", flush=True)
+            # No cross-model fallback (Block 1 hardening 2026-12-16): the old code
+            # substituted muse-ember-1.1-free on OpenCode after OpenRouter 429s and
+            # cached that answer under the original request hash — a different
+            # student silently measured as the requested one. Ember free is dead
+            # (2026-12-16 probe: 403/429), so fail over only across keys of the
+            # SAME model and return the last status if all keys are rate-limited.
             if status == 200: _cache_put(raw, body)
             self._send(status, body)
             return
@@ -201,7 +200,7 @@ class Handler(BaseHTTPRequestHandler):
             _log_usage("nvidia-optimizer", idx, model, status,
                        (time.time() - t0) * 1000, body)
             print(f"[route-proxy] nvidia-optimizer model={model} key={idx} status={status}", flush=True)
-            if status not in (429, 503):
+            if status not in (429, 502, 503):
                 break
         if status == 200: _cache_put(raw, body)
         self._send(status, body)

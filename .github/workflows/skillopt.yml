@@ -45,8 +45,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - name: Compute student slug for cache key
@@ -56,7 +56,7 @@ jobs:
           echo "slug=$slug" >> "$GITHUB_OUTPUT"
       - name: Restore answer-cache
         if: ${{ !inputs.cold_cache }}
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: akee-bridge/answer-cache.jsonl
           key: skillopt-cache-${{ inputs.tasks_file }}-${{ steps.slug.outputs.slug }}-${{ github.run_id }}
@@ -140,6 +140,14 @@ jobs:
           head -c 150 /tmp/student.out; echo
           echo "PROXY_LOG:"
           cat akee-bridge/route-proxy.log
+          # Fail the job on any non-200 probe (Block 1 hardening 2026-12-16):
+          # previously a broken branch/key could finish green with KIMI_HTTP=401
+          # in the logs, so branch probes could not be trusted at a glance.
+          if [ "$KIMI_CODE" != "200" ] || [ "$STUDENT_CODE" != "200" ]; then
+            echo "PROBE_FAIL kimi=$KIMI_CODE student=$STUDENT_CODE"
+            exit 1
+          fi
+          echo "PROBE_PASS kimi=$KIMI_CODE student=$STUDENT_CODE"
       - name: Collect staging report
         if: ${{ always() && !inputs.probe_only }}
         run: |
@@ -195,7 +203,7 @@ jobs:
           PY
       - name: Upload staging report
         if: ${{ always() && !inputs.probe_only }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: staging-${{ inputs.run_name }}
           path: |
