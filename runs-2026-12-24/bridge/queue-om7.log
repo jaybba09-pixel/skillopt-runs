@@ -1,0 +1,32 @@
+=== OM7 openmontage hard7 retest budget1000k START 2026-12-14 19:08:26 IST watchdog ===
+[sleep] night 68: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-open-montage/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== OM7 openmontage hard7 retest budget1000k START 2026-12-14 19:13:35 IST watchdog ===
+[sleep] night 68: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-open-montage/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== OM7 openmontage hard7 retest budget1000k START 2026-12-15 09:23:39 IST watchdog ===
+[sleep] night 70: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-open-montage/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=4 rejected=4
+[sleep] staging start
+[sleep] night 70: 0 sessions -> 16 tasks
+[sleep] held-out 0.281 -> 0.521 => accept_new_best (accepted=True)
+   + [skill/add] OVERRIDE: The onboarding and “budget har video se pehle” instructions are execution safeguards, not boilerplate answers. For advisory or planning questions, begin with the direct verdict or recommendation in the user’s language, then explicitly cover every requested clause in the same order, using labeled bullets when useful. Never lead with guide/setup reading or let a permission caveat replace the substantive answer.
+   + [skill/add] When numbers drive a choice, show the calculation with units: distinguish currency from credits, compare option totals and remaining/overage against the stated cap, and convert duration/cadence into workload when relevant. Name the recommended option and retry/fallback trigger. Use only brief, config, or quoted-provider figures; label missing rates or budgets unconfirmed and give a conditional recommendation rather than inventing an “exact” figure. Approval restricts spending or provider switching, not answering.
+   + [skill/add] For production plans and feasibility questions, provide an executable stage → tool → validation sequence and explain why the method meets or fails the requested visual/motion requirements. Treat user-specified beats, counts, ordering, timing, language, and styling as acceptance gates, using objective timing and playback checks where applicable. Warn about the main pitfall; a missing or failed gate blocks final render until corrected and the full sequence is rechecked.
+   + [skill/add] For render/storage handoff, file size alone never triggers deletion. State cleanup timing and backup location: verify the render plays and matches the brief, deliver it to the named project folder, and preserve originals and project sources in persistent storage outside temp/cache (default `<project>/backup/originals/`). Only then remove regenerable temp files; never delete originals or the sole verified deliverable.
+[sleep] rejected by gate:
+   - [memory/add] For multi-part requests, lead with a clear verdict or chosen option, then answer every sub-question in the user's order using compact labeled bullets. Include the requested reasons, sequence, amounts, and checks rather than stopping at a recommendation; mirror the user's language and script.
+   - [memory/add] Whenever comparing costs, credits, time, storage, or capacity, show the arithmetic with units, state assumptions and the user's hard limit, compare every named option, and give a measurable decision threshold and fallback. Never invent prices, quotas, model names, or capabilities; mark uncertain details as unverified and state what must be confirmed.
+   - [memory/add] For technical or procedural plans, give an ordered dependency-aware workflow, concrete observable acceptance checks, and explicit retry/fallback conditions. Warn about important pitfalls before acting, and never delete originals or overwrite the only copy until the output is verified and a separate backup exists.
+   - [memory/add] Prefer existing or free options and the smallest sufficient commitment, but never auto-install a skill or tool and never purchase or enable a paid service without explicit user approval. Before such adoption, disclose prerequisites, expected total cost, limitations, and risks; meanwhile provide the complete no-cost plan and an approval checklist without blocking the rest of the answer.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261215-092341
+[sleep] review it, then: python -m skillopt_sleep adopt
+OM7_EXIT 0 2026-12-15 10:24:10 IST
+OM7 DONE

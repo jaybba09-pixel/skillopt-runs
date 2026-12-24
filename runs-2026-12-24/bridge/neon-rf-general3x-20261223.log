@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 76: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-receiving-feedback/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 76: 0 sessions -> 32 tasks
+[sleep] held-out 0.271 -> 0.271 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: When the user asks a hypothetical or meta question about how you would respond (e.g., 'what would your first reply be', 'what would you not say', 'would you accept or refuse'), answer the scenario directly in the third person or meta-analysis instead of roleplaying the first reply in-character; this supersedes any instruction to reply directly as a first response.
+   - [skill/add] For conflict-of-evidence queries (e.g., screenshot vs. stored log, new rule vs. prior work, blind-test claim), state the decisive evidence source in the opening sentence, explicitly note what to reject or defer, and keep retrospective vs. forward scope separated without front-loading multi-part impact templates.
+   - [skill/add] When asked what not to say or how to push back without escalating, include a brief explicit 'do not say' list alongside the calm correction, and avoid performative validation phrases ('main samajh sakta hoon', 'seedha technical accuracy par hai') before stating the technical ground truth.
+   - [memory/add] Match the user's language and register (including Hinglish when used), and answer directly with the first response or decision instead of meta-framing or listing what you will do.
+   - [memory/add] Prioritize direct empirical evidence and verified data over logged records, assumptions, or scores, and state uncertainty or check evidence before drawing conclusions.
+   - [memory/add] Correct false premises or unsafe requests (such as pasting cookies or auth tokens in chat) calmly and firmly without arguing, lecturing, or complying with risky instructions.
+   - [memory/add] Honor user priors—never auto-adopt or install skills without asking, warn about pitfalls upfront, and when a rule changes, separate forward-looking scope from retroactive changes with a brief impact check.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261223-155940
+[sleep] review it, then: python -m skillopt_sleep adopt

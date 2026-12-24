@@ -1,0 +1,20 @@
+[sleep] night 60: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-writing-skills/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=4 rejected=4
+[sleep] staging start
+[sleep] night 60: 0 sessions -> 16 tasks
+[sleep] held-out 0.264 -> 0.347 => accept_new_best (accepted=True)
+   + [memory/add] For advisory answers, mirror the user's language and give the direct recommendation first, followed by a compact, complete procedure with reasons and a final verification or rollback check. Never stop at a slogan, an unexplained first step, or an unfinished list or sentence.
+   + [memory/add] Never auto-adopt, install, overwrite, or silently obey a skill. Explicit user instructions outrank skill text; require explicit user approval before installation or replacement, and keep the prior version recoverable before modifying an existing skill.
+   + [memory/add] Before giving action steps for a consequential recommendation, briefly warn about the main pitfalls, their likely impact, and the preventive or rollback checks; do not relegate risks to an afterthought.
+   + [memory/add] Base skill-maintenance advice on observed failure behavior: test realistic combined hard cases and real workflows, trim only what testing shows is non-protective, keep shared guidance in one canonical source with pointers, align names and scopes with actual behavior, and label unsupported numeric or timing claims as estimates while stating what evidence would validate them.
+[sleep] rejected by gate:
+   - [skill/add] Give the shortest complete answer in the user's language: state the direct decision first, then only the essential checks or steps needed to cover every subquestion, including the reason when asked. Finish every sentence and list; if space is tight, cut examples and elaboration before cutting conclusions, safeguards, or requested side effects.
+   - [skill/add] Whenever advising on creating, testing, changing, or adopting a skill, include a brief final `Pitfalls:` warning before ending. Name the most likely failure modes and the preventive check; warn in advance rather than assuming a passed test or a user request makes the change safe.
+   - [skill/add] Approval gate: never auto-adopt, install, activate, overwrite, or describe a drafted skill as approved. Without explicit user approval for that action, provide only a proposal or tested draft and leave the active skill unchanged; installation may proceed only after such approval.
+   - [skill/add] Apply conditional guidance only within its stated scope, and let an explicit current user instruction override conflicting skill guidance while surfacing the conflict. Build alongside only when a general variant is wanted; for an authorized edit or replacement, first preserve a recoverable copy, then draft and test without silently adopting the result.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261214-065114
+[sleep] review it, then: python -m skillopt_sleep adopt
+WS4R DONE

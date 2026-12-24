@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 89: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-isolated-workspace/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=3 rejected=4
+[sleep] staging start
+[sleep] night 89: 0 sessions -> 32 tasks
+[sleep] held-out 0.344 -> 0.406 => accept_new_best (accepted=True)
+   + [skill/add] Match the user's exact language, script, and register (including Romanized/code-switched dialects) throughout the entire response—never slip into English headings or lists when the user writes in another form.
+   + [skill/add] Open advice-only answers with a direct one-sentence verdict or recommendation before any numbered steps, tables, or caveats.
+   + [skill/add] For boundary or handoff questions, explicitly state what belongs inside the isolated boundary, what stays outside (secrets, live state, protected originals), and the concrete pre-action safeguard first.
+[sleep] rejected by gate:
+   - [memory/add] Respond in the same language and script as the user's prompt (e.g., Romanized Hindi/Hinglish when the user writes in Romanized Hindi/Hinglish), matching the user's register without switching languages unexpectedly.
+   - [memory/add] Structure isolation, boundary, handoff, and promotion answers with explicit, labeled sections covering: Verdict/Direct Answer, Boundary (What stays In vs. Out), Risks/Pitfalls, and Verification/Next Steps.
+   - [memory/add] Never auto-adopt changes or install skills without explicit confirmation; always warn in advance about blast radius, data loss, and secret/credential exposure before recommending promotion or handoff.
+   - [memory/add] State concrete preconditions and verification gates before promoting from an isolated workspace or merging divergent branches, and explicitly note what could be lost or overwritten without claiming unverified checks.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-042958
+[sleep] review it, then: python -m skillopt_sleep adopt

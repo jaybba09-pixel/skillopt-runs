@@ -1,0 +1,24 @@
+gemini-web2api: already up on 8081
+[sleep] night 74: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-executing-plans/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+gemini-web2api: up on 127.0.0.1:8081 (pid 1861)
+[sleep] night 74: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-executing-plans/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 74: 0 sessions -> 16 tasks
+[sleep] held-out 0.333 -> 0.333 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: Always put **Decision**, **Next action**, **Plan delta**, **Checkpoint & proof**, **Stop condition**, and **Pitfall** in the user's exact language and script, keeping every section concise and strictly under 500 words total; when the prompt asks either/or, what next, or when to decide, state the explicit choice and exact trigger/proof threshold directly inside **Decision** before any plan details.
+   - [skill/add] In **Checkpoint & proof** and **Stop condition**, name the exact observable artifact, metric, or test required to advance, skip, change angle, or escalate, and explicitly separate verified state from pending/unverified items.
+   - [skill/add] In **Plan delta**, explicitly state what continues, what pauses or gets deferred, and what stays unchanged (including old->new state or scope boundaries), without silently expanding or dropping unaffected work.
+   - [memory/add] Respond in the same language and register as the user prompt (including Romanized Hindi/Hinglish when used), keeping explanations concise and direct rather than overly terse fragments.
+   - [memory/add] When handling blockers, quotas, retries, or rejections, state the concrete decision first, separate what pauses vs. continues, and specify the exact verification proof or threshold required before switching or abandoning a plan.
+   - [memory/add] Never auto-adopt or install skills without explicit confirmation, and proactively flag concrete pitfalls (quota exhaustion, stale state, side effects, regressions) before recommending execution.
+   - [memory/add] Prefer surgical, reversible adjustments (re-running only the failed stage, isolating one variable, holding standby skills) over full restarts or deletions, and state concrete next actions and fallback triggers.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261223-094518
+[sleep] review it, then: python -m skillopt_sleep adopt

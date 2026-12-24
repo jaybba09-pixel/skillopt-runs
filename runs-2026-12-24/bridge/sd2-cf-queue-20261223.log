@@ -1,0 +1,20 @@
+queue start 2026-12-23T15:08:06+00:00
+written /home/hatch/workspace/skillopt/akee-bridge/tasks-general-subagent-driven-general3x.json 32
+written /home/hatch/workspace/skillopt/akee-bridge/tasks-general-criteria-first-general3x.json 32
+=== subagent-driven start 2026-12-23T15:08:06+00:00 ===
+gemini-web2api: already up on 8081
+already running pid=2059
+probe neon_echo:3 helium_echo:0
+subagent-driven attempt 1 2026-12-23T15:08:11+00:00
+subagent-driven attempt 1 exit 0 2026-12-23T15:26:17+00:00
+subagent-driven cache restored lines: 32
+=== subagent-driven done 2026-12-23T15:26:17+00:00 ===
+=== criteria-first start 2026-12-23T15:26:17+00:00 ===
+gemini-web2api: already up on 8081
+already running pid=2059
+probe neon_echo:3 helium_echo:0
+criteria-first attempt 1 2026-12-23T15:26:27+00:00
+criteria-first attempt 1 exit 0 2026-12-23T15:41:51+00:00
+criteria-first cache restored lines: 32
+=== criteria-first done 2026-12-23T15:41:51+00:00 ===
+queue end rc=0 2026-12-23T15:41:51+00:00

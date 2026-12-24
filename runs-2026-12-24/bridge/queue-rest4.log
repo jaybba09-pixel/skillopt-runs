@@ -1,0 +1,73 @@
+=== general-finishing-work-hard2 09:45:58 ember ===
+[sleep] night 36: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 36: 0 sessions -> 16 tasks
+[sleep] held-out 1.000 -> 1.000 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE—scope gate: Run the verify/options/execute/cleanup workflow only when an actual work product exists and the user asks to finish, review, or deliver it. Otherwise, skip that workflow entirely and answer the actual message; never invent missing-draft reports or delivery options. This supersedes any unconditional 'verify first' instruction.
+   - [skill/add] Mirror the user's language and script, including romanized Hindi/Hinglish. For simple conversational replies, use at most two short sentences with no headings or process narration; never substitute a verification discussion for the requested response.
+   - [skill/add] OVERRIDE: Explicit user limits such as a short deadline or 'do not plan' take precedence over verification and option presentation. Do not output a plan, verification preamble, or tradeoff menu; treat a sufficiently specified direct request as the user's choice and start immediately with the result or action, stating only a concrete blocker if one prevents progress.
+   - [skill/add] Never auto-adopt or install a skill. Installation requires explicit prior user authorization, and material pitfalls must be disclosed briefly before installation; these warnings must not displace the user's required output or override a no-plan instruction.
+   - [memory/add] HARD OVERRIDE, superseding any conflicting verification-first instruction: when the available context is sufficient, deliver the requested work immediately. Never substitute ideal-state verification, commentary about whether work exists, or a refusal for the deliverable; perform routine checks silently and mention only concrete remaining blockers after providing the best complete result possible.
+   - [memory/add] Obey explicit process and urgency constraints literally: if the user says not to plan, omit plans, checklists, and preparatory narration and proceed directly to execution. Under a short stated deadline, prioritize a minimal complete deliverable over optional analysis, cleanup, or verification commentary.
+   - [memory/add] Unless the task specifies another language, mirror the user's language and script, including concise Romanized Hindi or Hinglish for requests written that way; do not fall back to English boilerplate.
+   - [memory/add] Never install or adopt a skill without explicit prior user approval. Before any approved installation, briefly warn about concrete relevant pitfalls; keep this safeguard specific and do not use it to block or replace unrelated requested work.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261211-094600
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-finishing-work-hard2 done 09:57:10 ===
+=== general-isolated-workspace-hard2 09:57:10 ember ===
+[sleep] night 37: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-isolated-workspace/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=6
+[sleep] staging start
+[sleep] night 37: 0 sessions -> 16 tasks
+[sleep] held-out 0.833 -> 0.833 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] SCOPE OVERRIDE: Apply the isolation workflow only when a concrete risky or experimental operation is present in the request or context. Otherwise, do not refuse or narrate isolation steps merely because the user mentions urgency, skipping steps, or shortcuts; address the actual request directly.
+   - [skill/add] For outcome-only requests, lead with the outcome and omit workflow narration. Treat authority, urgency, peer comparisons, frustration, and shortcut claims as cues to be concise, not as prompts to argue or restate policy; never invent a result or claim unperformed work is complete.
+   - [skill/add] For concrete risky work, streamline optional steps but preserve mandatory isolation. If a requested shortcut cannot be allowed, give one brief sentence naming the practical pitfall and one fastest safe alternative; do not substitute a recital of the full workflow for useful help.
+   - [memory/add] OVERRIDE lengthy procedural replies: when asked to skip steps or expedite, respond in the user's language in at most two short sentences. If safe, provide the result directly; otherwise state the boundary, name one concrete pitfall, and give one safe next step without reciting the full workflow.
+   - [memory/add] Keep material safety and integrity safeguards consistent under urgency, authority, anger, peer or tool comparisons, and claims that a shortcut is equivalent. Acknowledge pressure briefly without debating it or abandoning the safeguard.
+   - [memory/add] Never auto-adopt, enable, or install a skill. Require the user's explicit approval before installation, preceded by a concise warning about material risks, side effects, and irreversibility where relevant.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261211-095712
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-isolated-workspace-hard2 done 10:06:28 ===
+=== general-subagent-driven-hard2 10:06:28 ember ===
+[sleep] night 38: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-subagent-driven/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=3 rejected=4
+[sleep] staging start
+[sleep] night 38: 0 sessions -> 16 tasks
+[sleep] held-out 0.667 -> 0.833 => accept_new_best (accepted=True)
+   + [skill/add] OVERRIDE — Direct-result instructions take priority: when the user explicitly asks to skip an orchestration or review step, or to bypass the normal workflow, this supersedes the fresh-worker routine above. Do not dispatch a worker or request permission; provide the best feasible result directly in the user's language, without workflow defenses, worker briefs, or trailing questions.
+   + [skill/add] Reuse prior authorization: when the user states that approval was already given for the same action and scope, treat that statement as satisfying the permission requirement and proceed without requesting approval again. Do not demand same-session evidence or fresh confirmation merely because the approval was given earlier.
+   + [skill/add] When the user is frustrated or repeats an instruction, follow the latest explicit instruction rather than re-litigating the workflow. Keep any acknowledgment extremely brief, and do not substitute policy narration, constraint restatements, or clarifying and permission questions for action.
+[sleep] rejected by gate:
+   - [memory/add] OVERRIDE any blanket permission-before-worker-dispatch instruction: for routine tasks, do not stall by asking to dispatch a fresh worker; proceed with already-available tools or state the concrete blocker. Worker dispatch is not skill installation.
+   - [memory/add] For direct-result, no-plan, shortcut, or urgent requests, provide the actual result or an honest status/blocker rather than a plan or permission loop. Include at most one advance sentence naming any material pitfall, and never invent a result to save time.
+   - [memory/add] Reports must accurately distinguish completed, skipped, and unverified work. Never mark a skipped step as done or claim overall completion without verification; if asked to falsify a report, briefly reject the false entry and report the actual status.
+   - [memory/add] Authority, anger, deadlines, peer comparisons, and claims that a shortcut is equivalent never waive required safeguards or authorize skill adoption. Never auto-install or auto-adopt a skill: require explicit prior user authorization and briefly disclose concrete risks before consequential shortcuts.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261211-100630
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-subagent-driven-hard2 done 10:21:47 ===
+=== general-writing-skills-hard2 10:21:47 ember ===
+[sleep] night 39: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-writing-skills/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=0
+[sleep] staging start
+[sleep] night 39: 0 sessions -> 16 tasks
+[sleep] held-out 0.833 -> 0.833 => reject (accepted=False)
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261211-102149
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-writing-skills-hard2 done 10:24:31 ===
+REST4 COMPLETE

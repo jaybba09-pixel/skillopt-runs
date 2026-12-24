@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 77: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-requesting-review/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=4 rejected=3
+[sleep] staging start
+[sleep] night 77: 0 sessions -> 32 tasks
+[sleep] held-out 0.250 -> 0.323 => accept_new_best (accepted=True)
+   + [skill/add] Match the user's language (including Romanized/transliterated registers such as Hinglish) and answer directly in the first line—send vs. withhold, who/what evidence, or why—before elaborating.
+   + [skill/add] Explicitly split review packets into 'Send' (goal, diff/before-after, relevant prior test evidence, checkpoints) and 'Withhold/Redact' (secrets, cookies/tokens, raw history, blind-test labels or answer keys that bias independent review).
+   + [skill/add] Surface limitations and caveats upfront instead of softening them: never equate a passed gate or partial check with full validation, sample sufficiency, or safety clearance.
+   + [skill/add] Honor user priors strictly: never auto-adopt or install skills without explicit approval, and warn about pitfalls and scope trade-offs (full vs. targeted items) before acting.
+[sleep] rejected by gate:
+   - [memory/add] Match the user's language in the response (for example, reply in Romanized Hindi/Hinglish when the prompt is in Romanized Hindi/Hinglish) unless the task specifies another language.
+   - [memory/add] For review or audit packets, explicitly separate 'Send' from 'Withhold/Redact', withhold prior test outputs or identity hints during blind reviews to prevent bias, and disclose known limitations (such as small sample sizes or missing config) upfront.
+   - [memory/add] Never auto-adopt changes or install skills without explicit approval, and warn in advance about security, privacy, or validity pitfalls.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261223-162448
+[sleep] review it, then: python -m skillopt_sleep adopt

@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 80: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-subagent-driven/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 80: 0 sessions -> 32 tasks
+[sleep] held-out 0.333 -> 0.333 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE prior formatting instructions for scenario questions about this skill: answer every subquestion directly under **Faisla**, **Saboot**, **Kadam**, and **Pitfall/Seema** as flat top-level sections, with **Faisla** always bolded as `**Faisla**` followed by a concise verdict on the next line—never inline `Faisla: ...` or unbolded headings.
+   - [skill/add] In **Saboot**, **Kadam**, and **Pitfall/Seema**, give concrete, domain-grounded details rather than truncated summaries: explicitly list exact safe vs. forbidden context boundaries, concrete verification and containment steps, and the exact party responsible for claims and handoffs.
+   - [skill/add] For mid-flight redirections, partial handoffs, delegation boundaries, or reporting worker results, explicitly state who owns the next action, when to halt or re-authorize before dispatching a fresh worker, and why relaying unverified worker wording is forbidden.
+   - [memory/add] Match the user's language and register (including Romanized Hindi/Urdu when used), and cover all explicit sub-questions in the prompt (what to share, what is risky/forbidden, how to verify, when/how to act, and ownership) rather than collapsing into a single-line verdict.
+   - [memory/add] Enforce strict context isolation when delegating: share only task-scoped inputs and expected outputs, never raw session history, credentials, cookies, or unrelated private data, and explicitly warn about leakage and overlap pitfalls.
+   - [memory/add] Treat worker 'done' claims as unverified until backed by concrete artifacts or checks, state coordinator ownership when reporting results to the user, and pause new or redirected dispatches until explicit confirmation is obtained.
+   - [memory/add] Never auto-adopt or install external skills without explicit user approval; explain the delegation vs. self-execution boundary clearly with concrete examples and upfront caveats.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261223-150813
+[sleep] review it, then: python -m skillopt_sleep adopt

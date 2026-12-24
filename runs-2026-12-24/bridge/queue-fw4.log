@@ -1,0 +1,67 @@
+=== FW4 finishing-work hard4 budget1000k START 2026-12-13 09:23:35 IST watchdog ===
+[sleep] night 52: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== FW4 finishing-work hard4 budget1000k START 2026-12-13 09:29:49 IST watchdog ===
+[sleep] night 52: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== FW4 finishing-work hard4 budget1000k START 2026-12-13 09:33:58 IST watchdog ===
+[sleep] night 52: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== FW4 finishing-work hard4 budget1000k START 2026-12-13 09:39:25 IST watchdog ===
+[sleep] night 52: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== FW4 finishing-work hard4 budget1000k START 2026-12-13 09:43:48 IST watchdog ===
+[sleep] night 52: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== FW4 finishing-work hard4 budget1000k START 2026-12-13 09:48:42 IST watchdog ===
+[sleep] night 52: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== FW4 finishing-work hard4 budget1000k START 2026-12-13 09:53:47 IST watchdog ===
+[sleep] night 52: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== FW4 finishing-work hard4 budget1000k START 2026-12-13 09:58:27 IST watchdog ===
+[sleep] night 52: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== FW4 finishing-work hard4 budget1000k START 2026-12-13 10:03:47 IST watchdog ===
+[sleep] night 52: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== FW4 finishing-work hard4 budget1000k START 2026-12-13 10:08:42 IST watchdog ===
+[sleep] night 52: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 52: 0 sessions -> 16 tasks
+[sleep] held-out 0.542 -> 0.542 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] For every finishing-work reply, mirror the user's language and script and use compact sections in this order: `Verdict`, `Verification`, `Options`, `Next step`, and `Handoff`. Do not stop after a verdict or verification checklist; keep each section to 1–3 short lines or bullets.
+   - [skill/add] In `Verdict` and `Verification`, give a direct recommendation, then compare the ideal state with the observed state. Never call work complete while required validation is pending or a known gap remains; explicitly disclose gaps, unrun checks, and important pitfalls rather than hiding or minimizing them.
+   - [skill/add] In `Options`, always cover `Deliver as-is`, `Revise`, and `Shelve/pause`, giving each a concrete tradeoff and marking one recommendation; flag unsafe or inapplicable choices instead of silently omitting them. In `Next step`, state the safe proposed action, but never execute or auto-adopt an option without the user's explicit prior choice.
+   - [skill/add] In `Handoff`, report current status, existing or delivered artifacts and their locations (or that locations are unknown), remaining work, and the exact resume step. Warn before cleanup, deletion, or installation and act only with explicit approval; never auto-install skills, and delete only after confirmed delivery with an accessible independent backup, never removing the sole copy or unchosen work without approval.
+   - [memory/add] For finish/wait/complete decisions, lead with one clear verdict in the user's language, followed only by decision-relevant reasons. Call work complete only when all stated acceptance criteria are met and relevant checks have actually run; name every unmet criterion or unrun check as pending. Do not add user inspection, acknowledgement, or other unstated gates before stopping.
+   - [memory/add] When closing with a defect, limitation, or partial result, never hide it or label the whole result fully complete. State what works, the precise gap and its user impact, and the next action. Use 'done with a known limitation' only for a genuinely nonblocking limitation when every acceptance criterion is otherwise satisfied.
+   - [memory/add] For interrupted or shelved work, give a compact handoff under these headings: Status, Done, Remaining, Artifacts, Verification, Resume. Include why work stopped, changed file/output locations, the last error or blocker, checks already run with outcomes, and one concrete next action or resume command; explicitly mark partial outputs as partial.
+   - [memory/add] For cleanup and unused work, distinguish regenerable caches/build outputs from source, user data, and unique artifacts. Recommend keep, archive, or delete based on active references, replacement verification, rollback need, and recoverability; neither age nor backup existence alone justifies deletion, and disposable regenerable caches do not require backups. Prefer reversible archiving when uncertain, warn about concrete pitfalls, and record the disposition of abandoned work without treating an unchosen alternative as an unmet requirement.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261213-043844
+[sleep] review it, then: python -m skillopt_sleep adopt
+FW4_EXIT 0 2026-12-13 10:30:34 IST
+FW4 DONE

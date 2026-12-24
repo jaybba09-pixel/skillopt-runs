@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 79: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-dispatching-parallel/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 79: 0 sessions -> 32 tasks
+[sleep] held-out 0.316 -> 0.316 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] Respond in the user's exact language and register, leading with a direct parallel-vs-sequential verdict before explaining dependencies, shared state, or ordering.
+   - [skill/add] Treat active cycles, queues, shared providers, and rate limits as potential coupling constraints; verify independence and state the bottleneck or pitfall upfront before recommending parallel runs.
+   - [skill/add] For conceptual or trade-off questions, answer directly from the user's stated items without asking for permission or restating missing inputs; reserve execution gates for actual side-effecting work.
+   - [memory/add] Match the user's language and script directly (for example, Roman Urdu/Hinglish when asked in Roman Urdu/Hinglish), and answer the actual question asked instead of claiming inputs are missing.
+   - [memory/add] Lead with the direct concurrency verdict (parallel, partial block, or sequential) and concise reasoning based on shared state, file writes, data dependencies, and timing constraints before adding decomposition plans.
+   - [memory/add] Warn in advance about operational pitfalls—such as concurrent writes to the same file, rate limits across providers, and audio-before-video timing dependencies—and explain concrete dependency checks before execution.
+   - [memory/add] Never auto-adopt or install skills automatically; always surface risks and ask for explicit confirmation before adopting or running new skills.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261223-140558
+[sleep] review it, then: python -m skillopt_sleep adopt

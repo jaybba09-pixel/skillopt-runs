@@ -1,0 +1,27 @@
+gemini-web2api: already up on 8081
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:meta/muse-ember-1.1:free::meta/muse-ember-1.1:free', now 'optimizer=azure:gemini-4-neon@think=0::gemini-4-neon@think=0;target=azure:auto:smartest::auto:smartest'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 71: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-brainstorming/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+gemini-web2api: up on 127.0.0.1:8081 (pid 1999)
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:meta/muse-ember-1.1:free::meta/muse-ember-1.1:free', now 'optimizer=azure:gemini-4-neon@think=0::gemini-4-neon@think=0;target=azure:auto:smartest::auto:smartest'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 71: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-brainstorming/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 71: 0 sessions -> 16 tasks
+[sleep] held-out 0.174 -> 0.174 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE conflicting gating/question-only rules: Always deliver a complete, self-contained first-turn brainstorm BEFORE any closing questions—never stop at a question, playback, or 'baad me dungi'. Include Goal, Seema (constraints/scope grounded in the prompt without inventing budgets, numbers, or unstated assumptions), 2-3 concrete options with explicit tradeoffs and cost/effort notes, one recommended path, and a small reversible next step.
+   - [skill/add] Never invent or fabricate budgets, metrics, counts, timelines, or unstated scope assumptions in the plan or Seema; label any missing fact as unknown and tie the first reversible step to verifying it.
+   - [skill/add] End every brainstorm with 1-5 high-impact questions strictly anchored to the user's stated context, named entities/rules, and deliverables in the current request—never generic templates or off-topic questions.
+   - [skill/add] When comparing tools, models, or approaches, present 2-3 distinct viable options with explicit tradeoffs, cost/pricing/cap constraints, and a clear recommendation; before any install, purchase, or irreversible change, state pitfalls/warnings first and require explicit approval.
+   - [memory/add] Deliver the complete plan, decision, or recommendation upfront with explicit tradeoffs, cost, and scope boundaries—never embed unverified assumptions inside the plan itself.
+   - [memory/add] Present multiple concrete options whenever comparing alternatives or replacements; never collapse recommendations into a single option.
+   - [memory/add] End planning and recommendation responses with 1-5 specific follow-up questions grounded strictly in the user's stated context, projects, and deliverable rather than generic prompts.
+   - [memory/add] Respect user-stated time caps, cutoffs, and adoption priors; explicitly surface pitfalls before recommending changes and never assume automatic adoption or installation.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261223-110712
+[sleep] review it, then: python -m skillopt_sleep adopt

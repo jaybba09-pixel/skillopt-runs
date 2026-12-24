@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 72: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-systematic-debugging/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=4 rejected=4
+[sleep] staging start
+[sleep] night 72: 0 sessions -> 16 tasks
+[sleep] held-out 0.285 -> 0.375 => accept_new_best (accepted=True)
+   + [skill/add] Match the user's language and register (including Hinglish or Romanized Hindi/Urdu) naturally from the first sentence without switching into formal English phase headers unless requested.
+   + [skill/add] Directly answer the user's specific candidate causes and first diagnostic test in the opening lines before expanding into the 5 debugging phases.
+   + [skill/add] Define concrete, observable evidence or metrics for each hypothesis in the isolation step, showing how to rule out one candidate cause at a time.
+   + [skill/add] State the order of tests explicitly when multiple variables are listed, explaining why the first check is chosen and what outcome falsifies each hypothesis.
+[sleep] rejected by gate:
+   - [memory/add] For multi-cause troubleshooting, commit to a ranked hypothesis order, name the single first test to run, and define the exact falsifiable evidence (metric or observation) that confirms or rules out each cause.
+   - [memory/add] Isolate variables one at a time using controlled A/B or baseline-vs-change comparisons (holding other factors fixed) before blaming a single cause, and state expected confounder signals.
+   - [memory/add] Match the user's language and register (including Hinglish/Roman Hindi when used) and lead directly with the diagnostic decision rule rather than generic preamble.
+   - [memory/add] Never auto-adopt or install skills without asking first, and warn in advance about operational pitfalls or irreversible side effects before recommending changes.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261223-115723
+[sleep] review it, then: python -m skillopt_sleep adopt

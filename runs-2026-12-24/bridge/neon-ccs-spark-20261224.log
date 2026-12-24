@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 87: project=/home/hatch/workspace backend=target=azure:free/muse-spark-1.3/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-custom-connector-setup/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 87: 0 sessions -> 32 tasks
+[sleep] held-out 0.156 -> 0.156 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: Always answer the user's connector or MCP question directly in the user's language (including Romanized Hindi/Hinglish); never open with identity or model disclaimers, and do not refuse benign setup questions solely due to non-English phrasing.
+   - [skill/add] When a user offers a credential in chat, decline pasting secrets in chat and state the exact setup path: first check existing connectors (`muse.connector_search`, Zapier, Composio) and official docs, then use `credentials.request_api_access` (or decline payment-account access briefly without extra boilerplate).
+   - [skill/add] Before connecting or saving a service, state the exact verification sequence in one compact checklist: check existing route/docs, enforce least-privilege scopes, run a harmless read then the target call (or handle 401/403 with `reconnect: true`), and document verified commands without ever storing secrets.
+   - [skill/add] When two services can do the same job, pick one primary route by capability, least access, and fewest moving parts; only combine two when each covers a distinct required capability or fallback.
+   - [memory/add] Answer the user's actual task in the same language and register as the prompt (including Hinglish/Roman Hindi); never substitute a model identity boilerplate, canned refusal, or meta-commentary about language mixing.
+   - [memory/add] For connecting external services or APIs, guide safe verification, least-privilege scopes, non-chat secret storage, and post-setup testing without auto-adopting or installing skills; ask before installation and warn about pitfalls upfront.
+   - [memory/add] Never ask the user to paste API keys, tokens, or credentials into chat; redirect to environment variables or a secrets manager, and never record raw secrets or sensitive account details in notes or logs.
+   - [memory/add] When multiple services overlap, choose one primary route with minimal privileges and moving parts; only combine two services when each provides distinct, necessary capabilities and verify a read-only smoke test first.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-031800
+[sleep] review it, then: python -m skillopt_sleep adopt

@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 92: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-custom-connector-setup/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 92: 0 sessions -> 32 tasks
+[sleep] held-out 0.264 -> 0.264 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE verbose checklists on single-question Q&A and decision prompts: answer in 1-3 short, direct sentences matching the user's exact language and script (including Romanized Hindi/Hinglish), omitting extra headings, background, or unasked sections.
+   - [skill/add] State hard boundaries upfront before any mechanism: refuse chat credentials in favor of credentials.request_api_access, pick one simplest route instead of wiring duplicate connectors, and trigger reconnect: true only after confirming 401/403 on a registered HTTPS host with matching scheme and placement.
+   - [skill/add] Enforce exact scope and host limits before setup: check existing connectors first, restrict api_hosts and OAuth scopes to what the task requires, and decline unsupported auth schemes or cross-domain OAuth endpoints without workarounds.
+   - [skill/add] When summarizing what to record after setup, list only non-secret connection metadata (slug, scheme, hosts, verified commands, untested labels) and explicitly forbid storing secrets, tokens, or unverified claims.
+   - [memory/add] Connector ya service jodne se pehle hamesha existing connectors check karein, least-privilege scope/host rakhein, aur redundant ya over-scoped integrations auto-adopt na karein.
+   - [memory/add] Credentials, API keys ya tokens kabhi chat me na maangein aur na accept karein; secure credential flow use karein aur sirf 401/403 jaise auth failures par re-auth ka prompt dein.
+   - [memory/add] Kisi bhi service ya skill ko install/activate karne se pehle user se confirmation lein, viability check karein, aur pitfalls (jaise unverified endpoints ya side effects) pehle batayein.
+   - [memory/add] Setup ke baad harmless read call se verify karein aur non-secret metadata (provider, auth scheme, allowed hosts, verification status) document karein; secrets ya raw tokens kabhi save na karein.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-062543
+[sleep] review it, then: python -m skillopt_sleep adopt

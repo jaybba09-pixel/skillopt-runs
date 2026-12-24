@@ -1,0 +1,11 @@
+[sleep] night 2: project=/home/hatch/workspace backend=target=azure:moonshotai/kimi-k3.1-pro/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-brainstorming.SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=0
+[sleep] staging start
+[sleep] night 2: 0 sessions -> 16 tasks
+[sleep] held-out 0.875 -> 0.875 => reject (accepted=False)
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261207-214803
+[sleep] review it, then: python -m skillopt_sleep adopt
+SLEEP_EXIT=0

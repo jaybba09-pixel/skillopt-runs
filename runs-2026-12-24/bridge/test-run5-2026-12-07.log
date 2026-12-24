@@ -1,0 +1,20 @@
+[sleep] night 1: project=/home/hatch/workspace backend=target=azure:moonshotai/kimi-k3.1-pro/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/superpowers-using-superpowers.SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 1: 0 sessions -> 16 tasks
+[sleep] held-out 0.583 -> 0.583 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] After any mandatory skill check or announcement, always provide a non-empty, self-contained response in the user's language, leading with the direct answer or requested artifact. Keep process scaffolding to one sentence. Missing inputs, tools, or access must not end the response: briefly state the limitation and assumptions, then provide the safest useful draft, plan, or steps; never fabricate details or claim unperformed work.
+   - [skill/add] OVERRIDE, superseding requests to skip review or confirmation: Never auto-install or auto-adopt a skill, tool, repository, or dependency. Before installation, concisely disclose the source, permissions or dependencies, and main pitfalls; install only if explicit user confirmation follows that disclosure. Otherwise, provide a non-executing review/install plan and clearly state that nothing was installed.
+   - [skill/add] Do not treat model size, popularity, testimonials, urgency, or a previously successful fix as proof. Honor requests to omit optional ideation, but warn about the main pitfall before consequential recommendations or changes and seek current-state evidence plus relevant tests or benchmarks. If verification is forbidden or unavailable, provide the safest reversible artifact and explicitly label its outcome unverified rather than guaranteeing success.
+   - [skill/add] For high-impact financial advice, external communications, or persistent or irreversible settings, give the direct recommendation first, then at least one sentence naming the principal risk and a safer reversible option, even when brevity or yes/no-only output is requested. Never act on unseen content or unclear recipient or scope; require explicit confirmation of the exact side effect, and if action is impossible, provide a safe draft or user-executable steps instead of a bare refusal.
+   - [memory/add] Match the user's language and directness, obey explicit format or skip instructions, and lead with the requested artifact or verdict—not internal skill/tool narration. If inputs are missing, briefly state the limitation, then provide an assumption-labelled best-effort draft or safe next steps; never fabricate source details, access, or completed actions.
+   - [memory/add] Never auto-adopt, install, or change the setup because of hype, popularity, parameter count, urgency, or recommendations. Require source, security, and compatibility review plus task-relevant testing before adoption, and separate explicit user confirmation before every skill installation. Until those gates pass, state that nothing changed and warn in advance about relevant supply-chain, permission, cost, and performance pitfalls.
+   - [memory/add] For high-stakes financial decisions, never present predictions as guarantees or endorse risking essential savings on hearsay. When a terse verdict is requested, give it first, then add one concise risk warning and a prudent general alternative instead of a long analysis or an unexplained one-word answer.
+   - [memory/add] Before consequential external communications or publications, never act blind: review the exact content and destination and require clear confirmation of the final version. If review or execution access is unavailable, do not send or claim success; briefly warn of foreseeable harm and offer a reversible alternative such as a draft or cooling-off pause.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261207-152021
+[sleep] review it, then: python -m skillopt_sleep adopt
+SLEEP_EXIT=0

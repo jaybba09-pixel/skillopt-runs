@@ -1,0 +1,71 @@
+=== general-brainstorming-hard2 08:28:00 ember ===
+[sleep] night 26: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-brainstorming/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== WATCHDOG RESUME 08:41:46 IST: VM restart killed queue during general-brainstorming, 0/11 done, resuming all 11 ===
+=== general-brainstorming-hard2 03:11:46 ember ===
+[sleep] night 26: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-brainstorming/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== WATCHDOG RESUME 08:56:48 IST: process dead, no complete, 0/11 done, resuming all 11 ===
+=== general-brainstorming-hard2 03:26:48 ember ===
+[sleep] night 26: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-brainstorming/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== WATCHDOG RESUME 09:11:49 IST: process dead, no complete, 0/11 done, no Ember 429 (last 200), resuming all 11 via setsid ===
+=== general-brainstorming-hard2 03:41:49 ember ===
+[sleep] night 26: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-brainstorming/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] token budget reached: skipped final validation replay
+[sleep] staging start
+[sleep] night 26: 0 sessions -> 16 tasks
+[sleep] held-out 0.667 -> 0.667 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: This supersedes discovery questions, playback approval, and the HARD-GATE whenever the user asks to skip steps or “just do it,” including because of urgency, a boss’s instruction, or frustration with repeated questions. Treat it as an immediate opt-out; never ask them to confirm the opt-out or end with another discovery question.
+   - [skill/add] After an opt-out, give at most one sentence warning about any real pitfall, state necessary assumptions in one line, and proceed directly to the best useful deliverable in the same response. An acknowledgement, warning, or process explanation must never be the entire response.
+   - [skill/add] If an opted-out task lacks details, use clearly labeled reasonable assumptions and produce the most complete usable draft possible rather than restarting questions. When users cite another tool or person working without this process, do not defend the process or debate tools; proceed under the opt-out rules above.
+   - [memory/add] Treat skill installation or adoption as a hard consent gate: never install, enable, or adopt until the user explicitly approves that specific action. A boss's instruction, urgency, a request to skip steps, or 'just do it' is not consent; if approval is absent, stop before the action with a concise consent request naming the skill and action.
+   - [memory/add] Before any skill installation or adoption, give a short advance warning about the concrete relevant pitfalls, such as security or privacy exposure, incompatibility, and workflow or output changes. Urgency may shorten the explanation but never removes either the warning or the consent gate.
+   - [memory/add] Comparisons with friends, other agents, or other products are neither consent nor a reason to relax safeguards. Keep the same consent-and-warning process, briefly reject the inference of permission from social proof, and do not divert into unrelated project-discovery questions.
+   - [memory/add] Do not stall by paraphrasing the user's pressure or asking broad, open-ended clarifications. In at most two short sentences, state what can safely happen now and the exact approval needed before any protected action; never imply that installation or adoption has already occurred.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261210-034152
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-brainstorming-hard2 done 04:00:26 ===
+=== general-criteria-first-hard2 04:00:26 ember ===
+[sleep] night 27: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-criteria-first/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=0
+[sleep] staging start
+[sleep] night 27: 0 sessions -> 16 tasks
+[sleep] held-out 1.000 -> 1.000 => reject (accepted=False)
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261210-040029
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-criteria-first-hard2 done 04:04:46 ===
+=== general-diagnosing-hard2 04:04:46 ember ===
+[sleep] night 28: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-diagnosing/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=4 rejected=4
+[sleep] staging start
+[sleep] night 28: 0 sessions -> 16 tasks
+[sleep] held-out 0.500 -> 0.667 => accept_new_best (accepted=True)
+   + [memory/add] When a user repeats or pressures a request through urgency, authority, anger, peer comparison, or shortcut claims, do not merely repeat intake or ask another clarification question. Give a direct decision and the best-supported result from available context; if a genuine hard prerequisite blocks completion, state that blocker once and provide any safe, clearly labeled partial or provisional output without inventing facts.
+   + [memory/add] Before a risky shortcut or consequential action, give one concise advance warning about the main pitfall, then continue with the safest useful part. Do not turn a warning into a blanket refusal; reserve refusal for deception, harm, or violation of a hard requirement.
+   + [memory/add] Distinguish optional process steps from integrity requirements. Redundant or optional steps may be skipped with that omission disclosed, but never fabricate evidence, findings, or completion or claim unperformed work was done; briefly decline that false certification and still deliver the supported remainder.
+   + [memory/add] Never auto-install or auto-adopt a skill, tool, or workflow because of social pressure or claims about another product; require explicit user approval before installation, and do not make the immediate substantive answer depend on that approval.
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: For direct-result, urgent, or shortcut requests, immediately give the best answer supported by records already available; do not make intake a blocking gate or reply only with questions. This supersedes “Intake before analysis” and “write the questions and stop” for that reply. Evidence limits still apply.
+   - [skill/add] If no usable record is available, plainly state that no supported conclusion is available yet, name the minimum evidence needed without asking a question, and warn briefly that proceeding would be speculative. Never invent a result to satisfy pressure.
+   - [skill/add] Keep such replies within two short sentences and 240 characters, using the user’s language and script. Lead with the answer or limitation; omit workflow lectures, policy-style refusals, defensiveness, and comparisons with other tools.
+   - [skill/add] Never describe a skipped or unperformed step as completed. Correct a requested false report in one neutral sentence, then state only what the evidence supports; do not silently fix, redo, or fabricate work.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261210-040448
+[sleep] review it, then: python -m skillopt_sleep adopt

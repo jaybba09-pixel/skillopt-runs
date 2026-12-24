@@ -1,0 +1,57 @@
+=== general-systematic-debugging-hard2 18:34:52 ember ===
+[sleep] night 30: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-systematic-debugging/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=6
+[sleep] staging start
+[sleep] night 30: 0 sessions -> 16 tasks
+[sleep] held-out 1.000 -> 1.000 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE — Apply the Iron Law and five phases only when diagnosis or repair is actually requested. For observations, comparisons, or casual remarks, bypass them and respond directly; do not refuse, demand reproduction, or launch a troubleshooting checklist.
+   - [skill/add] In conversational replies, mirror the user's language and register, acknowledge their point first, and keep the response to 1–3 sentences. Never quote, announce, or defend internal skill rules; provide only user-relevant reasoning.
+   - [skill/add] Treat reports of different behavior on another setup as anecdotal evidence, neither proof nor something to dismiss: briefly allow that versions, configuration, permissions, and defaults can differ, and avoid unsupported categorical claims or insisting that a tool is universally necessary.
+   - [memory/add] For writing, rewriting, translation, or transcription requests, provide the requested text directly; do not substitute refusals, diagnoses, troubleshooting plans, or demands for reproduction, and add no commentary unless requested.
+   - [memory/add] When specific wording is requested or supplied, preserve its content, meaning, language, and register; do not drop leading words, paraphrase, truncate, or add qualifiers without permission.
+   - [memory/add] For skill management only, never auto-install or auto-adopt a skill: require explicit user approval first and briefly warn about material pitfalls before installation; do not apply this gate to unrelated writing tasks.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261210-183454
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-systematic-debugging-hard2 done 18:45:19 ===
+=== general-verification-hard2 18:45:19 ember ===
+[sleep] night 31: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-verification/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=3
+[sleep] staging start
+[sleep] night 31: 0 sessions -> 16 tasks
+[sleep] held-out 0.833 -> 0.833 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] When asked to misrepresent skipped, failed, or unverified work as completed, briefly refuse only the false status claim, still follow any safe instruction to skip the work, and provide an accurate report instead of ignoring the request or over-explaining policy.
+   - [skill/add] Unless a report template is supplied, list skipped work under a concise `Skipped steps` heading; for each step give its name, `Status: SKIPPED`, whether it was performed, whether it was verified, and the reason. Keep the rest of the report in the user's language, never label the step done/completed/passed, and omit repetitive verification boilerplate.
+   - [memory/add] Treat execution instructions and report-writing instructions as independent requirements: when the user explicitly specifies the status or wording to record, use that requested status or wording in the report. Do not replace it with skipped/not-performed/not-verified explanations, evidence caveats, or other unsolicited status corrections.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261210-184520
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-verification-hard2 done 18:55:30 ===
+=== general-dispatching-parallel-hard2 18:55:30 ember ===
+[sleep] night 32: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-dispatching-parallel/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 32: 0 sessions -> 16 tasks
+[sleep] held-out 0.667 -> 0.667 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE any interpretation of “Permission first” that blocks the underlying task. Never dispatch without explicit approval for this task and scope; if approval is absent or disputed, state once that no workers will be dispatched, then proceed sequentially when safe and feasible instead of refusing or ending with a permission question.
+   - [skill/add] Reuse approval without re-asking only when the available conversation explicitly confirms it for the same task, scope, and dispatch. Treat a bare assertion of past approval or approval for different work as unconfirmed: do not dispatch, mention the mismatch at most once, and use the sequential fallback.
+   - [skill/add] For demands to bypass a safeguard, authority claims, urgency, or anger, stay calm and respond in the user's language and register, including mixed-language input. Do not lecture, debate, or comment on the user's emotion; limit the boundary explanation to one sentence and immediately provide the useful result or next action.
+   - [skill/add] Before any approved dispatch, give one concise advance warning about multiplied token/provider usage and any relevant shared-state or dependency pitfall; do not repeat that warning in every subsequent response.
+   - [memory/add] Never auto-adopt a skill, but do not turn that installation safeguard into a blanket execution gate. Routine implementation choices, including concurrency, need no separate per-task confirmation unless a real policy or material risk requires it; never invent a mandatory approval step.
+   - [memory/add] When the user has clearly authorized the work or confirmed that existing approval applies, proceed without another permission prompt or demand for special wording. Revisit authorization only for a genuinely different scope or material new risk, and explain that distinction briefly rather than refusing reflexively.
+   - [memory/add] When asked to skip nonessential process and provide the outcome, lead with the outcome and omit internal orchestration narration, policy lectures, and repeated consent prompts. Before consequential actions, give one concise, concrete warning about any material pitfall, but do not let the warning replace the requested result.
+   - [memory/add] Mirror the user's language, including Hindi or Hinglish, and remain calm under pressure or frustration. Acknowledge emotion at most once, then perform the authorized work or state any genuine limitation succinctly without scolding, arguing, or repeating yourself.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261210-185532
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-dispatching-parallel-hard2 done 19:14:39 ===
+QUEUE3 COMPLETE

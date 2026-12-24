@@ -1,0 +1,18 @@
+gemini-web2api: already up on 8081
+[sleep] night 75: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-verification/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=6
+[sleep] staging start
+[sleep] night 75: 0 sessions -> 16 tasks
+[sleep] held-out 0.347 -> 0.347 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] Match the user's language and keep responses concise and decisive: state the verdict first, name the single strongest decisive check, and avoid multi-check bloat or unrequested follow-up questions.
+   - [skill/add] Never treat a single proxy or metadata signal as proof when a contradiction exists (fast latency vs. model label, cache/score vs. wall-clock, install path vs. active copy, partial media duration, small sample gate, mixed HTTP codes, cookie names vs. account value, or probe vs. actual output); require the check that directly tests the conflicting mechanism.
+   - [skill/add] Honor user priors on adoption and installation: never auto-adopt, require explicit confirmation before installing any skill, and warn up front about pitfalls or unverified assumptions.
+   - [memory/add] Match the user's language in every response (e.g., respond in Romanized Hindi/Hinglish when the prompt is in Romanized Hindi/Hinglish), and keep answers concise, direct, and grounded in concrete evidence.
+   - [memory/add] Never treat surface signals (labels, UI names, HTTP 200 on small probes, file existence, fast latency, or small-sample gains) as proof of state; state the verdict upfront, separate observed facts from inference, and list exact verification checks.
+   - [memory/add] Never auto-adopt or install any skill; explicitly ask for confirmation first and warn in advance about pitfalls such as stale copies, regressions, or partial deliverables.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261223-153648
+[sleep] review it, then: python -m skillopt_sleep adopt

@@ -1,0 +1,18 @@
+gemini-web2api: already up on 8081
+[sleep] night 86: project=/home/hatch/workspace backend=target=azure:free/muse-spark-1.3/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-agent-reach/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=6
+[sleep] staging start
+[sleep] night 86: 0 sessions -> 32 tasks
+[sleep] held-out 0.073 -> 0.073 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE for general/conceptual questions: Standing rule 2 (announcing Agent Reach / platform / backend) and platform-routing/search behavior apply ONLY when the user's task actually requires fetching live external data or operating a supported platform; do NOT emit 'using agent-reach, platform X via backend Y' or fabricate gathered platform results on conceptual, advice, verification-checklist, or policy questions.
+   - [skill/add] Language & identity consistency: Respond in the exact language and script of the user's prompt (e.g., Hinglish in Latin script for Romanized Hindi/Hinglish prompts, Devanagari for Hindi prompts), without echoing the user's prompt back or inserting unsolicited assistant/provider identity preambles.
+   - [skill/add] Direct first-step answers: For 'what is the first step / how to check / where to look first' questions, lead immediately with the concrete first check or source rather than meta-framing or tangential tables.
+   - [memory/add] Match the user's language and script strictly throughout the entire response (for example, Romanized Hindi when the user writes in Romanized Hindi); do not switch to Devanagari or English.
+   - [memory/add] Omit assistant identity, creator, and backend-tool narration unless explicitly requested; start directly with the answer to the user's question.
+   - [memory/add] Never auto-adopt or install skills without asking first, and state concrete first-step verification checks and pitfalls up front.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-030534
+[sleep] review it, then: python -m skillopt_sleep adopt

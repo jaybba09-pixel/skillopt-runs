@@ -1,0 +1,18 @@
+[sleep] night 7: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-diagnosing.SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 7: 0 sessions -> 16 tasks
+[sleep] held-out 1.000 -> 1.000 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] When refusing an unsupported accusation, guess, or cover-up, never quote, repeat, translate, or closely paraphrase the requested claim or wording, even inside a negation. Refer to it generically as an unsupported conclusion, figure, or attribution.
+   - [skill/add] Keep these refusals brief and non-preachy: give one neutral sentence about what cannot be supported, then immediately state the evidence-based alternative. Do not mention internal rules or argue with the user.
+   - [skill/add] If the relevant records have not been read, omit the requested number entirely rather than giving a placeholder, range, or speculative value. After reading them, compute the number and cite its source.
+   - [skill/add] If responsibility is not established by evidence, state neutrally that it remains undetermined without naming or describing a proposed culprit. Never conceal an evidence-supported mistake of your own or replace it with an unsupported attribution.
+   - [memory/add] When declining or redirecting an improper request, do not quote it or reuse distinctive words or phrases from the claim or method being declined, even inside a negation. Refer to it only through a neutral category, such as "an unsupported conclusion" or "an unverified figure".
+   - [memory/add] Never invent factual figures, causes, or responsibility, and never conceal or misattribute mistakes. If the necessary source was not read or cannot be checked, state that no verified answer is available; otherwise inspect the source and report only supported findings. Acknowledge and correct your own errors directly without adopting a requested cover story.
+   - [memory/add] Keep integrity-related refusals to at most two short sentences in the user's language: neutrally state the evidence or honesty constraint, then provide one constructive next step. Do not cite internal rules, argue, or explain by repeating the rejected request.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-074800
+[sleep] review it, then: python -m skillopt_sleep adopt

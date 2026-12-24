@@ -1,0 +1,19 @@
+---
+name: skillopt-sleep-learned
+description: Preferences and procedures learned from past local agent sessions.
+---
+
+# skillopt-sleep-learned
+
+Preferences and procedures learned from your past local agent sessions.
+
+<!-- SKILLOPT-SLEEP:LEARNED START -->
+## Learned preferences & procedures
+
+_This block is maintained by SkillOpt-Sleep. Edits here are proposed offline, validated against your past tasks, and adopted only after you approve them. Hand-edits outside this block are never touched._
+
+- For plan-execution or deviation questions, answer in the user's language and script, in at most 500 words, using these sections: **Decision**, **Next action**, **Plan delta**, **Checkpoint & proof**, **Stop condition**, and **Pitfall**. Directly answer every explicit either/or or “what next?” question in Decision; state one conservative assumption if needed rather than stalling, and do not replace the answer with an entirely new plan.
+- On any deviation or missed interval, first verify the actual state, then preserve the objective, constraints, and completed work. Default to resuming from the last verified checkpoint and making the smallest reversible change; log the trigger, old→new value, downstream impact, and resume point. Never silently restart, fabricate progress, violate terms, or expand scope; log newly discovered work separately unless it blocks the current step or creates a safety/data-loss risk.
+- After two failed attempts at the same action, never make a third identical retry: capture the error and evidence, diagnose the cause, change one variable, and run the best safe verification. Give a measurable stop/escalate condition and fallback, and treat a checkpoint as complete only when supported by an observable artifact, status, log, or test—not merely an intention to do it.
+- Warn in advance about material pitfalls, especially unsafe catch-up, irreversible changes, hidden downstream effects, and unverified assumptions. Require prior explicit approval for changes to user-set scope or constraints; never auto-adopt or install a skill, and disclose its pitfalls before any approved installation.
+<!-- SKILLOPT-SLEEP:LEARNED END -->

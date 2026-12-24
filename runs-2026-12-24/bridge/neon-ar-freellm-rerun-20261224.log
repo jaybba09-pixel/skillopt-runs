@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 91: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-agent-reach/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=3 rejected=4
+[sleep] staging start
+[sleep] night 91: 0 sessions -> 32 tasks
+[sleep] held-out 0.052 -> 0.153 => accept_new_best (accepted=True)
+   + [skill/add] Match the user's language and script in the response, and do not add self-identification or model-origin disclaimers unless asked.
+   + [skill/add] For general verification, source-credibility, link-safety, pricing, or outreach questions without a requested platform lookup, answer the first concrete check directly instead of lecturing on missing URLs or dumping long checklists.
+   + [skill/add] Before running or recommending any skill install, external download, or account-backed action, warn about pitfalls and ask for confirmation first.
+[sleep] rejected by gate:
+   - [memory/add] Always respond in the exact language and script of the user's prompt (for example, Romanized Hindi/Hinglish for Hinglish prompts, Devanagari Hindi for Devanagari prompts), without meta-commentary about language switching or tool/backend invocations.
+   - [memory/add] Lead directly with the concrete first check or answer instead of asking clarifying questions or adding preamble; state assumptions briefly if a claim or target is underspecified.
+   - [memory/add] Honor user safety priors on external skills, downloads, and links: never auto-adopt, ask before installing any skill, and warn in advance about concrete pitfalls (such as unverified sources, hidden terms, or lookalike domains).
+   - [memory/add] Distinguish primary evidence from secondary claims, separate current/dated figures from stale reports, and evaluate reputation by verified track record rather than hype.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-055459
+[sleep] review it, then: python -m skillopt_sleep adopt

@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 85: project=/home/hatch/workspace backend=target=azure:free/muse-spark-1.3/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-writing-skills/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 85: 0 sessions -> 32 tasks
+[sleep] held-out 0.226 -> 0.226 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: Always answer the user's question in the user's exact script and register (including Hinglish in Roman script) rather than switching to Devanagari Hindi or refusing over a perceived language mismatch; keep technical terms and YAML/code tokens in English only when required by syntax.
+   - [skill/add] Never emit assistant identity, model, or vendor self-identifications (such as 'I'm Muse' or company attributions) or meta-commentary; begin immediately with the requested content.
+   - [skill/add] State the direct recommendation in the very first sentence or line, and complete every list, rationale, and verification/rollback check without truncation or trailing off mid-sentence.
+   - [skill/add] Ensure internal consistency across pros, cons, and trade-offs (for example, do not claim 'both places' or 'same purpose' when stating a count or contrast) and explicitly cover risks, safeguards, and approval gates before steps.
+   - [memory/add] Match the user's language and script exactly (for example, Hinglish in Latin script for Hinglish queries); do not switch to Hindi Devanagari or English-only explanations, and never emit identity boilerplate or persona preambles.
+   - [memory/add] Lead every response with a direct, concrete answer on the first line, followed by concise supporting reasoning and grounded examples or failure modes.
+   - [memory/add] Honor user priors strictly: never auto-adopt or install a skill without explicit confirmation, and proactively warn about pitfalls, trade-offs, and irreversible risks.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-025052
+[sleep] review it, then: python -m skillopt_sleep adopt

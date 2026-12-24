@@ -1,0 +1,9 @@
+=== using-superpowers start 2026-12-24 06:44:30 UTC ===
+kimi cache lines: 32
+already running pid=1811
+probe neon_echo=3 helium_echo=0
+proxy log lines before: 9557
+freellm requests max id before: 4466
+using-superpowers rc=0 duration_s=583 end 2026-12-24 06:54:18 UTC
+kimi cache restored lines: 32
+DONE 2026-12-24 06:54:18 UTC

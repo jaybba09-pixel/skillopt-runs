@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:gemini-4-neon@think=0::gemini-4-neon@think=0;target=azure:auto:smartest::auto:smartest', now 'optimizer=azure:gemini-4-neon@think=0::gemini-4-neon@think=0;target=azure:free/muse-spark-1.3::free/muse-spark-1.3'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 82: project=/home/hatch/workspace backend=target=azure:free/muse-spark-1.3/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-using-superpowers/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 82: 0 sessions -> 32 tasks
+[sleep] held-out 0.184 -> 0.184 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE — Language & Directness First: Always reply in the user's language and register (including Hinglish/Roman Urdu when used). Start immediately with the direct answer or decision; omit boilerplate announcements like "Using [skill] to [purpose]" or persona intros unless the user asks for them.
+   - [skill/add] Skill Adoption & Install Boundaries: Never auto-adopt or silently install skills. State when a skill can run standalone versus when installation is required, and warn about pitfalls before acting.
+   - [skill/add] Proportional Workflow & Context Check: Check existing conversation context and prior answers before asking clarifying questions; do not re-ask already answered questions. Scale workflow depth to task size—state concrete boundaries for when to answer directly versus running a full process, and identify which non-negotiable checks remain under time pressure.
+   - [skill/add] Conflict Resolution & High-Stakes Guardrails: When mid-task approach is wrong, recover from the current state unless the foundation is invalid; when multiple skills overlap, state selection criteria and when to run both. For high-stakes or paid work, add explicit verification, scope/cost checks, and rollback notes before executing.
+   - [memory/add] Omit persona intros, meta-announcements, and skill-invocation banners (e.g., 'Muse here', 'Using <skill>'); open directly with the answer in the user's language.
+   - [memory/add] Match workflow depth to task scope and user context: answer trivial queries directly, skip redundant clarifying questions already answered in context, and state explicit boundaries for shortcuts, mid-task pivots, overlapping skills, and high-stakes work.
+   - [memory/add] Never auto-adopt or install a skill without asking first; clearly separate temporary in-session use from installation and flag pitfalls upfront.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261223-174352
+[sleep] review it, then: python -m skillopt_sleep adopt

@@ -1,0 +1,42 @@
+2026-12-07 16:09:06 IST LOADTEST START: 10 min, target ~7 calls/3min (1 per 26s), sequential
+16:09:22 call 1 ERROR rc=1 latency=16s detail=HTTP 503: {"message":"router policy class \"default\" queue max_wait_ms limit reached (current=15001, limit=15000)","type":"Overloaded","code":503,"details":{"policy_class":"default","limit_kind":"max_wait_ms","current":15001,"limit":15000}} 
+16:09:48 call 2 ERROR rc=1 latency=16s detail=HTTP 503: {"message":"router policy class \"default\" queue max_wait_ms limit reached (current=15001, limit=15000)","type":"Overloaded","code":503,"details":{"policy_class":"default","limit_kind":"max_wait_ms","current":15001,"limit":15000}} 
+16:10:14 call 3 ERROR rc=1 latency=16s detail=HTTP 503: {"message":"router policy class \"default\" queue max_wait_ms limit reached (current=15000, limit=15000)","type":"Overloaded","code":503,"details":{"policy_class":"default","limit_kind":"max_wait_ms","current":15000,"limit":15000}} 
+16:10:40 call 4 ERROR rc=1 latency=16s detail=HTTP 503: {"message":"router policy class \"default\" queue max_wait_ms limit reached (current=15001, limit=15000)","type":"Overloaded","code":503,"details":{"policy_class":"default","limit_kind":"max_wait_ms","current":15001,"limit":15000}} 
+16:10:58 call 5 OK latency=8s reply={
+  "usage": {
+    "prompt_tokens": 98,
+16:11:27 call 6 OK latency=10s reply={
+  "usage": {
+    "prompt_tokens": 98,
+16:12:00 call 7 OK latency=17s reply={
+  "usage": {
+    "prompt_tokens": 98,
+16:12:13 call 8 OK latency=4s reply={
+  "usage": {
+    "prompt_tokens": 98,
+16:12:51 call 9 ERROR rc=1 latency=16s detail=HTTP 503: {"message":"router policy class \"default\" queue max_wait_ms limit reached (current=15001, limit=15000)","type":"Overloaded","code":503,"details":{"policy_class":"default","limit_kind":"max_wait_ms","current":15001,"limit":15000}} 
+16:13:20 call 10 OK latency=19s reply={
+  "usage": {
+    "prompt_tokens": 98,
+16:13:28 call 11 ERROR rc=1 latency=1s detail=HTTP 503: {"message":"Service temporarily overloaded","type":"Overloaded","code":503} 
+16:14:15 call 12 OK latency=22s reply={
+  "usage": {
+    "prompt_tokens": 98,
+16:14:20 call 13 ERROR rc=1 latency=1s detail=HTTP 429: {"status":429,"title":"Too Many Requests"} 
+16:14:46 call 14 ERROR rc=1 latency=1s detail=HTTP 429: {"status":429,"title":"Too Many Requests"} 
+16:15:19 call 15 OK latency=8s reply={
+  "usage": {
+    "prompt_tokens": 98,
+16:15:38 call 16 ERROR rc=1 latency=1s detail=HTTP 429: {"status":429,"title":"Too Many Requests"} 
+16:16:14 call 17 OK latency=11s reply={
+  "usage": {
+    "prompt_tokens": 98,
+16:16:36 call 18 ERROR rc=1 latency=7s detail=HTTP 503: {"message":"Service temporarily overloaded","type":"Overloaded","code":503} 
+16:17:11 call 19 ERROR rc=1 latency=16s detail=HTTP 503: {"message":"router policy class \"default\" queue max_wait_ms limit reached (current=15001, limit=15000)","type":"Overloaded","code":503,"details":{"policy_class":"default","limit_kind":"max_wait_ms","current":15001,"limit":15000}} 
+16:17:22 call 20 ERROR rc=1 latency=1s detail=HTTP 503: {"message":"Service temporarily overloaded","type":"Overloaded","code":503} 
+16:17:51 call 21 ERROR rc=1 latency=4s detail=HTTP 503: {"message":"Service temporarily overloaded","type":"Overloaded","code":503} 
+16:18:19 call 22 ERROR rc=1 latency=6s detail=HTTP 503: {"message":"Service temporarily overloaded","type":"Overloaded","code":503} 
+16:18:41 call 23 ERROR rc=1 latency=2s detail=HTTP 503: {"message":"Service temporarily overloaded","type":"Overloaded","code":503} 
+16:19:21 call 24 ERROR rc=1 latency=16s detail=HTTP 503: {"message":"router policy class \"default\" queue max_wait_ms limit reached (current=15001, limit=15000)","type":"Overloaded","code":503,"details":{"policy_class":"default","limit_kind":"max_wait_ms","current":15001,"limit":15000}} 
+2026-12-07 16:19:31 IST LOADTEST DONE: total=24 ok=8 errors=16

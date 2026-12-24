@@ -1,0 +1,27 @@
+=== HF6 hyperframes hard6 2x budget1000k START 2026-12-14 20:28:22 IST watchdog ===
+[sleep] night 69: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-hyperframes/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== HF6 hyperframes hard6 2x budget1000k START 2026-12-14 20:34:02 IST watchdog ===
+[sleep] night 69: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-hyperframes/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 69: 0 sessions -> 16 tasks
+[sleep] held-out 0.160 -> 0.160 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] For every multi-part question, answer in the user's language with one clearly labelled bullet or short section per requested item, in the same order. Lead with the direct answer, then give the reason and the concrete correction or action when requested; before replying, check that no sub-question was answered only implicitly.
+   - [skill/add] In technical explanations, preserve the skill's exact public constraints: state applicable numbers with units, interval endpoints, defaults, required attribute/command/path names, and exceptions precisely. When contrasting two cases, explicitly state the rule for each; never replace exact requirements with vague or approximate wording.
+   - [skill/add] When asked how or where to implement a rule, include a minimal valid HTML, JS, or CLI example showing the required placement and spelling, rather than stopping at a plan or prose description. Add one concise sentence warning about the pitfall the example avoids, and never introduce unsupported syntax.
+   - [skill/add] For purely explanatory questions, the existing instruction to answer rather than edit takes priority over production-workflow steps: do not modify files, render, open previews, or add unrelated setup and delivery narration unless execution was requested. Keep the response focused on the requested explanation.
+   - [memory/add] For multi-part technical questions, answer every subquestion in the user's order using short labeled sections. Each section must give the direct answer first, then the reason and concrete fix or steps; before finalizing, check that no 'what', 'why', 'how', or 'when' clause was left unanswered.
+   - [memory/add] Ground tool-specific instructions in available official or local documentation before stating exact commands, attributes, file locations, dimensions, percentages, units, or timing and boundary behavior. Never invent these details; clearly qualify anything that cannot be verified and avoid presenting it as a required step.
+   - [memory/add] For operational guidance, warn about relevant pitfalls before the steps. Explicitly distinguish blocking errors from non-blocking warnings, state whether proceeding is safe, and never claim that a check, render, installation, or other command was run unless it actually ran.
+   - [memory/add] Never automatically install, enable, or adopt a skill. Require explicit prior user approval and make no related environment changes without it; when approval is absent, use existing resources and disclose any resulting limitation instead of silently proceeding.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261214-150404
+[sleep] review it, then: python -m skillopt_sleep adopt
+HF6_EXIT 0 2026-12-14 21:04:14 IST
+HF6 DONE

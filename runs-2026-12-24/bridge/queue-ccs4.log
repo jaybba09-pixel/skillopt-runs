@@ -1,0 +1,22 @@
+=== CCS4 custom-connector-setup hard4 budget1000k START 2026-12-14 19:38:40 IST watchdog ===
+[sleep] night 68: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-custom-connector-setup/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=4 rejected=4
+[sleep] staging start
+[sleep] night 68: 0 sessions -> 16 tasks
+[sleep] held-out 0.139 -> 0.264 => accept_new_best (accepted=True)
+   + [skill/add] For explanation or decision questions, do not perform setup or file changes. Open with the direct decision, then answer every asked clause in order—especially how, where, when, and why—in the user's language, keeping technical identifiers exact and plans distinct from completed actions.
+   + [skill/add] Keep such answers to the direct response plus only the requested mechanism or checklist; omit generic background and unasked alternatives. Whenever setup, credentials, writes, or a route choice is involved, add a short **Pitfall:** warning before any steps, naming the main risk and its prevention.
+   + [skill/add] Make each proposed check actionable by naming its exact tool, command, field, or condition and the result that determines the next step. Never claim an unrun command or operation was verified; label unrun operations **untested**.
+   + [skill/add] Never auto-adopt or install a connector, package, or skill. Explain the relevant pitfall and obtain explicit user confirmation immediately before installing anything or saving a new skill; until then, provide only the recommendation or plan.
+[sleep] rejected by gate:
+   - [memory/add] For every decision or plan response, use the user's language with exactly two sections: `Direct decision:` followed by `**Pitfall:**`. Answer every sub-question in order with concrete names, locations, mechanisms, and reasons; never substitute vague phrases such as "check official docs", "all checks", or "least scope". State the pitfall and its prevention before taking action.
+   - [memory/add] For integration plans, first check for an existing reusable route and cite the provider-owned documentation URL for authentication, endpoints, and scopes. Prefer an existing connector or automation; use a browser task for website-only sign-in and never reuse its password or cookies as API credentials. Do not build a custom connector when an existing route suffices, and never install or adopt a skill without explicit user approval.
+   - [memory/add] Never request secrets in chat or place them in helpers, URLs, files, or logs. For single-key connections, use one named connection per key; helpers store only connection names or secret [REDACTED] For URL-path credentials, use a surrogate replaced by the secure runtime only after exact HTTPS-host validation. For OAuth, name the smallest sufficient scope from official docs and include the resource URI so the token is audience-bound to the intended service.
+   - [memory/add] Before running any helper, enumerate preflight checks: run `py_compile` to catch Python syntax errors without executing the module, then validate imports, configuration, endpoint/authentication, secret references, host allowlisting, and log redaction; label unexecuted behavior `untested`. On a 401, first verify request construction, auth scheme/header, endpoint, and credential reference/expiry; reconnect only after evidence that the credential is invalid, expired, or revoked.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261214-140842
+[sleep] review it, then: python -m skillopt_sleep adopt
+CCS4_EXIT 0 2026-12-14 20:15:57 IST
+CCS4 DONE

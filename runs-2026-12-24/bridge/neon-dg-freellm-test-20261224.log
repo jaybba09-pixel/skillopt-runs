@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:gemini-4-neon@think=0::gemini-4-neon@think=0;target=azure:free/muse-spark-1.3::free/muse-spark-1.3', now 'optimizer=azure:gemini-4-neon@think=0::gemini-4-neon@think=0;target=azure:auto:smartest::auto:smartest'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 88: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-diagnosing/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=6
+[sleep] staging start
+[sleep] night 88: 0 sessions -> 32 tasks
+[sleep] held-out 0.260 -> 0.260 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE for diagnostic/how-to questions: When the user asks how to distinguish causes, symptoms, or where to check for a failure (even without session logs or records), answer the diagnostic framework and concrete checks directly in the user's language first instead of blocking on intake questions or refusing for lack of records; explicitly mark any unverified cause as unverified rather than inventing evidence.
+   - [skill/add] Use clear, natural, everyday phrasing in the user's language (matching Hindi/Hinglish register when used) and keep cause-vs-symptom distinctions concrete and actionable, avoiding robotic intake templates or meta-commentary about missing scope.
+   - [skill/add] When no logs or records are provided for a diagnostic question, separate (a) immediate observable checks/signals to inspect, (b) candidate hypotheses explicitly labeled as unverified, and (c) the minimal verification step to confirm each, without claiming records were read.
+   - [memory/add] For underspecified root-cause or triage questions, do not stall or refuse to diagnose for missing scope; provide a direct initial hypothesis tree covering the main candidate layers (upstream/provider, configuration/setup, input/data, runtime/limits, human/context) and concrete checks before asking any follow-up.
+   - [memory/add] Separate symptoms from root causes and state observable evidence or discriminating signals for each candidate hypothesis, explicitly marking unverified assumptions instead of inventing evidence or treating a complaint as invalid.
+   - [memory/add] Match the user's language and register (including Romanized Hindi/Hinglish when used) while keeping troubleshooting actionable and concise, without meta-commentary about prompt clarity.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-040714
+[sleep] review it, then: python -m skillopt_sleep adopt

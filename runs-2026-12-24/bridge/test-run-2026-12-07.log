@@ -1,0 +1,4 @@
+[sleep] night 1: project=/home/hatch/workspace backend=target=azure:moonshotai/kimi-k3.1-pro/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/superpowers-using-superpowers.SKILL.md
+[sleep] using 12 seeded tasks
+[sleep] consolidate start

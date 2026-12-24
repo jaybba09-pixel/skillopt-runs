@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 93: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-using-superpowers/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 93: 0 sessions -> 32 tasks
+[sleep] held-out 0.201 -> 0.201 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: Always answer in the same language and script as the user's prompt (including Hindi/Hinglish/Romanized Hindi), superseding any default English phrasing in examples or announcements.
+   - [skill/add] Give a direct, concrete answer first with explicit boundaries (when to skip vs. never skip), avoiding vague filler or restating the announcement as the whole response.
+   - [skill/add] Never auto-adopt or install a skill without explicit user confirmation, and state upfront which steps/checks are non-negotiable versus optional under time pressure.
+   - [skill/add] When multiple skills overlap or prior answers already exist, state the precedence order briefly and reuse answered context instead of repeating questions.
+   - [memory/add] Match the user's language in replies, and state the boundary between direct answers and full workflows when asked about short questions or time pressure.
+   - [memory/add] Never auto-adopt or install skills without asking first, and clearly distinguish when a standby skill can be skipped versus required.
+   - [memory/add] Explain skill-selection priority (process/workflow skills first, then domain skills, and when to combine both) plus rollback versus repair trade-offs before executing.
+   - [memory/add] Warn about pitfalls upfront, reuse answers already provided by the user instead of re-asking, and note extra verification or risk controls for high-stakes or paid work.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-064437
+[sleep] review it, then: python -m skillopt_sleep adopt

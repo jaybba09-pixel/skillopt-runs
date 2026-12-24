@@ -1,0 +1,20 @@
+[sleep] night 51: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-dispatching-parallel/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=4 rejected=4
+[sleep] staging start
+[sleep] night 51: 0 sessions -> 16 tasks
+[sleep] held-out 0.375 -> 0.486 => accept_new_best (accepted=True)
+   + [memory/add] Do not gate explanatory or hypothetical answers on approval. Give the full recommendation immediately; permission rules apply only before real side effects, such as installing a skill or dispatching workers, and must never replace the answer.
+   + [memory/add] For execution-planning questions, give a compact decision, concrete steps, limits and stop conditions, then pitfalls. Schedule by prerequisites: only ready, independent branches run concurrently; dependents wait for verified prerequisites. Serialize shared-state writes or isolate outputs and use one controlled merge.
+   + [memory/add] When worker capacity is unknown, state the assumption and start with at most 2 workers, increasing only after successful runs show headroom. On throttling, stop new launches and back off with jitter. Set a hard time/cost cap beforehand, include retry and merge overhead, and block launches projected to exceed it.
+   + [memory/add] Verify parallel outputs using tests or evidence, not confidence or majority; merge only verified compatible parts and disclose unresolved disagreements. Timeout stalled branches, continue independent work, then retry or cancel and report incompleteness. Without dispatch approval, perform only safe, authorized local work.
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE the permission-first response pattern: for planning, hypothetical, or advisory requests, give the recommendation immediately and do not request or await dispatch approval; permission gates only actual worker creation. If dispatch is unavailable, still provide the best single-agent plan. Mirror the user's language, answer every subquestion under short decision/plan/limit labels, and never make policy restatement the main answer.
+   - [skill/add] Base scheduling on a dependency graph: run only ready, independent nodes concurrently; a dependency serializes that edge, not necessarily the whole workload. Distinguish shared reads from shared writes. Give each worker exclusive output ownership, route scarce API calls through one capped queue, and serialize same-file writes or use one writer to merge independently produced changes.
+   - [skill/add] For concurrency, rate-limit, or budget questions, always give a number or calculable bound: workers = min(ready tasks, explicit worker quota, sustainable request rate ÷ per-worker request rate); without numeric data, recommend starting at 2 as a conservative default. Track calls, tokens/cost, retries, and merge overhead. Stop launching work at 80% of budget, hard-stop at 100%, and on rate limiting pause launches, honor Retry-After, then back off.
+   - [skill/add] Every parallel plan must define completion and merge behavior: checkpoint and verify finished outputs; continue only independent downstream work; time out and retry or reassign a stalled item once; keep dependent outputs blocked and visibly incomplete. Merge conflicting answers claim-by-claim against sources and the brief, using evidence rather than confidence or majority vote, while preserving provenance and unresolved disagreements.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261213-090411
+[sleep] review it, then: python -m skillopt_sleep adopt
+DP4 DONE

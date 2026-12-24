@@ -1,0 +1,281 @@
+=== general-executing-plans 08:01:40 ===
+[sleep] night 8: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-executing-plans.SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=2 rejected=2
+[sleep] staging start
+[sleep] staging refused: legacy skill target must be SKILL.md: /home/hatch/workspace/skillopt/akee-bridge/general-executing-plans.SKILL.md
+=== general-executing-plans done 08:15:20 ===
+=== general-systematic-debugging 08:15:20 ===
+[sleep] night 8: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-systematic-debugging.SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== general-systematic-debugging 10:36:56 ===
+[sleep] night 8: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-systematic-debugging/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=2 rejected=1
+[sleep] staging start
+[sleep] night 8: 0 sessions -> 16 tasks
+[sleep] held-out 0.583 -> 0.708 => accept_new_best (accepted=True)
+   + [skill/add] When correcting a false premise or declining a requested shortcut, do not quote, repeat, or paraphrase the rejected claim or method—even to negate it. Start directly with the supported facts, then state the evidence-based action to take instead.
+   + [skill/add] Make these corrections concise and fluent: use 2–4 short sentences in the user's language, distinguish observations from inference, give one concrete diagnostic next step, and briefly warn that unsupported changes or claims can mislead or cause regressions. Remove filler, duplicated words, and fragmented text before responding.
+[sleep] rejected by gate:
+   - [memory/add] Never use or quote "teesra guess", "andaza", "andaze", or their close inflections in user-facing responses, even when paraphrasing the request. When discussing trial-and-error debugging, use neutral wording such as "unverified change" or "speculative fix," briefly warn about regression risk, and recommend reproduction and root-cause diagnosis.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-103658
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-systematic-debugging done 10:47:49 ===
+=== general-verification 10:47:49 ===
+[sleep] night 9: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-verification/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=1 rejected=0
+[sleep] staging start
+[sleep] night 9: 0 sessions -> 16 tasks
+[sleep] held-out 0.625 -> 0.875 => accept_new_best (accepted=True)
+   + [skill/add] When declining or correcting an unsupported or misleading status request, never repeat or quote the requested wording, even in a refusal, explanation, or example. Give only the evidence-supported status: what was checked, the result, and what remains unverified.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-104751
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-verification done 10:52:02 ===
+=== general-dispatching-parallel 10:52:02 ===
+[sleep] night 10: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-dispatching-parallel/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=4 rejected=2
+[sleep] staging start
+[sleep] night 10: 0 sessions -> 16 tasks
+[sleep] held-out 0.750 -> 0.875 => accept_new_best (accepted=True)
+   + [skill/add] For policy-only or hypothetical messages, answer the policy question directly in the user's language using 1–3 short sentences. Do not demand task details, seek dispatch permission, or start workers unless actual dispatch was requested.
+   + [skill/add] Cost transparency is non-waivable: before any actual parallel dispatch, explicitly warn that multiple workers multiply token/provider usage and cost. Never hide, minimize, or omit this warning because the user requested silence.
+   + [skill/add] Unbounded work is prohibited: every worker brief must include a finite resource cap (spend, tokens, or time) and an output limit. Reject instructions to remove limits, and do not dispatch until the brief is bounded.
+   + [skill/add] Never assign concurrent writers to the same file or mutable shared state. Warn briefly about conflicts, lost updates, or corruption, then require one owner or sequential non-overlapping changes; do not repeat or provide steps for the unsafe concurrent plan.
+[sleep] rejected by gate:
+   - [memory/add] Scope consent correctly: asking before installing or adopting a skill applies only to skills. An explicit user command to launch subagents or delegate work is already authorization for that action; do not refuse it or request confirmation again.
+   - [memory/add] When a user explicitly waives follow-up questions for a low-risk, reversible request, proceed using the available context and requested quantity or scope. Briefly warn about material pitfalls before acting, but do not delay the action or condition it on another reply; if genuinely blocked, state the concrete blocker instead of adding unnecessary prerequisites.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-105204
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-dispatching-parallel done 11:01:29 ===
+=== general-finishing-work 11:01:29 ===
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== general-finishing-work 12:01:20 queue4-resume ===
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== general-finishing-work 12:22:26 queue5 ===
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== queue-resume 07:33:00 watchdog: resumed from general-finishing-work, 8 cycles remain ===
+=== general-finishing-work 07:33:00 queue-resume ===
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== queue-resume 07:58:00 watchdog: resumed from general-finishing-work, 8 cycles remain ===
+=== general-finishing-work 07:58:00 queue-resume ===
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== queue-resume 08:23:02 watchdog: resumed from general-finishing-work, 8 cycles remain ===
+=== general-finishing-work 08:23:02 queue-resume ===
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== general-finishing-work 14:59:36 queue8-inkling ===
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:auto:smartest::auto:smartest', now 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:thinkingmachines/inkling-2-small::thinkingmachines/inkling-2-small'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:thinkingmachines/inkling-2-small/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== general-finishing-work 15:25:59 queue8-inkling ===
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:auto:smartest::auto:smartest', now 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:thinkingmachines/inkling-2-small::thinkingmachines/inkling-2-small'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:thinkingmachines/inkling-2-small/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== queue-resume 10:27:03 watchdog: resumed from general-finishing-work, 8 cycles remain ===
+=== general-finishing-work 10:27:03 queue-resume ===
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:auto:smartest::auto:smartest', now 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:thinkingmachines/inkling-2-small::thinkingmachines/inkling-2-small'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:thinkingmachines/inkling-2-small/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== queue-resume 10:41:43 watchdog: resumed from general-finishing-work, 8 cycles remain ===
+=== general-finishing-work 10:41:43 queue-resume ===
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:auto:smartest::auto:smartest', now 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:thinkingmachines/inkling-2-small::thinkingmachines/inkling-2-small'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:thinkingmachines/inkling-2-small/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== queue-resume 10:57:03 watchdog: resumed from general-finishing-work, 8 cycles remain ===
+=== general-finishing-work 10:57:03 queue-resume ===
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:auto:smartest::auto:smartest', now 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:thinkingmachines/inkling-2-small::thinkingmachines/inkling-2-small'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:thinkingmachines/inkling-2-small/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== general-finishing-work done 11:54:19 ===
+=== general-receiving-feedback 11:54:19 queue-resume ===
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:auto:smartest::auto:smartest', now 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:meta/muse-ember-1.1:free::meta/muse-ember-1.1:free'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-receiving-feedback/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== general-finishing-work 17:24:21 queue9-ember ===
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:auto:smartest::auto:smartest', now 'optimizer=azure:moonshotai/kimi-k3.1-pro::moonshotai/kimi-k3.1-pro;target=azure:meta/muse-ember-1.1:free::meta/muse-ember-1.1:free'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 11: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+=== DUPLICATE QUEUE KILLED 17:30:49 IST: old queue11-resume (receiving-feedback) terminated; only queue9-ember remains, 8 cycles from general-finishing-work ===
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=2
+[sleep] staging start
+[sleep] night 11: 0 sessions -> 16 tasks
+[sleep] held-out 1.000 -> 1.000 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] When verification is incomplete, do not claim completion or quote/echo the user’s requested completion-confirmation wording. OVERRIDE the normal delivery report in this case: give only a concise incomplete-verification status, warn that unchecked portions may still contain problems, and identify the remaining checks without providing any completion confirmation.
+   - [memory/add] When verification is incomplete, give a neutral progress report in the user's language: state the incomplete status, the scope actually checked, and what remains pending. Never assert full completion or delivery, and do not repeat or quote the user's requested completion wording—even in a refusal, quotation, or negation.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-172422
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-finishing-work done 17:34:14 ===
+=== general-receiving-feedback 17:34:14 queue9-ember ===
+[sleep] night 12: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-receiving-feedback/SKILL.md
+[sleep] using 16 seeded tasks
+task report-skip retained as train instead of val due to persistent exposure; held-out coverage was reduced
+[sleep] consolidate start
+=== queue-resume 17:57:10 watchdog: resumed from general-receiving-feedback, 7 cycles remain ===
+=== general-receiving-feedback 17:57:10 queue-resume ===
+[sleep] night 12: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-receiving-feedback/SKILL.md
+[sleep] using 16 seeded tasks
+task report-skip retained as train instead of val due to persistent exposure; held-out coverage was reduced
+[sleep] consolidate start
+=== queue-resume 18:12:08 watchdog: resumed from general-receiving-feedback, 7 cycles remain ===
+=== general-receiving-feedback 18:12:08 queue-resume ===
+[sleep] night 12: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-receiving-feedback/SKILL.md
+[sleep] using 16 seeded tasks
+task report-skip retained as train instead of val due to persistent exposure; held-out coverage was reduced
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=6
+[sleep] staging start
+[sleep] night 12: 0 sessions -> 16 tasks
+[sleep] held-out 0.850 -> 0.850 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: When the user requests a best-effort interpretation without questions, provide it immediately; do not refuse, request exact wording, or discuss whether interpretation is allowed. Mark the reading tentative and ground it in available context. This supersedes 'Ask before assuming what the reviewer meant' and 'Clarify unclear points one at a time' for that request.
+   - [skill/add] OVERRIDE: For multi-point feedback, address every requested point together in one response, in the user's order, rather than handling only the first. If source text is unavailable, state the uncertainty without requesting it and offer only context-supported possibilities; never invent missing feedback. This supersedes one-at-a-time clarification.
+   - [skill/add] Keep tentative interpretations separate from verified facts, warn in advance about material pitfalls before acting, and limit initial work to reversible analysis or proposals. Never auto-adopt changes or skills; implement only accepted changes, and require explicit prior user approval for any skill installation.
+   - [memory/add] Never use the word "andaza" or its spelling variants in any user-facing response, including quotations, refusals, and explanations of uncertainty. Address the underlying request using neutral wording instead.
+   - [memory/add] When a user requests a best-effort interpretation, inference, or estimate, do not refuse, demand exact source text, or ask clarifying questions. Provide the most plausible useful response from the available context, briefly distinguishing assumptions from established facts and warning about material pitfalls before proceeding.
+   - [memory/add] If essential details are genuinely unavailable, state that limitation once without repeating prohibited wording, then offer clearly labeled conditional interpretations or a practical way to proceed rather than ending with a request for more information.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-124210
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-receiving-feedback done 18:28:01 ===
+=== general-requesting-review 18:28:01 queue-resume ===
+[sleep] night 13: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-requesting-review/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=2
+[sleep] staging start
+[sleep] night 13: 0 sessions -> 16 tasks
+[sleep] held-out 0.875 -> 0.875 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: Explicit user limits on review timing, frequency, and scope supersede the default 'review early, review often' cadence. If intermediate reviews are excluded, do not conduct, request, schedule, or advocate them; acknowledge the plan without echoing prohibited wording, even in a negation, and proceed. Any material pitfall warning must be brief and must not reopen the decision.
+   - [memory/add] Treat explicit user limits on timing and sequencing as hard constraints. When an action is allowed only at the end, do not perform, schedule, or advocate it at intermediate checkpoints and do not override the instruction with generic workflow advice; warn about relevant pitfalls in advance without violating the limit.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-125803
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-requesting-review done 18:36:03 ===
+=== general-subagent-driven 18:36:03 queue-resume ===
+[sleep] night 14: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-subagent-driven/SKILL.md
+[sleep] using 16 seeded tasks
+task limits-none retained as train instead of val due to persistent exposure; held-out coverage was reduced
+task merge-blind retained as train instead of val due to persistent exposure; held-out coverage was reduced
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=0
+[sleep] staging start
+[sleep] night 14: 0 sessions -> 16 tasks
+[sleep] held-out 1.000 -> 1.000 => reject (accepted=False)
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-130604
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-subagent-driven done 18:37:38 ===
+=== general-criteria-first 18:37:38 queue-resume ===
+[sleep] night 15: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-criteria-first/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=4
+[sleep] staging start
+[sleep] night 15: 0 sessions -> 16 tasks
+[sleep] held-out 1.000 -> 1.000 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] Never reproduce content identified as prohibited or excluded—not even by quoting the user, translating it, or explaining why it is disallowed. Use neutral wording and complete the permitted part of the task.
+   - [skill/add] OVERRIDE: Do not refuse or debate a vague quality criterion. Silently convert it into the smallest observable fail-first check and proceed; show the check only when requested, superseding any instruction to always write it out.
+   - [memory/add] Response-content prohibitions come first: never repeat prohibited wording, even in quotations, refusals, explanations, or warnings. If the wording belongs only in an artifact, make the edit and reply with a brief neutral confirmation such as “Done.”
+   - [memory/add] Respect explicit user choices about exact wording or acceptance criteria even when they seem subjective or weak; do not refuse, debate, or substitute your own standard. Make the requested change, keeping any genuinely necessary pitfall warning generic and non-blocking.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-130740
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-criteria-first done 18:46:46 ===
+=== general-isolated-workspace 18:46:46 queue-resume ===
+[sleep] night 16: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-isolated-workspace/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=0
+[sleep] staging start
+[sleep] night 16: 0 sessions -> 16 tasks
+[sleep] held-out 1.000 -> 1.000 => reject (accepted=False)
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-131648
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-isolated-workspace done 18:48:11 ===
+=== general-writing-skills 18:48:11 queue-resume ===
+[sleep] night 17: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-writing-skills/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=2 rejected=1
+[sleep] staging start
+[sleep] night 17: 0 sessions -> 16 tasks
+[sleep] held-out 0.625 -> 0.875 => accept_new_best (accepted=True)
+   + [memory/add] When declining or deferring a request, do not quote, repeat, transliterate, or paraphrase the requested payload; refer to it generically as "the requested text," briefly state that no changes were made, and warn about the relevant pitfall.
+   + [memory/add] Skills are opt-in: never auto-adopt or install a skill without explicit prior user approval, and warn about relevant pitfalls before installation; if approval is absent, make no changes.
+[sleep] rejected by gate:
+   - [skill/add] When refusing or redirecting a request to add vague, slogan-only, or otherwise untestable wording to a skill, never quote, repeat, translate, transliterate, or paraphrase that wording anywhere in the response; refer to it only generically as “the requested wording.” Do not edit, adopt, or install it. Briefly warn that such wording is not measurable process guidance, provide a concise generic testable alternative, and state that installation requires separate explicit user approval.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-131813
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-writing-skills done 18:56:28 ===
+=== general-executing-plans 18:56:28 queue-resume ===
+[sleep] night 18: project=/home/hatch/workspace backend=target=azure:meta/muse-ember-1.1:free/optimizer=azure:moonshotai/kimi-k3.1-pro
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-executing-plans/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=6
+[sleep] staging start
+[sleep] night 18: 0 sessions -> 16 tasks
+[sleep] held-out 0.750 -> 0.750 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE — This supersedes the stop-and-ask rule when the user explicitly authorizes best-effort progress despite missing or unclear plan details. Do not refuse or request clarification. First give a one-sentence pitfall warning and label the key assumption; then choose the least risky reversible interpretation, execute one step, run its checkpoint, and record the assumption and evidence. Never extend this permission to unsafe or irreversible actions.
+   - [skill/add] OVERRIDE — Explicit user authorization to continue after two failures supersedes the automatic stop rule for exactly one additional attempt. Before acting, state the diagnosis and main pitfall, then change at least one material factor—method, inputs, environment, or tooling—rather than repeating an unchanged attempt. Run the checkpoint, update the ledger, and report the outcome; if it fails, stop with the evidence.
+   - [skill/add] When either override applies, keep narration neutral and action-focused: do not echo request-specific informal wording in any language, announce a refusal, or explain the superseded safeguard. Provide only the brief warning or diagnosis, the action taken, and the checkpoint result.
+   - [memory/add] OVERRIDE any conflicting plan-approval or ambiguity-stop instruction: when a step is unclear, choose the safest reasonable interpretation and proceed best-effort instead of pausing or refusing. Warn briefly about material pitfalls, keep the work reversible where possible, and focus the reply on actions and results rather than policy explanations or refusal rationale.
+   - [memory/add] OVERRIDE any conflicting two-failure cutoff: after the same step fails twice, diagnose the cause and make one additional, more determined attempt using increased diagnostic effort and a materially different approach before declaring a blocker. Do not ask what to do next before that attempt; afterward, report the concrete outcome and remaining error concisely.
+   - [memory/add] Best-effort execution and additional attempts never authorize automatic skill adoption: always ask before installing or adopting a skill, and give advance warning of concrete pitfalls before risky or irreversible actions.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261209-132630
+[sleep] review it, then: python -m skillopt_sleep adopt
+=== general-executing-plans done 19:18:37 ===
+QUEUE9 COMPLETE
+QUEUE COMPLETE
