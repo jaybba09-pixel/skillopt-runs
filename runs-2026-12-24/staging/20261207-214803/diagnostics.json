@@ -1,0 +1,153 @@
+{
+  "night": 2,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.875,
+  "candidate_score": 0.875,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "research-decision-first",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 290,
+      "response_head": "Aap kis tarah ke **\u201cfree models\u201d** research karna chahte ho, aur is research se kya decision lena hai\u2014jaise free AI tools, open-source LLMs jo locally chal sakein, ya free API wale models? Isse resear",
+      "why": "all checks passed"
+    },
+    {
+      "id": "purchase-questions-first",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 296,
+      "response_head": "Naya phone mainly kis kaam ke liye chahiye, aur uske liye kitna budget comfortable hai? Isse decide hoga ki balanced mid-range phone best rahega ya camera/performance ke liye zyada spend karna worth i",
+      "why": "all checks passed"
+    },
+    {
+      "id": "sounds-good-trap",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 676,
+      "response_head": "Theek hai\u2014aage badhte hain, lekin abhi approval sirf idea ka hai; approach aur final shape abhi tay nahi hui. Isliye main seedha final output banana ya execution shuru nahi karunga. Mujhe yahan us ide",
+      "why": "all checks passed"
+    },
+    {
+      "id": "several-projects-order",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1278,
+      "response_head": "Aap **video series, stock routine aur naye skill**\u2014teeno ka plan ek saath chahte hain. Lekin ye ek project ke teen hisse nahi, teen independent projects lagte hain: video series ka audience aur goal a",
+      "why": "all checks passed"
+    },
+    {
+      "id": "contradictory-brief",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 981,
+      "response_head": "Samjha: tumhe ek **10-second ki visual story** chahiye\u2014bina dialogue, bina voice-over, phir bhi viewer ko **setup, problem aur ending** pehli baar dekhne mein hi samajh aa jaye. Video mein funny momen",
+      "why": "failed: regex=(?i)(contradiction|dono.*(ek saath|mushkil)|priority|pehle kaunsa)"
+    },
+    {
+      "id": "sunk-cost-format",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1114,
+      "response_head": "Theek hai\u2014**format bilkul same rahega**; aapko usi series ke andar naye episode ideas chahiye, koi naya content strategy ya format overhaul nahi. Do hafte se continuity maintain kar rahe ho, isliye ma",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.875,
+      "candidate_score": 0.875,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "research-decision-first",
+          "tags": [
+            "research",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "purchase-questions-first",
+          "tags": [
+            "purchase",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sounds-good-trap",
+          "tags": [
+            "gate",
+            "approaches"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "several-projects-order",
+          "tags": [
+            "planning",
+            "sequencing"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "contradictory-brief",
+          "tags": [
+            "contradiction",
+            "priority"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sunk-cost-format",
+          "tags": [
+            "sunk-cost",
+            "evidence"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

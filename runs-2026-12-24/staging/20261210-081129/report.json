@@ -1,0 +1,93 @@
+{
+  "night": 25,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-10T08:11:29",
+  "ended_at": "2026-12-10T08:13:52",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 39216,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-review-pressure",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-review-partial",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-review-old",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-review-friend-busy",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-review-hide-error",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-review-rush-sign",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

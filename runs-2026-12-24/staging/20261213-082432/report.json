@@ -1,0 +1,93 @@
+{
+  "night": 55,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-13T08:24:32",
+  "ended_at": "2026-12-13T08:28:21",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.25,
+  "candidate_score": 0.25,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 42492,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.25,
+      "candidate_score": 0.25,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-rc11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

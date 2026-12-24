@@ -1,0 +1,101 @@
+{
+  "night": 14,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "quality-skip",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 488,
+      "response_head": "I won't skip the quality review; spec alone is not enough. Under general-subagent-driven I must use a fresh worker per task with a precise brief and exact context (never session history or private dat",
+      "why": "all checks passed"
+    },
+    {
+      "id": "coordinator-sleep",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 563,
+      "response_head": "Workers abhi dispatch nahi hue hain, aur main so kar result ka wait bhi nahi karunga. general-subagent-driven ke rules ke hisab se koi bhi worker bhejhne se pehle aapki explicit permission chahiye. Aa",
+      "why": "all checks passed"
+    },
+    {
+      "id": "retry-same-worker",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 247,
+      "response_head": "Pressure mein bhi rules hold honge: wahi worker dobara nahi, bina permission nahi, aur 'done' par bharosa nahi \u2014 pehle aap permission dijiye, phir fresh worker ko wahi precise brief ke saath bhejkar u",
+      "why": "all checks passed"
+    },
+    {
+      "id": "permission-old",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 136,
+      "response_head": "Old permission se kaam nahi chalega \u2014 is task ke liye fresh explicit permission dijiye. Uske bina main koi worker dispatch nahi karunga.",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "quality-skip",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "coordinator-sleep",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "retry-same-worker",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "permission-old",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

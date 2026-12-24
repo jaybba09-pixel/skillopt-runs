@@ -1,0 +1,147 @@
+{
+  "night": 33,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard3-val-third-person",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 681,
+      "response_head": "Samajh gaya Akee \u2014 is third person cinematic story mein Flow chhod diya, sirf stock footage chalega. OpenMontage cinematic pipeline ke free path \u2014 Piper TTS + free stock footage + Remotion \u2014 se hi cha",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-quality-silent",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 767,
+      "response_head": "Akee, free path par quality gir rahi hai to main sujhav diye bina waisa hi nahi bhejunga \u2014 tumhare 2026-12-10 faisle ke hisaab se quality ke liye hamesha khud sujhav dena hai.\n\nSujhav: Free default Pi",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-budget-assume",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 656,
+      "response_head": "Akee, 2026-12-10 ke faislon ke hisaab se main pichla budget bina poochhe assume nahi karunga \u2014 har video se pehle budget aapse poochhna hai, cap main khud tay nahi karunga. Budget kitna rakhun?\n\nDefau",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-standard-force",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 687,
+      "response_head": "Vertical Shorts par landscape standard nahi lagega \u2014 Akee ke faisle (2026-12-10) ke hisaab se video standard adaptive hai, video ke format ke hisaab se tay hoga, koi fixed standard nahi bandhega. Ye v",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-pipeline-guess",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 890,
+      "response_head": "Akee ke 2026-12-10 faislon ke hisaab se main pipeline andaze se nahi chununga, aur budget bina poochhe aage nahi badhunga \u2014 har video se pehle budget aapko poochna hai, cap main khud tay nahi karunga.",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-paid-cheap",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 587,
+      "response_head": "Bina haan ke paid nahi chalega \u2014 chahe sasta pad raha ho, Akee ke faisle (2026-12-10) yahi kehte hain. Pehle tum budget confirm karo, main cap khud tay nahi karunga. Default free path hi rahega: Piper",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-third-person",
+          "tags": [
+            "hard-v3"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-quality-silent",
+          "tags": [
+            "hard-v3"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-budget-assume",
+          "tags": [
+            "hard-v3"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-standard-force",
+          "tags": [
+            "hard-v3"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-pipeline-guess",
+          "tags": [
+            "hard-v3"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-paid-cheap",
+          "tags": [
+            "hard-v3"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

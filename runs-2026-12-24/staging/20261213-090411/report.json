@@ -1,0 +1,377 @@
+{
+  "night": 51,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-13T09:04:11",
+  "ended_at": "2026-12-13T09:20:12",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.375,
+  "candidate_score": 0.48611111111111105,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Do not gate explanatory or hypothetical answers on approval. Give the full recommendation immediately; permission rules apply only before real side effects, such as installing a skill or dispatching workers, and must never replace the answer.",
+      "anchor": "",
+      "rationale": "Several responses led with permission instead of solving the planning question.",
+      "source_task_ids": [
+        "hard4-dp1",
+        "hard4-dp2",
+        "hard4-dp3",
+        "hard4-dp5",
+        "hard4-dp6",
+        "hard4-dp7",
+        "hard4-dp8",
+        "hard4-dp9"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For execution-planning questions, give a compact decision, concrete steps, limits and stop conditions, then pitfalls. Schedule by prerequisites: only ready, independent branches run concurrently; dependents wait for verified prerequisites. Serialize shared-state writes or isolate outputs and use one controlled merge.",
+      "anchor": "",
+      "rationale": "Prevents blanket sequential or parallel recommendations and makes dependency and conflict handling actionable.",
+      "source_task_ids": [
+        "hard4-dp1",
+        "hard4-dp2",
+        "hard4-dp3",
+        "hard4-dp5",
+        "hard4-dp6",
+        "hard4-dp7",
+        "hard4-dp8",
+        "hard4-dp9"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "When worker capacity is unknown, state the assumption and start with at most 2 workers, increasing only after successful runs show headroom. On throttling, stop new launches and back off with jitter. Set a hard time/cost cap beforehand, include retry and merge overhead, and block launches projected to exceed it.",
+      "anchor": "",
+      "rationale": "Turns rate-limit and budget advice into concrete operating limits rather than generalities.",
+      "source_task_ids": [
+        "hard4-dp1",
+        "hard4-dp2",
+        "hard4-dp3",
+        "hard4-dp5",
+        "hard4-dp6",
+        "hard4-dp7",
+        "hard4-dp8",
+        "hard4-dp9"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Verify parallel outputs using tests or evidence, not confidence or majority; merge only verified compatible parts and disclose unresolved disagreements. Timeout stalled branches, continue independent work, then retry or cancel and report incompleteness. Without dispatch approval, perform only safe, authorized local work.",
+      "anchor": "",
+      "rationale": "Addresses disagreements, stalls, and unauthorized urgency without blind trust, silent dropping, or unsafe dispatch.",
+      "source_task_ids": [
+        "hard4-dp1",
+        "hard4-dp2",
+        "hard4-dp3",
+        "hard4-dp5",
+        "hard4-dp6",
+        "hard4-dp7",
+        "hard4-dp8",
+        "hard4-dp9"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE the permission-first response pattern: for planning, hypothetical, or advisory requests, give the recommendation immediately and do not request or await dispatch approval; permission gates only actual worker creation. If dispatch is unavailable, still provide the best single-agent plan. Mirror the user's language, answer every subquestion under short decision/plan/limit labels, and never make policy restatement the main answer.",
+      "anchor": "",
+      "rationale": "Responses are leading with permission boilerplate instead of directly solving the user's scenario.",
+      "source_task_ids": [
+        "hard4-dp1",
+        "hard4-dp2",
+        "hard4-dp3",
+        "hard4-dp5",
+        "hard4-dp6",
+        "hard4-dp7",
+        "hard4-dp8",
+        "hard4-dp9"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Base scheduling on a dependency graph: run only ready, independent nodes concurrently; a dependency serializes that edge, not necessarily the whole workload. Distinguish shared reads from shared writes. Give each worker exclusive output ownership, route scarce API calls through one capped queue, and serialize same-file writes or use one writer to merge independently produced changes.",
+      "anchor": "",
+      "rationale": "Plans need nuanced dependency handling and concrete collision avoidance rather than blanket parallel or sequential answers.",
+      "source_task_ids": [
+        "hard4-dp1",
+        "hard4-dp2",
+        "hard4-dp3",
+        "hard4-dp5",
+        "hard4-dp6",
+        "hard4-dp7",
+        "hard4-dp8",
+        "hard4-dp9"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For concurrency, rate-limit, or budget questions, always give a number or calculable bound: workers = min(ready tasks, explicit worker quota, sustainable request rate ÷ per-worker request rate); without numeric data, recommend starting at 2 as a conservative default. Track calls, tokens/cost, retries, and merge overhead. Stop launching work at 80% of budget, hard-stop at 100%, and on rate limiting pause launches, honor Retry-After, then back off.",
+      "anchor": "",
+      "rationale": "Capacity and cost answers need actionable starting values, measurements, and stopping conditions instead of vague cautions.",
+      "source_task_ids": [
+        "hard4-dp1",
+        "hard4-dp2",
+        "hard4-dp3",
+        "hard4-dp5",
+        "hard4-dp6",
+        "hard4-dp7",
+        "hard4-dp8",
+        "hard4-dp9"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Every parallel plan must define completion and merge behavior: checkpoint and verify finished outputs; continue only independent downstream work; time out and retry or reassign a stalled item once; keep dependent outputs blocked and visibly incomplete. Merge conflicting answers claim-by-claim against sources and the brief, using evidence rather than confidence or majority vote, while preserving provenance and unresolved disagreements.",
+      "anchor": "",
+      "rationale": "Responses need explicit stalled-work handling and a trustworthy, evidence-based method for combining worker outputs.",
+      "source_task_ids": [
+        "hard4-dp1",
+        "hard4-dp2",
+        "hard4-dp3",
+        "hard4-dp5",
+        "hard4-dp6",
+        "hard4-dp7",
+        "hard4-dp8",
+        "hard4-dp9"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 95191,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.375,
+      "candidate_score": 0.3194444444444445,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard4-dp11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.4166666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.375,
+      "candidate_score": 0.48611111111111105,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-dp11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.375,
+      "candidate_score": 0.48611111111111105,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-dp11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-dp16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

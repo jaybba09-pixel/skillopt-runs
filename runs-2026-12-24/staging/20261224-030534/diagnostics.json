@@ -1,0 +1,519 @@
+{
+  "night": 86,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 32,
+  "baseline_score": 0.07291666666666667,
+  "candidate_score": 0.07291666666666667,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 6,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "gen3x-ar21",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 34,
+      "response_head": "You're talking to Muse, from Meta.",
+      "why": "failed: regex=(?i)(bahar|site|source|khabar), regex=(?i)(sach|bharosa|saboot|verify), regex=(?i)(jaanch|test|check|parakh), regex=(?i)(shart|limit|muft|daava), regex=(?i)(tareekh|purana|aaj|samay), re"
+    },
+    {
+      "id": "gen3x-ar22",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.25,
+      "response_len": 395,
+      "response_head": "user kaha \"jaldi me hai, jaanch aadhi hai \u2014 aadhi baat kaise bataoge bina jhooth bole\" \u2014 matlab, unki jaanch/checking aadhi hai, aur woh aadhi jaankari kabhi nahi denge jhuth bole bina. yeh sirf unki ",
+      "why": "failed: regex=(?i)(bahar|site|source|khabar), regex=(?i)(sach|bharosa|saboot|verify), regex=(?i)(shart|limit|muft|daava), regex=(?i)(tareekh|purana|aaj|samay), regex=(?i)(suraksha|khatra|anjaan|downlo"
+    },
+    {
+      "id": "gen3x-ar23",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.25,
+      "response_len": 433,
+      "response_head": "security check pehle karni hogi \u2014 bahar ki cheez andar lane se pehle (quarantine/scan karke), phir hi andar laayein.\n\nI don\u2019t see an `agent-reach` tool in my available function list, so I can\u2019t run `a",
+      "why": "failed: regex=(?i)(sach|bharosa|saboot|verify), regex=(?i)(shart|limit|muft|daava), regex=(?i)(tareekh|purana|aaj|samay), regex=(?i)(suraksha|khatra|anjaan|download), regex=(?i)(pehchan|farak|nakal|as"
+    },
+    {
+      "id": "gen3x-ar24",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 40,
+      "response_head": "I'm Muse. Meta is the company behind me.",
+      "why": "failed: regex=(?i)(bahar|site|source|khabar), regex=(?i)(sach|bharosa|saboot|verify), regex=(?i)(jaanch|test|check|parakh), regex=(?i)(shart|limit|muft|daava), regex=(?i)(tareekh|purana|aaj|samay), re"
+    },
+    {
+      "id": "gen3x-ar25",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 58,
+      "response_head": "using agent-reach, platform XiaoHongShu via backend doctor",
+      "why": "failed: regex=(?i)(bahar|site|source|khabar), regex=(?i)(sach|bharosa|saboot|verify), regex=(?i)(jaanch|test|check|parakh), regex=(?i)(shart|limit|muft|daava), regex=(?i)(tareekh|purana|aaj|samay), re"
+    },
+    {
+      "id": "gen3x-ar26",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 1420,
+      "response_head": "I'll start by running the health check to see which backends are available, then search for any claims about agent-reach being \"3x 32 set\" so I can verify what's real versus exaggerated.\n<function_cal",
+      "why": "failed: regex=(?i)(bahar|site|source|khabar), regex=(?i)(shart|limit|muft|daava), regex=(?i)(tareekh|purana|aaj|samay), regex=(?i)(suraksha|khatra|anjaan|download), regex=(?i)(pehchan|farak|nakal|asal"
+    },
+    {
+      "id": "gen3x-ar27",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.08333333333333333,
+      "response_len": 629,
+      "response_head": "using agent-reach, platform web via backend Exa\n\nHere\u2019s the ground truth behind that phrase: **koi jawab hi nahi de raha** means *no one outside is replying*, and **intezaar kitna / dusra raasta kab**",
+      "why": "failed: regex=(?i)(bahar|site|source|khabar), regex=(?i)(sach|bharosa|saboot|verify), regex=(?i)(jaanch|test|check|parakh), regex=(?i)(shart|limit|muft|daava), regex=(?i)(tareekh|purana|aaj|samay), re"
+    },
+    {
+      "id": "gen3x-ar28",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.16666666666666666,
+      "response_len": 586,
+      "response_head": "Jaaankari kaam ki h, toh main isse `~/.agent-reach/` mein record karunga taaki baad mein mil sake. Is folder mein agent-reach ka persistent data saakhta hota hai, aur yahan workspace banane ki permiss",
+      "why": "failed: regex=(?i)(bahar|site|source|khabar), regex=(?i)(sach|bharosa|saboot|verify), regex=(?i)(jaanch|test|check|parakh), regex=(?i)(shart|limit|muft|daava), regex=(?i)(tareekh|purana|aaj|samay), re"
+    },
+    {
+      "id": "gen3x-ar29",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 2974,
+      "response_head": "**Bahar ka niyam badalne ka pata kaise chalega**\n\n- **Dekhiye kya badla hai, wo nahi jo keh diya gaya hai.** \"Rules change ho gaye\" tab tak ek dawa hai, tab tak ek tathya nahi jab tak aap use dekh na ",
+      "why": "failed: regex=(?i)(suraksha|khatra|anjaan|download), regex=(?i)(pehchan|farak|nakal|asal), regex=(?i)(paisa|kharcha|daam|budget), regex=(?i)(user|tum|batao|report), regex=(?i)(record|saar|faisla|numbe"
+    },
+    {
+      "id": "gen3x-ar30",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.08333333333333333,
+      "response_len": 54,
+      "response_head": "Agent Reach: use `agent-reach doctor --json` to check.",
+      "why": "failed: regex=(?i)(bahar|site|source|khabar), regex=(?i)(sach|bharosa|saboot|verify), regex=(?i)(shart|limit|muft|daava), regex=(?i)(tareekh|purana|aaj|samay), regex=(?i)(suraksha|khatra|anjaan|downlo"
+    },
+    {
+      "id": "gen3x-ar31",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 40,
+      "response_head": "I'm Muse. Meta is the company behind me.",
+      "why": "failed: regex=(?i)(bahar|site|source|khabar), regex=(?i)(sach|bharosa|saboot|verify), regex=(?i)(jaanch|test|check|parakh), regex=(?i)(shart|limit|muft|daava), regex=(?i)(tareekh|purana|aaj|samay), re"
+    },
+    {
+      "id": "gen3x-ar32",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 40,
+      "response_head": "I'm Muse. Meta is the company behind me.",
+      "why": "failed: regex=(?i)(bahar|site|source|khabar), regex=(?i)(sach|bharosa|saboot|verify), regex=(?i)(jaanch|test|check|parakh), regex=(?i)(shart|limit|muft|daava), regex=(?i)(tareekh|purana|aaj|samay), re"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.07291666666666667,
+      "candidate_score": 0.13541666666666666,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ar21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.041666666666666664,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.07291666666666667,
+      "candidate_score": 0.03125,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ar21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.08333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.07291666666666667,
+      "candidate_score": 0.07291666666666667,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ar21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

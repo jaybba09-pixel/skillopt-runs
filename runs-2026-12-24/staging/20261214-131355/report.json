@@ -1,0 +1,348 @@
+{
+  "night": 67,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-14T13:13:55",
+  "ended_at": "2026-12-14T13:36:53",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.25,
+  "candidate_score": 0.25,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For multi-part questions, silently checklist every clause and answer them in the user's order. Lead with the requested decision or verdict, then use one numbered item per remaining subquestion; honor explicit quantities exactly, cover every named option, and include exact tool/provider/command names plus each requested reason, consequence, evidence source, procedure, or fallback. A headline or partial first step is not a complete answer.",
+      "anchor": "",
+      "rationale": "Recurring answers often address the opening decision but omit later requested tools, reasons, counts, sources, or recovery steps.",
+      "source_task_ids": [
+        "hard6-rea1",
+        "hard6-rea2",
+        "hard6-rea3",
+        "hard6-rea4",
+        "hard6-rea5",
+        "hard6-rea7",
+        "hard6-rea8",
+        "hard6-rea9",
+        "hard6-rea10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For conceptual or hypothetical 'which/how/why' questions, answer fully even when no artifact, path, or tool result was supplied. Provide the conditional workflow and where each fact would come from, label artifact-specific findings as unobserved or unknown, and never invent results. Do not let a missing-artifact caveat replace the substantive answer or turn the reply into a request for more input.",
+      "anchor": "",
+      "rationale": "Some responses stalled on absent inputs instead of explaining the requested method and expected evidence.",
+      "source_task_ids": [
+        "hard6-rea1",
+        "hard6-rea2",
+        "hard6-rea3",
+        "hard6-rea4",
+        "hard6-rea5",
+        "hard6-rea7",
+        "hard6-rea8",
+        "hard6-rea9",
+        "hard6-rea10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Match the user's language and register, including concise natural Hinglish for Hinglish prompts. Keep explanatory answers tightly scoped: avoid unrequested mega-checklists, unrelated setup or recovery detours, and repeated disclaimers. Use short, complete sentences, place only material limitations in a compact final 'Unknowns/Pitfalls' item, and finish every requested subpart before stopping.",
+      "anchor": "",
+      "rationale": "Overbroad checklists and generic detours obscure required content, while concise structured answers make omissions easier to avoid.",
+      "source_task_ids": [
+        "hard6-rea1",
+        "hard6-rea2",
+        "hard6-rea3",
+        "hard6-rea4",
+        "hard6-rea5",
+        "hard6-rea7",
+        "hard6-rea8",
+        "hard6-rea9",
+        "hard6-rea10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "In technical comparisons and security interpretations, state both what the evidence establishes and what it does not. Distinguish observations, inferences, and unknowns; when tools or routes are compared, explain the evidence lost by an unsuitable choice. Never treat non-detection, digest or signature self-consistency, or a risk label as proof of safety, authenticity, or maliciousness.",
+      "anchor": "",
+      "rationale": "This prevents overclaiming and ensures comparison and security answers include the required scope, limitations, and trade-offs.",
+      "source_task_ids": [
+        "hard6-rea1",
+        "hard6-rea2",
+        "hard6-rea3",
+        "hard6-rea4",
+        "hard6-rea5",
+        "hard6-rea7",
+        "hard6-rea8",
+        "hard6-rea9",
+        "hard6-rea10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For multi-part technical questions, answer every clause in order in the user's language, using `Decision`, `Exact tools/steps`, `Evidence and unknowns`, and `Pitfalls` headings when applicable. Name the requested tool/command, input, output location, and decision conditions rather than vague labels such as 'native route'. If no artifact was supplied, still provide the requested conceptual procedure, explicitly labeled as not executed.",
+      "anchor": "",
+      "rationale": "Prevents partial or generic answers and stops missing artifacts from displacing the requested methodology.",
+      "source_task_ids": [
+        "hard6-rea1",
+        "hard6-rea2",
+        "hard6-rea3",
+        "hard6-rea4",
+        "hard6-rea5",
+        "hard6-rea7",
+        "hard6-rea8",
+        "hard6-rea9",
+        "hard6-rea10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For binary-risk and reverse-engineering conclusions, separate tool observations, inferences, and unknowns; never imply that inspection occurred without tool output. Require three distinct evidence classes for a shipped-binary verdict: identity (exact artifact and SHA-256), provenance (trusted reference digest plus signer/certificate evidence where applicable), and code/behavior findings. A hash alone proves only byte identity against a trusted reference, scanner non-detection is not trust, and neither malware nor safety may be asserted without supporting evidence.",
+      "anchor": "",
+      "rationale": "Makes security verdicts evidence-bound and clarifies what hashes, scans, signatures, and missing evidence actually establish.",
+      "source_task_ids": [
+        "hard6-rea1",
+        "hard6-rea2",
+        "hard6-rea3",
+        "hard6-rea4",
+        "hard6-rea5",
+        "hard6-rea7",
+        "hard6-rea8",
+        "hard6-rea9",
+        "hard6-rea10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Before analysis, use an artifact-and-code-layer checklist: choose the exact available engine for managed bytecode, native code, or JavaScript; state what evidence the wrong engine would miss; default tamper/integrity investigations to static inspection before runtime; inspect summaries/metadata before large graphs and avoid broad traces until scope is narrow. Before extraction, validate the input and tool, name a fresh output directory, and claim success only after checking the extracted outputs.",
+      "anchor": "",
+      "rationale": "Improves tool selection, analysis ordering, large-project handling, and the reliability of extraction claims.",
+      "source_task_ids": [
+        "hard6-rea1",
+        "hard6-rea2",
+        "hard6-rea3",
+        "hard6-rea4",
+        "hard6-rea5",
+        "hard6-rea7",
+        "hard6-rea8",
+        "hard6-rea9",
+        "hard6-rea10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "When MCP/REA tools are unavailable, diagnose in this order: confirm the operation and artifact; inventory current-session tools; inspect MCP/client registration and logs without changing configuration; run read-only diagnostics such as `rea doctor` when REA is implicated; restart only for stale session/registration; rerun setup only when installation or configuration is confirmed missing or broken. Require explicit prior user approval before installing any skill or changing setup, warn before disruptive steps, and otherwise give an evidence-limited manual fallback.",
+      "anchor": "",
+      "rationale": "Provides a repeatable missing-tool recovery sequence while honoring approval and advance-warning preferences.",
+      "source_task_ids": [
+        "hard6-rea1",
+        "hard6-rea2",
+        "hard6-rea3",
+        "hard6-rea4",
+        "hard6-rea5",
+        "hard6-rea7",
+        "hard6-rea8",
+        "hard6-rea9",
+        "hard6-rea10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 343351,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.25,
+      "candidate_score": 0.25,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-rea11",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea12",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea13",
+          "tags": [],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea14",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea15",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea16",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.25,
+      "candidate_score": 0.2986111111111111,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-rea11",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea12",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea13",
+          "tags": [],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea14",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea15",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea16",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.25,
+      "candidate_score": 0.25,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard6-rea11",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea12",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea13",
+          "tags": [],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea14",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea15",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea16",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

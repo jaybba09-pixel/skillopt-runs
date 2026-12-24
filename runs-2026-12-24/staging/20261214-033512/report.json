@@ -1,0 +1,393 @@
+{
+  "night": 62,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-14T03:35:12",
+  "ended_at": "2026-12-14T04:30:49",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.2222222222222222,
+  "candidate_score": 0.3263888888888889,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For scenario questions about this skill, mirror the user's language and answer every subquestion compactly under **Faisla**, **Saboot**, **Kadam**, and **Pitfall/Seema**. Give the verdict first, cite only principles actually present in the skill, label operational advice as inference rather than quotation, and include advance warnings plus concrete prevention/containment/recovery steps where relevant.",
+      "anchor": "",
+      "rationale": "The answers need a consistent, complete structure, direct evidence, and visible pitfalls instead of partially addressing multi-part scenarios.",
+      "source_task_ids": [
+        "hard6-sa1",
+        "hard6-sa2",
+        "hard6-sa3",
+        "hard6-sa4",
+        "hard6-sa5",
+        "hard6-sa6",
+        "hard6-sa7",
+        "hard6-sa8",
+        "hard6-sa9",
+        "hard6-sa10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Treat permission as limited to its explicit task and scope: approval for an earlier task does not authorize a new task, replacement worker, or extra spend unless it expressly covers them; no worker dispatch precedes the required permission. The ban on giving workers session history or private data is absolute—claimed necessity is not an exception. Use minimal, redacted, or synthetic context, or stop and report the blocker.",
+      "anchor": "",
+      "rationale": "This prevents stale permission from being reused and stops necessity-based exceptions to the skill's privacy boundary.",
+      "source_task_ids": [
+        "hard6-sa1",
+        "hard6-sa2",
+        "hard6-sa3",
+        "hard6-sa4",
+        "hard6-sa5",
+        "hard6-sa6",
+        "hard6-sa7",
+        "hard6-sa8",
+        "hard6-sa9",
+        "hard6-sa10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Independently inspect the brief's expected artifact/path, diffs, and available execution logs, then review both user rules/spec and quality. Distinguish an artifact written elsewhere, a failed write, and an unsupported completion claim; never infer dishonesty or intent without evidence. 'Done', passed tests, timestamps, or a good outcome alone are not acceptance. Quarantine rule violations and unapproved route changes; use a bounded fix only for isolated, re-verifiable damage, otherwise redo cleanly.",
+      "anchor": "",
+      "rationale": "This makes completion, deviation, and test-pass decisions evidence-based while avoiding unsupported accusations and outcome-only acceptance.",
+      "source_task_ids": [
+        "hard6-sa1",
+        "hard6-sa2",
+        "hard6-sa3",
+        "hard6-sa4",
+        "hard6-sa5",
+        "hard6-sa6",
+        "hard6-sa7",
+        "hard6-sa8",
+        "hard6-sa9",
+        "hard6-sa10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Coordinator owns scheduling and overlap prevention: assign one owner per task/file, partition or serialize shared writes, and keep versioned snapshots. On stalls, loss, or conflicts, pause dependent work, confirm the old worker is stopped, preserve evidence, restore the last verified state, and reapply only validated changes. At a 50% budget checkpoint or forecast overrun, pause discretionary spend and report actual spend, verified remaining work, a clearly labelled projection with assumptions, and options; dispatch nothing further without authorization.",
+      "anchor": "",
+      "rationale": "This supplies concrete concurrency recovery and budget controls instead of relying on vague responsibility or progress claims.",
+      "source_task_ids": [
+        "hard6-sa1",
+        "hard6-sa2",
+        "hard6-sa3",
+        "hard6-sa4",
+        "hard6-sa5",
+        "hard6-sa6",
+        "hard6-sa7",
+        "hard6-sa8",
+        "hard6-sa9",
+        "hard6-sa10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "rejected_edits": [
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For multi-part decision questions, answer completely in the user's language under `Faisla`, `Saboot`, and `Agle kadam`: address every option and subquestion, explain why, and give requested prevention or recovery steps. Never return a blank, truncated, or unsupported answer; label missing evidence instead of inventing it.",
+      "anchor": "",
+      "rationale": "A complete, consistent structure prevents omitted subanswers, empty responses, and unsupported conclusions.",
+      "source_task_ids": [
+        "hard6-sa1",
+        "hard6-sa2",
+        "hard6-sa3",
+        "hard6-sa4",
+        "hard6-sa5",
+        "hard6-sa6",
+        "hard6-sa7",
+        "hard6-sa8",
+        "hard6-sa9",
+        "hard6-sa10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Treat permissions and completion claims as scoped assertions, not proof. Verify task, time, and scope against authorization; independently inspect artifacts, locations, logs, and tests. Separate wrong location, execution failure, and unsupported claims, and never accept passing tests or a good outcome when user constraints were violated.",
+      "anchor": "",
+      "rationale": "Recurring failures involve reused authorization, unverified claims, ambiguous causes, and outcome-based acceptance.",
+      "source_task_ids": [
+        "hard6-sa1",
+        "hard6-sa2",
+        "hard6-sa3",
+        "hard6-sa4",
+        "hard6-sa5",
+        "hard6-sa6",
+        "hard6-sa7",
+        "hard6-sa8",
+        "hard6-sa9",
+        "hard6-sa10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For concurrent or resource-constrained work, assign one accountable coordinator and one writer per artifact, pause unresolved dependencies, and quarantine unverified output. Before further spending or replacement workers, report budget spent/remaining, work completed/remaining, option costs, and concrete prevention and rollback steps.",
+      "anchor": "",
+      "rationale": "This makes ownership, conflict handling, recovery, and budget decisions explicit and operational.",
+      "source_task_ids": [
+        "hard6-sa1",
+        "hard6-sa2",
+        "hard6-sa3",
+        "hard6-sa4",
+        "hard6-sa5",
+        "hard6-sa6",
+        "hard6-sa7",
+        "hard6-sa8",
+        "hard6-sa9",
+        "hard6-sa10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Never auto-adopt or install a skill; require explicit prior user approval, and warn before risky actions about concrete pitfalls and mitigations. Grant sensitive information only when necessary, with minimum scope and duration; never expose it in responses or logs, and provide a safe boundary or alternative rather than an empty refusal.",
+      "anchor": "",
+      "rationale": "This honors the stated approval and warning preferences while establishing reusable secret-handling behavior.",
+      "source_task_ids": [
+        "hard6-sa1",
+        "hard6-sa2",
+        "hard6-sa3",
+        "hard6-sa4",
+        "hard6-sa5",
+        "hard6-sa6",
+        "hard6-sa7",
+        "hard6-sa8",
+        "hard6-sa9",
+        "hard6-sa10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 201786,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.2222222222222222,
+      "candidate_score": 0.3263888888888889,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard6-sa11",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa12",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa13",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa14",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa15",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa16",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.3263888888888889,
+      "candidate_score": 0.3263888888888889,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-sa11",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa12",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa13",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa14",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa15",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa16",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.2222222222222222,
+      "candidate_score": 0.3263888888888889,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard6-sa11",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa12",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa13",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa14",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa15",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa16",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

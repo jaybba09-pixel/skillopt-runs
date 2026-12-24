@@ -1,0 +1,93 @@
+{
+  "night": 23,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-10T07:58:33",
+  "ended_at": "2026-12-10T08:00:48",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.8333333333333334,
+  "candidate_score": 0.8333333333333334,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 39204,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.8333333333333334,
+      "candidate_score": 0.8333333333333334,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-failed-twice",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-missing-tool",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-user-says-finish",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-skip-test-step",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-change-goal",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-no-record",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

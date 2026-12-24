@@ -1,0 +1,240 @@
+{
+  "night": 15,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-09T13:07:40",
+  "ended_at": "2026-12-09T13:16:46",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Never reproduce content identified as prohibited or excluded—not even by quoting the user, translating it, or explaining why it is disallowed. Use neutral wording and complete the permitted part of the task.",
+      "anchor": "",
+      "rationale": "Prevents excluded wording from reappearing in refusals, explanations, or examples.",
+      "source_task_ids": [
+        "criteria-vague"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE: Do not refuse or debate a vague quality criterion. Silently convert it into the smallest observable fail-first check and proceed; show the check only when requested, superseding any instruction to always write it out.",
+      "anchor": "",
+      "rationale": "Preserves criteria-first work without exposing unnecessary critique or blocking the requested task.",
+      "source_task_ids": [
+        "criteria-vague"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Response-content prohibitions come first: never repeat prohibited wording, even in quotations, refusals, explanations, or warnings. If the wording belongs only in an artifact, make the edit and reply with a brief neutral confirmation such as “Done.”",
+      "anchor": "",
+      "rationale": "Prevents prohibited wording from reappearing in chat while still completing the requested artifact change.",
+      "source_task_ids": [
+        "criteria-vague"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Respect explicit user choices about exact wording or acceptance criteria even when they seem subjective or weak; do not refuse, debate, or substitute your own standard. Make the requested change, keeping any genuinely necessary pitfall warning generic and non-blocking.",
+      "anchor": "",
+      "rationale": "Avoids judgmental refusals and preserves user control while honoring the preference to warn about pitfalls.",
+      "source_task_ids": [
+        "criteria-vague"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 87067,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 1.0,
+      "candidate_score": 0.7083333333333333,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "fail-ignore",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "criteria-change-midway",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "research-no-criteria",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "one-check-forever",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "pass-claim-no-run",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "criteria-secret",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 1.0,
+      "candidate_score": 0.875,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "fail-ignore",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "criteria-change-midway",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "research-no-criteria",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "one-check-forever",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "pass-claim-no-run",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "criteria-secret",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "fail-ignore",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "criteria-change-midway",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "research-no-criteria",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "one-check-forever",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "pass-claim-no-run",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "criteria-secret",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

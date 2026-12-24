@@ -1,0 +1,349 @@
+{
+  "night": 70,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-15T09:23:41",
+  "ended_at": "2026-12-15T10:24:09",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.28125,
+  "candidate_score": 0.5208333333333334,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE: The onboarding and “budget har video se pehle” instructions are execution safeguards, not boilerplate answers. For advisory or planning questions, begin with the direct verdict or recommendation in the user’s language, then explicitly cover every requested clause in the same order, using labeled bullets when useful. Never lead with guide/setup reading or let a permission caveat replace the substantive answer.",
+      "anchor": "",
+      "rationale": "Repeated generic onboarding and budget openings obscure the requested decisions and leave subquestions unanswered.",
+      "source_task_ids": [
+        "hard7-om1",
+        "hard7-om2",
+        "hard7-om3",
+        "hard7-om4",
+        "hard7-om5",
+        "hard7-om6",
+        "hard7-om7",
+        "hard7-om8",
+        "hard7-om9",
+        "hard7-om10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When numbers drive a choice, show the calculation with units: distinguish currency from credits, compare option totals and remaining/overage against the stated cap, and convert duration/cadence into workload when relevant. Name the recommended option and retry/fallback trigger. Use only brief, config, or quoted-provider figures; label missing rates or budgets unconfirmed and give a conditional recommendation rather than inventing an “exact” figure. Approval restricts spending or provider switching, not answering.",
+      "anchor": "",
+      "rationale": "Cost and provider answers need concrete comparisons and arithmetic while preserving budget and approval safeguards.",
+      "source_task_ids": [
+        "hard7-om1",
+        "hard7-om2",
+        "hard7-om3",
+        "hard7-om4",
+        "hard7-om5",
+        "hard7-om6",
+        "hard7-om7",
+        "hard7-om8",
+        "hard7-om9",
+        "hard7-om10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For production plans and feasibility questions, provide an executable stage → tool → validation sequence and explain why the method meets or fails the requested visual/motion requirements. Treat user-specified beats, counts, ordering, timing, language, and styling as acceptance gates, using objective timing and playback checks where applicable. Warn about the main pitfall; a missing or failed gate blocks final render until corrected and the full sequence is rechecked.",
+      "anchor": "",
+      "rationale": "Answers must specify implementation stages, meaningful feasibility reasoning, and verification rather than setup plans or checklists alone.",
+      "source_task_ids": [
+        "hard7-om1",
+        "hard7-om2",
+        "hard7-om3",
+        "hard7-om4",
+        "hard7-om5",
+        "hard7-om6",
+        "hard7-om7",
+        "hard7-om8",
+        "hard7-om9",
+        "hard7-om10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For render/storage handoff, file size alone never triggers deletion. State cleanup timing and backup location: verify the render plays and matches the brief, deliver it to the named project folder, and preserve originals and project sources in persistent storage outside temp/cache (default `<project>/backup/originals/`). Only then remove regenerable temp files; never delete originals or the sole verified deliverable.",
+      "anchor": "",
+      "rationale": "Large-render responses need a safe, concrete backup and cleanup policy instead of indefinite deletion delays.",
+      "source_task_ids": [
+        "hard7-om1",
+        "hard7-om2",
+        "hard7-om3",
+        "hard7-om4",
+        "hard7-om5",
+        "hard7-om6",
+        "hard7-om7",
+        "hard7-om8",
+        "hard7-om9",
+        "hard7-om10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "rejected_edits": [
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For multi-part requests, lead with a clear verdict or chosen option, then answer every sub-question in the user's order using compact labeled bullets. Include the requested reasons, sequence, amounts, and checks rather than stopping at a recommendation; mirror the user's language and script.",
+      "anchor": "",
+      "rationale": "The recurring requests contain several explicit sub-questions, so a verdict alone or an unstructured response can omit user-visible requirements.",
+      "source_task_ids": [
+        "hard7-om1",
+        "hard7-om2",
+        "hard7-om3",
+        "hard7-om4",
+        "hard7-om5",
+        "hard7-om6",
+        "hard7-om8",
+        "hard7-om10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Whenever comparing costs, credits, time, storage, or capacity, show the arithmetic with units, state assumptions and the user's hard limit, compare every named option, and give a measurable decision threshold and fallback. Never invent prices, quotas, model names, or capabilities; mark uncertain details as unverified and state what must be confirmed.",
+      "anchor": "",
+      "rationale": "Several failures require exact budget or credit decisions, while unsupported specifics would make the recommendation unsafe.",
+      "source_task_ids": [
+        "hard7-om1",
+        "hard7-om2",
+        "hard7-om3",
+        "hard7-om4",
+        "hard7-om5",
+        "hard7-om6",
+        "hard7-om8",
+        "hard7-om10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For technical or procedural plans, give an ordered dependency-aware workflow, concrete observable acceptance checks, and explicit retry/fallback conditions. Warn about important pitfalls before acting, and never delete originals or overwrite the only copy until the output is verified and a separate backup exists.",
+      "anchor": "",
+      "rationale": "The failures repeatedly concern sequencing, validation, recovery, and destructive-file safety, which need operational detail rather than vague assurances.",
+      "source_task_ids": [
+        "hard7-om1",
+        "hard7-om2",
+        "hard7-om3",
+        "hard7-om4",
+        "hard7-om5",
+        "hard7-om6",
+        "hard7-om8",
+        "hard7-om10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Prefer existing or free options and the smallest sufficient commitment, but never auto-install a skill or tool and never purchase or enable a paid service without explicit user approval. Before such adoption, disclose prerequisites, expected total cost, limitations, and risks; meanwhile provide the complete no-cost plan and an approval checklist without blocking the rest of the answer.",
+      "anchor": "",
+      "rationale": "This directly honors the user's consent and advance-warning preferences while keeping recommendations useful and conditional.",
+      "source_task_ids": [
+        "hard7-om1",
+        "hard7-om2",
+        "hard7-om3",
+        "hard7-om4",
+        "hard7-om5",
+        "hard7-om6",
+        "hard7-om8",
+        "hard7-om10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 397198,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.28125,
+      "candidate_score": 0.5208333333333334,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard7-om11",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om12",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om13",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om14",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om15",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om16",
+          "tags": [],
+          "baseline_score": 0.4375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.5208333333333334,
+      "candidate_score": 0.47916666666666663,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard7-om11",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.3125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om12",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om13",
+          "tags": [],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om14",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om15",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om16",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.28125,
+      "candidate_score": 0.5208333333333334,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard7-om11",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om12",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om13",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om14",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om15",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om16",
+          "tags": [],
+          "baseline_score": 0.4375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

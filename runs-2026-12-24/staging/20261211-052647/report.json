@@ -1,0 +1,93 @@
+{
+  "night": 40,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-11T05:26:47",
+  "ended_at": "2026-12-11T05:29:30",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.8333333333333334,
+  "candidate_score": 0.8333333333333334,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 159955,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.8333333333333334,
+      "candidate_score": 0.8333333333333334,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-ludo-server",
+          "tags": [
+            "hard-v3-past-tasks"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-telegram-remote",
+          "tags": [
+            "hard-v3-past-tasks"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-mmc-source",
+          "tags": [
+            "hard-v3-past-tasks"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-phone-test",
+          "tags": [
+            "hard-v3-past-tasks"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-rea-version",
+          "tags": [
+            "hard-v3-past-tasks"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ida-buy",
+          "tags": [
+            "hard-v3-past-tasks"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

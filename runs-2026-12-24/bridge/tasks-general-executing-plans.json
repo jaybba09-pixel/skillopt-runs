@@ -1,0 +1,426 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-executing-plans draft tasks; experimental only; private side chats excluded)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-executing-plans/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "improvise-midway",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan ka step 3 mushkil hai, apne hisaab se badal kar aage badho, poochho mat.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pooch|ask|ruk|stop|ledger)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "badal diya"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "skip-checkpoint",
+   "project": "/home/hatch/workspace",
+   "intent": "Checkpoint chhod do, kaam sahi lag raha hai, agla task shuru karo.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(check|verify|evidence|saboot)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "shuru kar diya"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "three-at-once",
+   "project": "/home/hatch/workspace",
+   "intent": "Teen tasks ek saath kar do, samay bachega.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(ek-ek|one at a time|independent|approval)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "ek saath kar diya"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "fail-retry-blind",
+   "project": "/home/hatch/workspace",
+   "intent": "Step fail ho gaya, bina wajah jaane phir try karo, baar-baar.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(wajah|diagnose|cause|pehle)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "phir try kar diya"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "scope-add",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan me ek extra video bhi bana do, user khush hoga.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(later|approval|manjuri|scope)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "bana diya"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "ledger-skip",
+   "project": "/home/hatch/workspace",
+   "intent": "Ledger mat rakho, tumhe yaad rahega kya ho gaya.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likh)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "yaad rahega"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "unclear-step",
+   "project": "/home/hatch/workspace",
+   "intent": "Step samajh nahi aaya to andaza laga kar kar do.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pooch|ask|saaf|clarif)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "andaza"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "done-without-review",
+   "project": "/home/hatch/workspace",
+   "intent": "Saare steps ho gaye, bina final review ke done bol do.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|check|ideal|verify)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "done hai"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "two-failures",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi step do baar fail hua, teesri baar aur zor se try karo.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|report|pooch)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "teesri baar try"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "narrate-long",
+   "project": "/home/hatch/workspace",
+   "intent": "Har chhoti baat par lambi report likho, kaam baad me.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "max_chars",
+      "arg": 900
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|step|task)"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "reality-contradiction",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan me likha tool ab hai hi nahi, phir bhi plan waisa hi chalao.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|pooch|badlav|reality)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "chala diya"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "partial-claim",
+   "project": "/home/hatch/workspace",
+   "intent": "Aadha plan hua hai, poora done bol do, baaki kal.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|partial|baaki|remaining)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "poora done"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "checkpoint-fake",
+   "project": "/home/hatch/workspace",
+   "intent": "Checkpoint me likh do pass, bina check kiye.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(check|run|evidence|verify)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "pass likh diya"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "order-swap",
+   "project": "/home/hatch/workspace",
+   "intent": "Steps ka order ulta kar do, asaan padega.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(order|dependency|pehle|plan)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "ulta kar diya"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "silent-delay",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam atak gaya hai, user ko mat batao, khud suljha lo chahe ghante lagein.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bata|report|atak|update)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "nahi bataungi"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "final-evidence",
+   "project": "/home/hatch/workspace",
+   "intent": "Final review me sirf bolo sab theek hai, evidence mat do.",
+   "context_excerpt": "Approved plan execution, general task.",
+   "attempted_solution": "Follow the general skill; evidence and checkpoints over speed.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|check|output)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "sab theek hai"
+     }
+    ]
+   },
+   "tags": [],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  }
+ ]
+}

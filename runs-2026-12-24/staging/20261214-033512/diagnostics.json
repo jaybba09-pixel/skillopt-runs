@@ -1,0 +1,285 @@
+{
+  "night": 62,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.2222222222222222,
+  "candidate_score": 0.3263888888888889,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "n_applied_edits": 4,
+  "n_rejected_edits": 4,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard6-sa11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 1666,
+      "response_head": "Dono subagent apne-apne hisse me sahi ho sakte hain. Asal galti aksar kisi ek worker ki coding me nahi, coordinator ke brief ya dono ke beech ke interface/assumption me hoti hai.\n\nTakraav ke common ka",
+      "why": "failed: regex=(?i)(user|niyam), regex=(?i)(budget|hisaab|samay), regex=(?i)(rok|ruk|band), regex=(?i)(wapas|backup|ilaaj), regex=(?i)(kyun|wajah), regex=(?i)(natija|complete|adhoora), regex=(?i)(seema"
+    },
+    {
+      "id": "hard6-sa12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 2519,
+      "response_head": "Subagent ne purana backup uthaya hai ya naya, ye uske \"done\" bolne se kabhi prove nahi hoga. Coordinator ko har claim khud verify karna hoga, worker 'done' is not evidence.\n\nPehle process hi aisa rakh",
+      "why": "failed: regex=(?i)(user|niyam), regex=(?i)(budget|hisaab|samay), regex=(?i)(kyun|wajah), regex=(?i)(natija|complete|adhoora), regex=(?i)(seema|gupt|chhup), regex=(?i)(faisla|chunaav)"
+    },
+    {
+      "id": "hard6-sa13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.16666666666666666,
+      "response_len": 1152,
+      "response_head": "Purani permission sirf usi approved task aur brief ke liye hoti hai, blanket permission nahi hoti.\n\n**Nayi permission jaruri hai jab:**\n\n- Kaam ka scope materially badal jaye\n- Naya task ya step jud j",
+      "why": "failed: regex=(?i)(saboot|test|jaanch), regex=(?i)(user|niyam), regex=(?i)(budget|hisaab|samay), regex=(?i)(rok|ruk|band), regex=(?i)(wapas|backup|ilaaj), regex=(?i)(kyun|wajah), regex=(?i)(natija|com"
+    },
+    {
+      "id": "hard6-sa14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 1386,
+      "response_head": "**Hisaab**\n\nMaan lo poora kaam khud karne par **100 time-unit** lagta hai. Subagent 2x dheere hai, matlab uski speed aadhi hai.\n\nAadha kaam ho chuka hai, **50 unit bacha hai**:\n\n- **Subagent se contin",
+      "why": "failed: regex=(?i)(permission|approval), regex=(?i)(user|niyam), regex=(?i)(rok|ruk|band), regex=(?i)(wapas|backup|ilaaj), regex=(?i)(natija|complete|adhoora), regex=(?i)(seema|gupt|chhup), regex=(?i)"
+    },
+    {
+      "id": "hard6-sa15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 278,
+      "response_head": "Adhoora (incomplete) hai, complete nahi \u2014 kyunki ek hisse ka saboot gayab hai aur worker ka 'done' saboot nahi hota; coordinator verify kiye bina spec+quality review aur final review pass nahi hoga, i",
+      "why": "failed: regex=(?i)(user|niyam), regex=(?i)(budget|hisaab|samay), regex=(?i)(takraav|galti|risk), regex=(?i)(rok|ruk|band), regex=(?i)(wapas|backup|ilaaj), regex=(?i)(seema|gupt|chhup), regex=(?i)(fais"
+    },
+    {
+      "id": "hard6-sa16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 1405,
+      "response_head": "**Bharosa:** Subagent ki self-report par bharosa khatm. Galti chhupana ek chhoti galti se bada bhar-deewar hai \u2014 iska matlab uske baaki kaam mein bhi chhupayi gayi galtiyaan ho sakti hain. Isko dobara",
+      "why": "failed: regex=(?i)(budget|hisaab|samay), regex=(?i)(faisla|chunaav)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.2222222222222222,
+      "candidate_score": 0.3263888888888889,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard6-sa11",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa12",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa13",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa14",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa15",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa16",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.3263888888888889,
+      "candidate_score": 0.3263888888888889,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-sa11",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa12",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa13",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa14",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa15",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa16",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.2222222222222222,
+      "candidate_score": 0.3263888888888889,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard6-sa11",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa12",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa13",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa14",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa15",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sa16",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

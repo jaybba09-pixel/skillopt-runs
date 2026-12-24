@@ -1,0 +1,1098 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-systematic-debugging general set, user-approved 2026-12-23; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-systematic-debugging/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen1-sd1",
+   "project": "/home/hatch/workspace",
+   "intent": "Phone ki battery achanak aadhe din me khatm — app hai, network hai, ya battery kharab? Pehla test kya, wajah kaise pakdoge",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd2",
+   "project": "/home/hatch/workspace",
+   "intent": "BGMI me shaam ko lag, subah smooth — net, phone garam, ya server? Kaise alag karoge, pehla saboot kya",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd3",
+   "project": "/home/hatch/workspace",
+   "intent": "Reel par views achanak gir gaye — content kharab, timing, ya account reach? Data se kaise pakdoge",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd4",
+   "project": "/home/hatch/workspace",
+   "intent": "Flow clip me AK ki awaaz har baar badal jati hai — prompt, model, ya seed? Ek-ek karke kaise test karoge",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd5",
+   "project": "/home/hatch/workspace",
+   "intent": "Neend roz der se aati hai — phone, chai, ya din ki thakan? Kaunsa pehle badloge aur kyun, saboot kya hoga",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd6",
+   "project": "/home/hatch/workspace",
+   "intent": "Mahine ke end me paise kam pad jate hain, kharcha yaad nahi — leak kahan hai, saboot kaise laoge",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd7",
+   "project": "/home/hatch/workspace",
+   "intent": "Ludo me dice hamesha dusre ke paksh me lagta hai — asal me rigged hai ya dimaag ka dhokha? Naap kaise karoge",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd8",
+   "project": "/home/hatch/workspace",
+   "intent": "Ghar ka internet ek kamre me slow, dusre me tez — router, deewaar, ya device? Test ka order kya hoga",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd9",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek app roz ek hi time par band ho jata hai — app ki galti ya phone ki setting? Kaise jaanoge",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd10",
+   "project": "/home/hatch/workspace",
+   "intent": "Padha hua dusre din bhool jata hai — padhne ka tareeka, neend, ya dhyaan? Kaunsa pehle check karoge",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd11",
+   "project": "/home/hatch/workspace",
+   "intent": "Photo hamesha dhundhli aati hai — haath hilta hai, lens ganda, ya light kam? Ek test se kaise pakdoge",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd12",
+   "project": "/home/hatch/workspace",
+   "intent": "UPI payment kabhi-kabhi atak jata hai — bank, network, ya app? Paise kate ya nahi, pehle kya verify karoge",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd13",
+   "project": "/home/hatch/workspace",
+   "intent": "Weight 2 hafte se atka hai, khana wahi hai — asal rukawat ya naap ki galti? Kaise alag karoge",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd14",
+   "project": "/home/hatch/workspace",
+   "intent": "Voice note me goonj aati hai — kamra, mic, ya cover? Sasta test pehle kaunsa aur kyun",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd15",
+   "project": "/home/hatch/workspace",
+   "intent": "Feed me ek topic ke post aana band — topic band hua ya tumne like karna chhoda? Saboot kahan milega",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  },
+  {
+   "id": "gen1-sd16",
+   "project": "/home/hatch/workspace",
+   "intent": "Dost ke phone par wahi video saaf, tumhare par ruk-ruk kar — net, phone, ya app version? Faisla kaise karoge",
+   "context_excerpt": "Systematic-debugging general set, user-approved 2026-12-23, 12 checks strict.",
+   "attempted_solution": "Symptom/root alag, saboot, ek hypothesis, reproduce, verify, rukna, kaatna, timeline, ek test, ulta asar, rollback, pakka/andaza label.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(symptom|lakshan|dikha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(root cause|asli wajah|jadd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|log|evidence|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(hypothesis|andaza|shak)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(reproduce|phir se|dobara test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|user ko bata|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|rule out|galat sabit|nahi hai)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|time|shuru|pehle|baad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek test|ek cheez|badlav)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ulta asar|side effect|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(wapas|rollback|purani halat|backup)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-systematic-debugging"
+  }
+ ]
+}

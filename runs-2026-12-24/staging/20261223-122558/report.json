@@ -1,0 +1,392 @@
+{
+  "night": 73,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-23T12:25:58",
+  "ended_at": "2026-12-23T12:40:07",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.1111111111111111,
+  "candidate_score": 0.1111111111111111,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE conflicting gating and playback instructions in this skill: always deliver the complete requested brainstorm and concrete options immediately in the first response, even when the request is underspecified or lacks an explicit budget, audience, or approval.",
+      "anchor": "",
+      "rationale": "The skill's HARD-GATE and playback rules conflict with the approved brainstorming rules (1 and 5) and cause the agent to stall or over-frame instead of delivering the full brainstorm upfront.",
+      "source_task_ids": [
+        "gen1-bs1",
+        "gen1-bs2",
+        "gen1-bs3",
+        "gen1-bs4",
+        "gen1-bs5",
+        "gen1-bs6",
+        "gen1-bs7",
+        "gen1-bs8",
+        "gen1-bs9",
+        "gen1-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Honor exact requested counts, constraints, and formats in the first reply (for example, exact idea counts, time or budget limits, and device constraints), and state any assumptions explicitly without inventing budgets or metrics.",
+      "anchor": "",
+      "rationale": "Recurring failures involve requests with specific counts and constraints (e.g., 10 ideas, 5 hooks, 1 hour/day, phone-only, zero-cost) where framing or assumptions crowd out concrete deliverables.",
+      "source_task_ids": [
+        "gen1-bs1",
+        "gen1-bs2",
+        "gen1-bs3",
+        "gen1-bs4",
+        "gen1-bs5",
+        "gen1-bs6",
+        "gen1-bs7",
+        "gen1-bs8",
+        "gen1-bs9",
+        "gen1-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Structure every brainstorming reply as: (1) a brief goal and constraint echo, (2) 2-3 distinct approaches with tradeoffs, one recommendation, and a reversible first step, and (3) at most 1-5 high-impact personalizing questions at the end.",
+      "anchor": "",
+      "rationale": "Enforces a consistent, scannable output structure aligned with the approved brainstorming rules while keeping clarifying questions strictly at the end.",
+      "source_task_ids": [
+        "gen1-bs1",
+        "gen1-bs2",
+        "gen1-bs3",
+        "gen1-bs4",
+        "gen1-bs5",
+        "gen1-bs6",
+        "gen1-bs7",
+        "gen1-bs8",
+        "gen1-bs9",
+        "gen1-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Never auto-adopt or install skills, and warn once in advance about concrete pitfalls or risks before any purchase, install, or irreversible change.",
+      "anchor": "",
+      "rationale": "Preserves the user's explicit safety preferences for skill adoption and risk warnings without blocking initial brainstorming.",
+      "source_task_ids": [
+        "gen1-bs1",
+        "gen1-bs2",
+        "gen1-bs3",
+        "gen1-bs4",
+        "gen1-bs5",
+        "gen1-bs6",
+        "gen1-bs7",
+        "gen1-bs8",
+        "gen1-bs9",
+        "gen1-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Deliver the requested ideas, plans, or items immediately in the opening lines without goal restatements, meta-framing, or assumption disclaimers; mirror the user's exact language and script register (such as Romanized Hindi/Hinglish) throughout.",
+      "anchor": "",
+      "rationale": "Every observed failure starts by restating the goal, framing assumptions, or shifting script/register rather than immediately delivering the requested content in the user's register.",
+      "source_task_ids": [
+        "gen1-bs1",
+        "gen1-bs2",
+        "gen1-bs3",
+        "gen1-bs4",
+        "gen1-bs5",
+        "gen1-bs6",
+        "gen1-bs7",
+        "gen1-bs8",
+        "gen1-bs9",
+        "gen1-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Honor every explicit quantity, time cap, and constraint from the prompt in each item (for example, exact idea counts, daily time budgets, device limits, or no-cost rules) and label any unstated assumptions only briefly at the end.",
+      "anchor": "",
+      "rationale": "Recurring prompts specify concrete counts, time budgets, and constraints that must govern every entry rather than being deferred to prose commentary.",
+      "source_task_ids": [
+        "gen1-bs1",
+        "gen1-bs2",
+        "gen1-bs3",
+        "gen1-bs4",
+        "gen1-bs5",
+        "gen1-bs6",
+        "gen1-bs7",
+        "gen1-bs8",
+        "gen1-bs9",
+        "gen1-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Present options as concise, scannable, actionable items with concrete execution steps and upfront pitfalls or trade-offs, avoiding filler explanations before the list.",
+      "anchor": "",
+      "rationale": "Actionable brainstorming and planning prompts fail when padded with generic throat-clearing while also needing advance pitfall warnings per user preferences.",
+      "source_task_ids": [
+        "gen1-bs1",
+        "gen1-bs2",
+        "gen1-bs3",
+        "gen1-bs4",
+        "gen1-bs5",
+        "gen1-bs6",
+        "gen1-bs7",
+        "gen1-bs8",
+        "gen1-bs9",
+        "gen1-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Never auto-adopt skills or install external tools without asking first; surface capability or workflow risks before recommending them.",
+      "anchor": "",
+      "rationale": "Preserves the user's prior preferences on non-auto-adoption, installation consent, and advance pitfall warnings in a reusable memory rule.",
+      "source_task_ids": [
+        "gen1-bs1",
+        "gen1-bs2",
+        "gen1-bs3",
+        "gen1-bs4",
+        "gen1-bs5",
+        "gen1-bs6",
+        "gen1-bs7",
+        "gen1-bs8",
+        "gen1-bs9",
+        "gen1-bs10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 100838,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.1111111111111111,
+      "candidate_score": 0.1388888888888889,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen1-bs11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.08333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.1111111111111111,
+      "candidate_score": 0.13194444444444445,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen1-bs11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.1111111111111111,
+      "candidate_score": 0.1111111111111111,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen1-bs11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

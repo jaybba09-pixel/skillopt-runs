@@ -1,0 +1,1098 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-brainstorming general set, user-approved 2026-12-23; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-brainstorming/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen1-bs1",
+   "project": "/home/hatch/workspace",
+   "intent": "AK The Mento ke pehle 10 video ke liye naye puzzle/mystery ideas do — roz 1 ghanta hi hai",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs2",
+   "project": "/home/hatch/workspace",
+   "intent": "BGMI me TDM se classic tak jaane ka plan banao — aim achha hai, game sense kamzor",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs3",
+   "project": "/home/hatch/workspace",
+   "intent": "Phone par roz ke 2 ghante bachane ke tareeke socho — bina koi app khareede",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs4",
+   "project": "/home/hatch/workspace",
+   "intent": "Ghar baithe mahine ke 5000 rupaye extra kamane ke raaste — phone hi hai, PC nahi",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs5",
+   "project": "/home/hatch/workspace",
+   "intent": "Subah jaldi uthne ki aadat banani hai — bina alarm snooze kiye, tareeke socho",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs6",
+   "project": "/home/hatch/workspace",
+   "intent": "Reel ke pehle 3 second me hook laane ke 5 naye tareeke socho",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs7",
+   "project": "/home/hatch/workspace",
+   "intent": "English bolna seekhna hai, class nahi ja sakta — roz ka plan banao",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs8",
+   "project": "/home/hatch/workspace",
+   "intent": "Dost ki shaadi me bina zyada kharch kiye yaadgaar gift kya ho sakta hai, ideas do",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs9",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hafte ka khana plan karo — sasta, sehatmand, aur roz ek jaisa na lage",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs10",
+   "project": "/home/hatch/workspace",
+   "intent": "Ludo me haarne ki aadat todni hai — strategy ke naye angle socho",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs11",
+   "project": "/home/hatch/workspace",
+   "intent": "Feed me naye topic try karne hain jo abhi tak nahi aaye — kahan se shuru karun, ideas do",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs12",
+   "project": "/home/hatch/workspace",
+   "intent": "Weight kam karna hai bina gym gaye — ghar par kya-kya ho sakta hai, plan socho",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs13",
+   "project": "/home/hatch/workspace",
+   "intent": "Purane phone ko bechne ki jagah kisi kaam me laane ke ideas do",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs14",
+   "project": "/home/hatch/workspace",
+   "intent": "Gaon me chhota business shuru karna hai, paisa kam hai — options socho",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs15",
+   "project": "/home/hatch/workspace",
+   "intent": "Roz ki thakan kam karne ke liye din ka schedule dobara banao, ideas do",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen1-bs16",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek saal me ek nayi skill seekhni hai jo paise bhi de — kaunsi aur kaise, options socho",
+   "context_excerpt": "Brainstorming general set, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; full answer first, tradeoffs, then 1-5 high-impact personal questions.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(personal|user.*duniya|tumhari|aakee|baby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(general.*nahi|specific|concrete)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption.*nahi|assume.*nahi|no.*assumption)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(option|choice|do.*raaste|alternativ)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(better.*approach|behtar|best.*solution)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle.*sawal.*nahi|no.*question.*first)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*sawal.*nahi|1.*sawal.*nahi|at.*least.*2)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost|budget|kharch|₹|Rs)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(evidence|saboot|proof|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  }
+ ]
+}

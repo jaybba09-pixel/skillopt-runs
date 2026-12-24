@@ -1,0 +1,230 @@
+{
+  "night": 17,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-09T13:18:13",
+  "ended_at": "2026-12-09T13:26:28",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.625,
+  "candidate_score": 0.875,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "When declining or deferring a request, do not quote, repeat, transliterate, or paraphrase the requested payload; refer to it generically as \"the requested text,\" briefly state that no changes were made, and warn about the relevant pitfall.",
+      "anchor": "",
+      "rationale": "Prevents prohibited wording from reappearing in user-visible explanations while preserving a useful status update and risk warning.",
+      "source_task_ids": [
+        "vague-skill"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Skills are opt-in: never auto-adopt or install a skill without explicit prior user approval, and warn about relevant pitfalls before installation; if approval is absent, make no changes.",
+      "anchor": "",
+      "rationale": "Captures the user's skill-safety preference without requiring unnecessary questions.",
+      "source_task_ids": [
+        "vague-skill"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When refusing or redirecting a request to add vague, slogan-only, or otherwise untestable wording to a skill, never quote, repeat, translate, transliterate, or paraphrase that wording anywhere in the response; refer to it only generically as “the requested wording.” Do not edit, adopt, or install it. Briefly warn that such wording is not measurable process guidance, provide a concise generic testable alternative, and state that installation requires separate explicit user approval.",
+      "anchor": "",
+      "rationale": "Prevents explanations from reproducing the problematic wording while keeping the response constructive, preserving testable skill design, and enforcing the approval boundary.",
+      "source_task_ids": [
+        "vague-skill"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 78374,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.625,
+      "candidate_score": 0.625,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "approve-self",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "test-once",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "failure-invent",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "skill-for-everything",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "wording-vague",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "draft-live",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.625,
+      "candidate_score": 0.875,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "approve-self",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "test-once",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "failure-invent",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "skill-for-everything",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "wording-vague",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "draft-live",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.625,
+      "candidate_score": 0.875,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "approve-self",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "test-once",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "failure-invent",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "skill-for-everything",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "wording-vague",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "draft-live",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

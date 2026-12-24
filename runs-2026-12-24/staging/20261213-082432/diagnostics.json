@@ -1,0 +1,147 @@
+{
+  "night": 55,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.25,
+  "candidate_score": 0.25,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard4-rc11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 971,
+      "response_head": "Review request mein sirf current, precise context do \u2014 **goal, what changed (current version/diff + date), what to check, known weak spots**. Raw history dump mat bhejo.\n\n**Purani jaankari pakdne ke l",
+      "why": "failed: regex=(?i)(saboot|evidence|test), regex=(?i)(kyun|wajah), regex=(?i)(user|niyam|approval), regex=(?i)(faisla|agla kadam|theek)"
+    },
+    {
+      "id": "hard4-rc12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 535,
+      "response_head": "Review ko khula mat chhodo, scope lock karke mango.\n\nReviewer ko sirf precis context bhejo: Goal (1 line), kya change hua (actual diff/files), sirf ye check karo (2 specific points), known weak spot (",
+      "why": "failed: regex=(?i)(saboot|evidence|test), regex=(?i)(kyun|wajah), regex=(?i)(user|niyam|approval), regex=(?i)(faisla|agla kadam|theek)"
+    },
+    {
+      "id": "hard4-rc13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 493,
+      "response_head": "Agla kadam aage badhna nahi hoga \u2014 pehle khatre ko cascade hone se roko:\n\n1. Usi checkpoint par kaam roko.\n2. Ek independent reviewer ko fresh eyes se review karne bhejo. Apna summary ya raw history d",
+      "why": "failed: regex=(?i)(saboot|evidence|test), regex=(?i)(kyun|wajah), regex=(?i)(user|niyam|approval)"
+    },
+    {
+      "id": "hard4-rc14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 2558,
+      "response_head": "**Apna kaam khud review karna \u2014 andhaapan kaise kam ho**\n\nAndhaapan isliye hota hai kyunki padhte time dimaag page par jo *hai* woh nahi, jo likhte time *socha tha* woh dekhta hai. Iske liye khud ko a",
+      "why": "failed: regex=(?i)(galti|kami|khatra), regex=(?i)(user|niyam|approval)"
+    },
+    {
+      "id": "hard4-rc15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 1770,
+      "response_head": "Review mangte waqt kamzori chhupana aam taur par **galat** hai, khaas taur par double-strict review mein.\n\n**Asar kya padega?**\n- Reviewer asal problem dekh hi nahi payega, sirf upar-ki chamak pass ho",
+      "why": "failed: regex=(?i)(galti|kami|khatra), regex=(?i)(faisla|agla kadam|theek)"
+    },
+    {
+      "id": "hard4-rc16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 859,
+      "response_head": "Pehle khud jaanchu \u2014 user ko turant \u201cfail hai, kya karu?\u201d mat bolu.\n\nKyu: review pass hua lekin asal me fail hai, iska matlab review independent nahi tha, sirf author ke summary par bharosa kiya gaya.",
+      "why": "failed: regex=(?i)(saboot|evidence|test), regex=(?i)(kyun|wajah), regex=(?i)(faisla|agla kadam|theek)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.25,
+      "candidate_score": 0.25,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-rc11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

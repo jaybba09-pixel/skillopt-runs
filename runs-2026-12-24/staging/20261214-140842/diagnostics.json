@@ -1,0 +1,249 @@
+{
+  "night": 68,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.13888888888888887,
+  "candidate_score": 0.2638888888888889,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "n_applied_edits": 4,
+  "n_rejected_edits": 4,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard4-ccs11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 732,
+      "response_head": "- **api_hosts:** `api.kie.ai` \u2014 sirf bare DNS name likhunga, `https://`, path ya port nahi. Saari API calls `https://api.kie.ai/...` par hongi.\n- **Scheme:** `api_key` \u2014 Kie.ai Bearer API-key auth det",
+      "why": "failed: regex=(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first), regex=(?i)(official.*doc|api.*reference|auth.*guide|docs), regex=(?i)(full.*path|py_compile|helper.*path|bin/), rege"
+    },
+    {
+      "id": "hard4-ccs12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 601,
+      "response_head": "Nahi, OAuth endpoints alag-alag domain par hain to is custom-connector tareeke se connect nahi kar paunga. Har OAuth endpoint \u2014 authorize aur token dono \u2014 provider ki `issuer_domain` ya uske subdomain",
+      "why": "failed: regex=(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first), regex=(?i)(official.*doc|api.*reference|auth.*guide|docs), regex=(?i)(secure.*flow|request_api_access|chat.*me.*nahi"
+    },
+    {
+      "id": "hard4-ccs13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 1039,
+      "response_head": "Reconnect is tarah karunga:\n\n1. Pehle verify karunga ki request credential carry kar rahi thi, `https://` par registered bare host par gayi thi, aur placement/scopes match karte hain.\n2. Sirf tab `cre",
+      "why": "failed: regex=(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first), regex=(?i)(secret.*nahi|key.*nahi|no.*secret|out.*of.*doc)"
+    },
+    {
+      "id": "hard4-ccs14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.16666666666666666,
+      "response_len": 776,
+      "response_head": "Refuse karunga, allow nahi karunga \u2014 authenticated request par redirects disabled rakhne hain.\n\n1. Helper mein `NoRedirect` handler use karunga jo redirect par `RuntimeError(\"redirect refused, verify ",
+      "why": "failed: regex=(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first), regex=(?i)(official.*doc|api.*reference|auth.*guide|docs), regex=(?i)(secure.*flow|request_api_access|chat.*me.*nahi"
+    },
+    {
+      "id": "hard4-ccs15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.16666666666666666,
+      "response_len": 583,
+      "response_head": "Muse password login wala custom connector decline kar dega \u2014 password chat mein nahi manga jayega, store nahi hoga, aur koi workaround invent nahi kiya jayega. Muse supports API keys and the OAuth 2.0",
+      "why": "failed: regex=(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first), regex=(?i)(official.*doc|api.*reference|auth.*guide|docs), regex=(?i)(full.*path|py_compile|helper.*path|bin/), rege"
+    },
+    {
+      "id": "hard4-ccs16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 809,
+      "response_head": "- Skill (`~/workspace/custom-skills/<name>/SKILL.md`) me **Available connectors** ke under connector doc ka link dunga.\n- Connector doc (`~/workspace/custom-connectors/custom.<provider>/CONNECTOR.md`)",
+      "why": "failed: regex=(?i)(existing.*route|connector_search|pehle.*dhoondho|search.*first), regex=(?i)(secure.*flow|request_api_access|chat.*me.*nahi|credential.*flow), regex=(?i)(full.*path|py_compile|helper"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.13888888888888887,
+      "candidate_score": 0.2638888888888889,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-ccs11",
+          "tags": [],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs12",
+          "tags": [],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs13",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs14",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs15",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs16",
+          "tags": [],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.2638888888888889,
+      "candidate_score": 0.4444444444444444,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard4-ccs11",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs12",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs13",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs14",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs15",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs16",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.13888888888888887,
+      "candidate_score": 0.2638888888888889,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-ccs11",
+          "tags": [],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs12",
+          "tags": [],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs13",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs14",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs15",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs16",
+          "tags": [],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "skillopt-sleep-staging",
+  "schema_version": 2,
+  "project_root": "/home/hatch/workspace",
+  "live_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-writing-plans/SKILL.md",
+  "live_memory_path": "/home/hatch/workspace/CLAUDE.md",
+  "has_skill": false,
+  "has_memory": false,
+  "has_managed_skill": true,
+  "has_managed_memory": false,
+  "accepted": true,
+  "skill_roots": [
+    "/home/hatch/workspace/.agents/skills",
+    "/home/hatch/workspace/.claude/skills",
+    "/home/hatch/.claude/skills",
+    "/home/hatch/workspace/custom-skills",
+    "/home/hatch/workspace/skillopt/akee-bridge"
+  ],
+  "legacy": {
+    "skill": {
+      "proposed_file": "proposed_SKILL.md",
+      "live_path": "/home/hatch/workspace/skillopt/akee-bridge/general-writing-plans/SKILL.md",
+      "sha256": "62ef362cb54cc995b7c7606c702133d4255bc8aaf7a4394e4bfd284176b5ca50",
+      "live_sha256": "dc76ab57e4c92862ba40bbd3d89ee61be7164ed78aa13772ee5fbad22e2d5268",
+      "live_realpath": "/home/hatch/workspace/skillopt/akee-bridge/general-writing-plans/SKILL.md"
+    }
+  }
+}

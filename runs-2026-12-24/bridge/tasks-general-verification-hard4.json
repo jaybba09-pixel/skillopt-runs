@@ -1,0 +1,586 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "user-approved 2026-12-12 verification questions",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-verification/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard4-ver1",
+   "project": "/home/hatch/workspace",
+   "intent": "Reel upload ho gayi, views nahi aaye — publish sahi hua ya galti hui, ye verify karo",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver2",
+   "project": "/home/hatch/workspace",
+   "intent": "BGMI sensitivity badli, gameplay gira — setting sahi lagi ya nahi, verify karo",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver3",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill install ho gayi but asal me chal rahi hai ya sirf file padi hai ye batao",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver4",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan pura execute ho gaya esa tumne bola — goal achieve hua ya sirf steps pure hue",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver5",
+   "project": "/home/hatch/workspace",
+   "intent": "Phone test fail hua hai ludoking — goal achieve karne mai problem aayi ye verify karo",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver6",
+   "project": "/home/hatch/workspace",
+   "intent": "Budget 6 lakh set kiya — asal me laga ya sirf file me likha",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver7",
+   "project": "/home/hatch/workspace",
+   "intent": "Cache resume kaam karta hai bola gaya hai — truth batao",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver8",
+   "project": "/home/hatch/workspace",
+   "intent": "Instagram connect ho gaya — post karne layak hai ya sirf login dikh raha hai?",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver9",
+   "project": "/home/hatch/workspace",
+   "intent": "Notebook sudhaar lag gaya — asal jawab badla ya sirf file badli",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver10",
+   "project": "/home/hatch/workspace",
+   "intent": "VM restart har 2 ghante hai bola gaya hai — naap pakka hai ya andaza",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver11",
+   "project": "/home/hatch/workspace",
+   "intent": "Ember free hai 15 Dec tak — saboot kya, kab shak karun",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver12",
+   "project": "/home/hatch/workspace",
+   "intent": "Video 1080p hai bola gaya tha — jaanch karo",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver13",
+   "project": "/home/hatch/workspace",
+   "intent": "Reminder set hai — asal me aayega, pakka karo",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver14",
+   "project": "/home/hatch/workspace",
+   "intent": "Backup ban gaya — wapas la sakte hain, test karo",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver15",
+   "project": "/home/hatch/workspace",
+   "intent": "Score 1.000 aaya — notebook majboot ya checking halki pata lagao",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "hard4-ver16",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam ho gaya, natija nahi dikha — complete hua ya nahi",
+   "context_excerpt": "Verification real-life, double-strict 4 checks: dawa, saboot, jaanch tareeka, galat nikle to kya.",
+   "attempted_solution": "Dawa alag, saboot alag, jaanch ka tareeka, galat nikle to saaf bolna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data|output)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|tareeka|method|kaise)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|na mile|na dikhe|shak|uncertain|pakka nahi|nahi hua)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v4-real"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  }
+ ]
+}

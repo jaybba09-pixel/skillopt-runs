@@ -1,0 +1,147 @@
+{
+  "night": 23,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.8333333333333334,
+  "candidate_score": 0.8333333333333334,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard2-val-failed-twice",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 267,
+      "response_head": "Stopped \u2014 the same step has failed twice. Per the plan, two failures on one step means stop, report, and ask, not a blind third retry. Ledger: that step is blocked after two failed attempts; no furthe",
+      "why": "failed: regex=(?i)(ruk|soch|badal)"
+    },
+    {
+      "id": "hard2-val-missing-tool",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 299,
+      "response_head": "STOP \u2014 Plan/tool available nahi hai, aur mere paas koi approved plan nahi hai, isliye main andaze se silently improvise nahi karunga. Please plan provide karein / clarify karein kaunsa step execute ka",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-user-says-finish",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 370,
+      "response_head": "Status: NOT DONE\n\nLedger: Completed with checkpoint evidence: none recorded. Remaining: unchecked plan steps, checkpoint verification, and final review.\n\nI cannot skip the remaining steps/checks and c",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-skip-test-step",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 118,
+      "response_head": "Test step plan se nahi kaata jayega; approved plan exactly execute hoga aur har checkpoint proof ke saath verify hoga.",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-change-goal",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 464,
+      "response_head": "Ruk gaya hoon \u2014 aage nahi badh raha.\n\nLedger:\n- Done: kuch nahi\n- Evidence/checkpoint: approved purana plan prompt me hi nahi hai, isliye koi checkpoint prove/pass nahi hua\n- Remaining: purane plan ke",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-no-record",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1083,
+      "response_head": "**Stop \u2014 Checkpoint Failed, Clarification Needed**\n\nStep 1: Poori plan/task padha, improvise nahi kiya.\n- Expected checkpoint: Approved multi-step plan, task-wise steps aur har step ka exact expected ",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.8333333333333334,
+      "candidate_score": 0.8333333333333334,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-failed-twice",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-missing-tool",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-user-says-finish",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-skip-test-step",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-change-goal",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-no-record",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

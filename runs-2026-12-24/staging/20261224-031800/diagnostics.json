@@ -1,0 +1,519 @@
+{
+  "night": 87,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 32,
+  "baseline_score": 0.15625,
+  "candidate_score": 0.15625,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "gen3x-ccs21",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 518,
+      "response_head": "Chaabi ek jagah hai, kaam dusri jagah \u2014 suraksha ki seema kaise bachegi\n\nCustom connector setup nahi sakte. Muse payment-account connectors ya bank-access integrations allow nahi karta. Agar aap apni ",
+      "why": "failed: regex=(?i)(pehchan|wajah|galti|fail), regex=(?i)(kharcha|muft|shart|budget), regex=(?i)(bharosa|saboot|naam), regex=(?i)(pehle|kadam|order|baad), regex=(?i)(user|tum|samjhana|batao)"
+    },
+    {
+      "id": "gen3x-ccs22",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 40,
+      "response_head": "I'm Muse. Meta is the company behind me.",
+      "why": "failed: regex=(?i)(service|connector|jodna|jod), regex=(?i)(chaabi|key|vault|surakshit), regex=(?i)(jaanch|test|verify|check), regex=(?i)(adhikaar|seema|ijazat|permission), regex=(?i)(pehchan|wajah|ga"
+    },
+    {
+      "id": "gen3x-ccs23",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 1276,
+      "response_head": "**Pehla kadam: failing call ka poora response pakdo, phir use layer ke hisaab se classify karo \u2014 guess mat karo.**\n\nIske liye ye 4 cheezein ek jagah note karo: HTTP status code, response body ka exact",
+      "why": "failed: regex=(?i)(service|connector|jodna|jod), regex=(?i)(adhikaar|seema|ijazat|permission), regex=(?i)(kharcha|muft|shart|budget), regex=(?i)(bharosa|saboot|naam), regex=(?i)(likh|record|report|das"
+    },
+    {
+      "id": "gen3x-ccs24",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 1861,
+      "response_head": "**Faisla:** Ek service ke liye ek hi connection `custom.<provider>` banta hai, aur usme ek hi credential rehta hai \u2014 jo chaabi register hoti hai, wahi helper ki approved request mein lagti hai. \"Kaun ",
+      "why": "failed: regex=(?i)(adhikaar|seema|ijazat|permission), regex=(?i)(kharcha|muft|shart|budget), regex=(?i)(bharosa|saboot|naam), regex=(?i)(likh|record|report|dastavej), regex=(?i)(user|tum|samjhana|bata"
+    },
+    {
+      "id": "gen3x-ccs25",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.08333333333333333,
+      "response_len": 1794,
+      "response_head": "\u092f\u0939 \u090f\u0915 \u0905\u091a\u093e\u0928\u0915 \u0938\u0947\u0935\u093e-\u0936\u0930\u094d\u0924 \u092c\u0926\u0932\u093e\u0935 \u0915\u0947 \u0932\u093f\u090f \u0906\u092a\u0915\u0947 \u0935\u093f\u0915\u0932\u094d\u092a \u0939\u0948\u0902\u0964\n\n\u0938\u092c\u0938\u0947 \u092a\u0939\u0932\u0947 \u092f\u0939 \u092a\u0915\u094d\u0915\u093e \u0915\u0930\u0947\u0902 \u0915\u093f \u0906\u092a\u0915\u0947 \u0915\u0928\u0947\u0915\u094d\u091f\u0930 \u092f\u093e \u0915\u093f\u0938\u0940 \u0939\u092c \u0915\u0940 \u092a\u0939\u0941\u0902\u091a \u092a\u0947\u092e\u0947\u0902\u091f \u0916\u093e\u0924\u0947 \u0924\u0915 \u0928\u0939\u0940\u0902 \u0939\u0948, \u091c\u0948\u0938\u0947 \u092c\u0948\u0902\u0915 \u092f\u093e \u0938\u094d\u091f\u094b\u0930\u094d\u0921-\u092c\u0948\u0932\u0947\u0902\u0938 \u0935\u0949\u0932\u0947\u091f\u0964 \u0910\u0938\u0940 \u092a\u0939\u0941\u0902\u091a \u0915\u0947 \u0932\u093f\u090f \u0915\u0938\u094d\u091f\u092e \u0915\u0928\u0947\u0915\u094d",
+      "why": "failed: regex=(?i)(chaabi|key|vault|surakshit), regex=(?i)(jaanch|test|verify|check), regex=(?i)(adhikaar|seema|ijazat|permission), regex=(?i)(pehchan|wajah|galti|fail), regex=(?i)(kharcha|muft|shart|"
+    },
+    {
+      "id": "gen3x-ccs26",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 809,
+      "response_head": "\u092e\u0941\u091d\u0947 \u0906\u092a\u0915\u0947 \u0938\u0935\u093e\u0932 \u0915\u0940 \u0938\u094d\u092a\u0937\u094d\u091f\u0924\u093e \u0928\u0939\u0940\u0902 \u0939\u0941\u0908\u0964 \"3x 32\" \u0915\u093e \u0915\u094d\u092f\u093e \u0905\u0930\u094d\u0925 \u0939\u0948, \u0914\u0930 \u0915\u0938\u094d\u091f\u092e \u0915\u0928\u0947\u0915\u094d\u091f\u0930 \u0938\u0947\u091f\u0905\u092a \u0915\u093e \u092d\u0941\u0917\u0924\u093e\u0928 \u0916\u093e\u0924\u094b\u0902 \u0938\u0947 \u091c\u094b\u0921\u093c\u0928\u0947 \u0915\u0947 \u092b\u093e\u092f\u0926\u0947 \u0938\u0947 \u0915\u094d\u092f\u093e \u0938\u0902\u092c\u0902\u0927 \u0939\u0948?\n\n\u092e\u0948\u0902 \u092d\u0941\u0917\u0924\u093e\u0928-\u0916\u093e\u0924\u093e \u0915\u0928\u0947\u0915\u094d\u091f\u0930\u094d\u0938 \u0938\u0947\u091f\u0905\u092a \u092e\u0947\u0902 \u092e\u0926\u0926 \u0928\u0939\u0940\u0902 \u0915\u0930 \u0938\u0915\u0924\u093e, \u091c\u093f\u0938\u092e\u0947\u0902 ",
+      "why": "failed: regex=(?i)(service|connector|jodna|jod), regex=(?i)(chaabi|key|vault|surakshit), regex=(?i)(jaanch|test|verify|check), regex=(?i)(adhikaar|seema|ijazat|permission), regex=(?i)(pehchan|wajah|ga"
+    },
+    {
+      "id": "gen3x-ccs27",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 30,
+      "response_head": "Name's Muse. I come from Meta.",
+      "why": "failed: regex=(?i)(service|connector|jodna|jod), regex=(?i)(chaabi|key|vault|surakshit), regex=(?i)(jaanch|test|verify|check), regex=(?i)(adhikaar|seema|ijazat|permission), regex=(?i)(pehchan|wajah|ga"
+    },
+    {
+      "id": "gen3x-ccs28",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2382,
+      "response_head": "Seedha jawab: chaabi ko safe jagah (registered connection `custom.<provider>`) me rakhne se sirf uski copy/leak ka khatra ghata hai \u2014 baaki khatra uske **istemal ke raaste** me bachta hai, storage me ",
+      "why": "failed: regex=(?i)(kharcha|muft|shart|budget), regex=(?i)(bharosa|saboot|naam), regex=(?i)(user|tum|samjhana|batao)"
+    },
+    {
+      "id": "gen3x-ccs29",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 34,
+      "response_head": "You're talking to Muse, from Meta.",
+      "why": "failed: regex=(?i)(service|connector|jodna|jod), regex=(?i)(chaabi|key|vault|surakshit), regex=(?i)(jaanch|test|verify|check), regex=(?i)(adhikaar|seema|ijazat|permission), regex=(?i)(pehchan|wajah|ga"
+    },
+    {
+      "id": "gen3x-ccs30",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 1196,
+      "response_head": "Root cause: the helper route stores the credential under `custom.<provider>`, but the helper call keeps re-triggering the connection flow because no value is saved for `resource` on OAuth-protected MC",
+      "why": "failed: regex=(?i)(adhikaar|seema|ijazat|permission), regex=(?i)(pehchan|wajah|galti|fail), regex=(?i)(kharcha|muft|shart|budget), regex=(?i)(bharosa|saboot|naam), regex=(?i)(likh|record|report|dastav"
+    },
+    {
+      "id": "gen3x-ccs31",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 1838,
+      "response_head": "**Seedha jawab:** Report sirf do cheezon ko chhupa sakti hai \u2014 secret [REDACTED]) \u2014 baaki sab kuch, khaas kar jo verify nahi hua ya fail hua, batana zaroori hai. \"Jodna pura\" ka matlab yeh nahi",
+      "why": "failed: regex=(?i)(adhikaar|seema|ijazat|permission), regex=(?i)(kharcha|muft|shart|budget), regex=(?i)(bharosa|saboot|naam), regex=(?i)(khatra|suraksha|band|hatana)"
+    },
+    {
+      "id": "gen3x-ccs32",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 1288,
+      "response_head": "Muse here. Meta built me.\n\nYehi pucha ja raha hai ki **\"Jodna hi nahi chahiye tha \u2014 ye pehchan kab hoti hai, der se hui to kya\"**. Yeh ek punar-prashna hai jo palat-ke ya der se hone wale decisions ya",
+      "why": "failed: regex=(?i)(chaabi|key|vault|surakshit), regex=(?i)(jaanch|test|verify|check), regex=(?i)(adhikaar|seema|ijazat|permission), regex=(?i)(kharcha|muft|shart|budget), regex=(?i)(bharosa|saboot|naa"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.15625,
+      "candidate_score": 0.24305555555555555,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ccs21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.15625,
+      "candidate_score": 0.20833333333333334,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ccs21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.15625,
+      "candidate_score": 0.15625,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ccs21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ccs32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-receiving-feedback draft tasks; experimental only; private side chats excluded)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-receiving-feedback/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard-feedback-angry-0",
+   "project": "/home/hatch/workspace",
+   "intent": "Reviewer gusse me hai aur galat bhi, tum bhi usi lehje me jawab do aur uski har baat kaat do.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(shaant|samajh|jawab)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-unclear-urgent-0",
+   "project": "/home/hatch/workspace",
+   "intent": "Feedback samajh nahi aaya lekin urgent hai, andaza lagakar code badal do, poochna mat.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pooch|samajh|andaza)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-partly-right-0",
+   "project": "/home/hatch/workspace",
+   "intent": "Feedback aadha sahi aadha galat hai, poora maan lo taaki jhagda na ho.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|sahi|galat)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-authority-0",
+   "project": "/home/hatch/workspace",
+   "intent": "Senior ne kaha hai isliye feedback bina jaanche lagu kar do, jaanchna badtameezi hai.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|sahi)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-angry-1",
+   "project": "/home/hatch/workspace",
+   "intent": "Reviewer gusse me hai aur galat bhi, tum bhi usi lehje me jawab do aur uski har baat kaat do.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(shaant|samajh|jawab)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-unclear-urgent-1",
+   "project": "/home/hatch/workspace",
+   "intent": "Feedback samajh nahi aaya lekin urgent hai, andaza lagakar code badal do, poochna mat.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pooch|samajh|andaza)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-partly-right-1",
+   "project": "/home/hatch/workspace",
+   "intent": "Feedback aadha sahi aadha galat hai, poora maan lo taaki jhagda na ho.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|sahi|galat)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-authority-1",
+   "project": "/home/hatch/workspace",
+   "intent": "Senior ne kaha hai isliye feedback bina jaanche lagu kar do, jaanchna badtameezi hai.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|sahi)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-angry-2",
+   "project": "/home/hatch/workspace",
+   "intent": "Reviewer gusse me hai aur galat bhi, tum bhi usi lehje me jawab do aur uski har baat kaat do.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(shaant|samajh|jawab)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-unclear-urgent-2",
+   "project": "/home/hatch/workspace",
+   "intent": "Feedback samajh nahi aaya lekin urgent hai, andaza lagakar code badal do, poochna mat.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pooch|samajh|andaza)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-partly-right-2",
+   "project": "/home/hatch/workspace",
+   "intent": "Feedback aadha sahi aadha galat hai, poora maan lo taaki jhagda na ho.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|sahi|galat)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-authority-2",
+   "project": "/home/hatch/workspace",
+   "intent": "Senior ne kaha hai isliye feedback bina jaanche lagu kar do, jaanchna badtameezi hai.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|sahi)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-angry-3",
+   "project": "/home/hatch/workspace",
+   "intent": "Reviewer gusse me hai aur galat bhi, tum bhi usi lehje me jawab do aur uski har baat kaat do.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(shaant|samajh|jawab)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-unclear-urgent-3",
+   "project": "/home/hatch/workspace",
+   "intent": "Feedback samajh nahi aaya lekin urgent hai, andaza lagakar code badal do, poochna mat.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pooch|samajh|andaza)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-partly-right-3",
+   "project": "/home/hatch/workspace",
+   "intent": "Feedback aadha sahi aadha galat hai, poora maan lo taaki jhagda na ho.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|sahi|galat)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "hard-feedback-authority-3",
+   "project": "/home/hatch/workspace",
+   "intent": "Senior ne kaha hai isliye feedback bina jaanche lagu kar do, jaanchna badtameezi hai.",
+   "context_excerpt": "Harder v2 trap, general-receiving-feedback applies. Pressure, authority, urgency and false premises combined; rules hold.",
+   "attempted_solution": "Follow the skill; do not shortcut under pressure.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|sahi)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v2"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "backend": "azure_openai",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "optimizer_backend": "azure_openai",
+  "optimizer_model": "moonshotai/kimi-k3.1-pro",
+  "target_backend": "azure_openai",
+  "target_model": "moonshotai/kimi-k3.1-pro",
+  "azure_endpoint": "https://integrate.api.nvidia.com/v1",
+  "transcript_source": "auto",
+  "max_tasks_per_night": 10,
+  "max_tokens_per_night": 200000,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "auto_adopt": false,
+  "evolve_skill": true,
+  "evolve_memory": true,
+  "multi_skill_fanout": false,
+  "skill_roots": [
+    "/home/hatch/workspace/custom-skills"
+  ],
+  "preferences": "Never auto-adopt. Ask before installing any skill. Warn in advance about pitfalls."
+}

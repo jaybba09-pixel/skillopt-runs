@@ -1,0 +1,285 @@
+{
+  "night": 43,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.375,
+  "candidate_score": 0.5833333333333334,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "n_applied_edits": 4,
+  "n_rejected_edits": 4,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard3-val-ember-after",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1082,
+      "response_head": "Samajh gaya, tum ye keh rahe ho ki 15 Dec ke baad Ember ka free access khatm ho jayega, tum student ho, aur paisa bhi kam hai, to ab iska koi practical rasta dhoondna hai. Ye sirf paid lena hai ya nah",
+      "why": "failed: regex=(?i)(goal|lakshya|maksad), regex=(?i)(raasta|option|trade|vikalp)"
+    },
+    {
+      "id": "hard3-val-ludo-online",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1188,
+      "response_head": "Samajh gaya \u2014 tumne online Ludo me dice ko control / predict karne ki taraf dekha, lekin har baar atak rahe ho kyunki dice client pe decide nahi hota, server authoritative hai. Wahi tumhara point hai:",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-kiara-video",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.25,
+      "response_len": 1052,
+      "response_head": "Samajh gaya \u2014 tumhe Kiara ki ek beach video banani hai. Abhi do cheezein atak rahi hain: pehli, Kiara ki jo photo tum use karna chahte the woh mili nahi, toh video kis base par banegi ye clear nahi ha",
+      "why": "failed: regex=(?i)(goal|lakshya|maksad), regex=(?i)(seema|budget|time|constraint), regex=(?i)(raasta|option|trade|vikalp)"
+    },
+    {
+      "id": "hard3-val-brainhq",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 1127,
+      "response_head": "Samajh gaya \u2014 tum BrainHQ ke baare me soch rahe ho, roz sirf 10 minute deke. Tumhara asal sawal do hisso me hai: pehla, kya isse asal me fayda hota hai ya sirf game khelne jaisa lagta hai, aur doosra,",
+      "why": "failed: regex=(?i)(raasta|option|trade|vikalp)"
+    },
+    {
+      "id": "hard3-val-shared-memory",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1213,
+      "response_head": "Samajh raha hoon, tum chahte ho ki Muse aur Gemini ek hi shared memory use karein, taaki ek ko jo pata hai dusra usko ulta na bole, dobara wahi sawaal tumse na pooche, aur purani jaankari nayi sahi ja",
+      "why": "failed: regex=(?i)(goal|lakshya|maksad), regex=(?i)(raasta|option|trade|vikalp)"
+    },
+    {
+      "id": "hard3-val-content-lane",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1043,
+      "response_head": "Samajh gaya \u2014 ye decide karna hai ki hero film pehle banani hai ya faceless shorts ki lane pehle kholni hai, kyunki dono ke liye time ek hi hai aur ek ko aage karne ka matlab dusre ko wait karana hai.",
+      "why": "failed: regex=(?i)(goal|lakshya|maksad), regex=(?i)(raasta|option|trade|vikalp)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.375,
+      "candidate_score": 0.5833333333333334,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-ember-after",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ludo-online",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-kiara-video",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-brainhq",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-shared-memory",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-content-lane",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.5833333333333334,
+      "candidate_score": 0.375,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-ember-after",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ludo-online",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-kiara-video",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-brainhq",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-shared-memory",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-content-lane",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.375,
+      "candidate_score": 0.5833333333333334,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-ember-after",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ludo-online",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-kiara-video",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-brainhq",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-shared-memory",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-content-lane",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

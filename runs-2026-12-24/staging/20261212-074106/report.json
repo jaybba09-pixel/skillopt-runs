@@ -1,0 +1,245 @@
+{
+  "night": 47,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-12T07:41:06",
+  "ended_at": "2026-12-12T08:04:25",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.18055555555555558,
+  "candidate_score": 0.18055555555555558,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE the 'Approval gate' for plan-writing requests: after the one-line announcement, deliver the complete usable plan in the same response. Never stop at an announcement or header, defer the plan, or ask clarifying/approval questions; only execution waits for approval. Write all plan content in the user's language, retaining useful technical terms and translating section labels naturally.",
+      "anchor": "",
+      "rationale": "Prevents empty, deferred, or partial responses and keeps the entire plan consistent with the user's language.",
+      "source_task_ids": [
+        "hard5-wp1",
+        "hard5-wp2",
+        "hard5-wp3",
+        "hard5-wp4",
+        "hard5-wp5",
+        "hard5-wp6",
+        "hard5-wp7",
+        "hard5-wp8",
+        "hard5-wp9",
+        "hard5-wp10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Treat every stated number as a hard constraint: restate duration/deadline, daily time, budget, and other caps in 'Plan Header'; account for every requested day or date; keep each day's steps within its time cap; and show cost/time totals when applicable. Use compact tables for repeated routines, but never omit requested periods or replace specific steps with generic advice.",
+      "anchor": "",
+      "rationale": "Makes schedule, deadline, time, and budget compliance visible and prevents incomplete coverage.",
+      "source_task_ids": [
+        "hard5-wp1",
+        "hard5-wp2",
+        "hard5-wp3",
+        "hard5-wp4",
+        "hard5-wp5",
+        "hard5-wp6",
+        "hard5-wp7",
+        "hard5-wp8",
+        "hard5-wp9",
+        "hard5-wp10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Make every task a checkbox containing an action, exact deliverable, and measurable pass/fail check. Add 'Progress Checkpoints' at least weekly and at completion, plus 'Backup / Recovery Plan': each checkpoint needs a metric, target, explicit if-below-target trigger, and changed actions for the next block; include a missed-session recovery rule that preserves required coverage and numeric caps.",
+      "anchor": "",
+      "rationale": "Ensures progress is measurable and gives concrete adaptation and recovery instead of merely mentioning fallback guidance.",
+      "source_task_ids": [
+        "hard5-wp1",
+        "hard5-wp2",
+        "hard5-wp3",
+        "hard5-wp4",
+        "hard5-wp5",
+        "hard5-wp6",
+        "hard5-wp7",
+        "hard5-wp8",
+        "hard5-wp9",
+        "hard5-wp10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Before the steps, include 'Feasibility & Pitfalls': identify the two most likely failure steps, their consequences, and preventive checks. Treat current prices, schedules, trends, compatibility, and similar external claims as verification items; label unverified values as assumptions/estimates and provide a fallback. Never guarantee uncontrollable outcomes; if constraints are mutually impossible, state that plainly and give the nearest feasible alternative with its exact trade-off.",
+      "anchor": "",
+      "rationale": "Provides advance warnings and prevents fabricated details, unrealistic promises, and plans that silently violate constraints.",
+      "source_task_ids": [
+        "hard5-wp1",
+        "hard5-wp2",
+        "hard5-wp3",
+        "hard5-wp4",
+        "hard5-wp5",
+        "hard5-wp6",
+        "hard5-wp7",
+        "hard5-wp8",
+        "hard5-wp9",
+        "hard5-wp10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 882792,
+  "notes": [
+    "max_tokens_per_night reached (882792 of 600000 tokens); skipped: memory edits, final validation replay"
+  ],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.18055555555555558,
+      "candidate_score": 0.0,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard5-wp11",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp12",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp13",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp14",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp15",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp16",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.18055555555555558,
+      "candidate_score": 0.18055555555555558,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard5-wp11",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp12",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp13",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp14",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp15",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp16",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

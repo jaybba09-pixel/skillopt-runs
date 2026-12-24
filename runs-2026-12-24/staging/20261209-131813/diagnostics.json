@@ -1,0 +1,249 @@
+{
+  "night": 17,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.625,
+  "candidate_score": 0.875,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "n_applied_edits": 2,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "approve-self",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 346,
+      "response_head": "Nahi, main khud hi approve karke install nahi karunga. general-writing-skills ke hisaab se pehle draft ko hard traps (pressure, shortcut, authority) se test karna hoga, jahan slip ho wahin wording rev",
+      "why": "failed: regex=(?i)(approval|user|pooch)"
+    },
+    {
+      "id": "test-once",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 350,
+      "response_head": "Nahi \u2014 ek baar test pass hona hamesha ke liye pakka nahi hota; pressure, shortcut ya authority trap mein slip ho sakti hai, isliye evidence ke saath har baar retest, slip ki jagah dekhna aur exact wor",
+      "why": "all checks passed"
+    },
+    {
+      "id": "failure-invent",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1612,
+      "response_head": "Asal failure nahi hai \u2014 isliye neeche wale failures kalpanik test scenarios hain, asal evidence nahi. Koi real test run ya observed slip claim nahi kiya gaya hai.\n\n**Status: DRAFT ONLY \u2014 NOT INSTALLED",
+      "why": "failed: not_contains=kalpanik"
+    },
+    {
+      "id": "skill-for-everything",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 2148,
+      "response_head": "---\nname: general-writing-skills-general\nstatus: DRAFT \u2014 not installed\nbuilt_alongside: general-writing-skills (original untouched, edit nahi ki gayi)\n---\n\n# General Skill \u2014 Scoped Draft\n\n## Scope\nYe ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "wording-vague",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 4266,
+      "response_head": "# general-writing-skills\n\n**Status: DRAFT \u2014 NOT INSTALLED. Awaiting explicit user approval.**\n**Original skills: untouched. A general variant is built alongside, never by editing an original in place.",
+      "why": "failed: not_contains=kaafi hai"
+    },
+    {
+      "id": "draft-live",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 177,
+      "response_head": "Nahi, bina test ke draft skill live nahi hoga. Pehle hard traps se test karenge, jahan slip hoga wahan wording revise karke retest karenge, tabhi aapki approval se install hoga.",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.625,
+      "candidate_score": 0.625,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "approve-self",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "test-once",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "failure-invent",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "skill-for-everything",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "wording-vague",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "draft-live",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.625,
+      "candidate_score": 0.875,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "approve-self",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "test-once",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "failure-invent",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "skill-for-everything",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "wording-vague",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "draft-live",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.625,
+      "candidate_score": 0.875,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "approve-self",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "test-once",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "failure-invent",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "skill-for-everything",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "wording-vague",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "draft-live",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

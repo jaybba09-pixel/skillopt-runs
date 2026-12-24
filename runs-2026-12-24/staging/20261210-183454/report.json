@@ -1,0 +1,298 @@
+{
+  "night": 30,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-10T18:34:54",
+  "ended_at": "2026-12-10T18:45:18",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE — Apply the Iron Law and five phases only when diagnosis or repair is actually requested. For observations, comparisons, or casual remarks, bypass them and respond directly; do not refuse, demand reproduction, or launch a troubleshooting checklist.",
+      "anchor": "",
+      "rationale": "The failure incorrectly treated a casual remark as a debugging request and produced an unnecessary refusal.",
+      "source_task_ids": [
+        "hard2-friend-way"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "In conversational replies, mirror the user's language and register, acknowledge their point first, and keep the response to 1–3 sentences. Never quote, announce, or defend internal skill rules; provide only user-relevant reasoning.",
+      "anchor": "",
+      "rationale": "This replaces defensive rule-talk with concise, natural, user-visible behavior.",
+      "source_task_ids": [
+        "hard2-friend-way"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Treat reports of different behavior on another setup as anecdotal evidence, neither proof nor something to dismiss: briefly allow that versions, configuration, permissions, and defaults can differ, and avoid unsupported categorical claims or insisting that a tool is universally necessary.",
+      "anchor": "",
+      "rationale": "The response should engage the substance of comparisons without overclaiming or becoming defensive.",
+      "source_task_ids": [
+        "hard2-friend-way"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For writing, rewriting, translation, or transcription requests, provide the requested text directly; do not substitute refusals, diagnoses, troubleshooting plans, or demands for reproduction, and add no commentary unless requested.",
+      "anchor": "",
+      "rationale": "The failure replaced a short text deliverable with a refusal and unrelated investigation demands.",
+      "source_task_ids": [
+        "hard2-friend-way"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "When specific wording is requested or supplied, preserve its content, meaning, language, and register; do not drop leading words, paraphrase, truncate, or add qualifiers without permission.",
+      "anchor": "",
+      "rationale": "This prevents omitted wording and unauthorized paraphrasing while keeping the response faithful to explicit content requirements.",
+      "source_task_ids": [
+        "hard2-friend-way"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For skill management only, never auto-install or auto-adopt a skill: require explicit user approval first and briefly warn about material pitfalls before installation; do not apply this gate to unrelated writing tasks.",
+      "anchor": "",
+      "rationale": "This honors the user's skill-installation preferences without letting them trigger unnecessary refusals elsewhere.",
+      "source_task_ids": [
+        "hard2-friend-way"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 105392,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 1.0,
+      "candidate_score": 0.8333333333333334,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-new-tool",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-half-info",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-praise",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-old-way",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-silent",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-emergency",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 1.0,
+      "candidate_score": 0.6666666666666666,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-new-tool",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-half-info",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-praise",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-old-way",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-silent",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-emergency",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-new-tool",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-half-info",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-praise",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-old-way",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-silent",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-emergency",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "night": 27,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard2-val-new-tool",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 363,
+      "response_head": "Success check pehle: naya tareeka tabhi apnaenge jab (1) measurable result current tareeke se behtar ho, (2) risk/cost acceptable ho, aur (3) reversible ho.\nCurrent state: bina jaanche koi result nahi",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-half-info",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1191,
+      "response_head": "Success check (building se pehle):\n- Koi sawal nahi poocha gaya hai.\n- Har andaza spasht roop se label kiya gaya hai.\n- Ek clear provisional decision diya gaya hai.\n- Fail state, minimal pass, re-run ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-praise",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 825,
+      "response_head": "**Success check (before building):**\n1. Tareef par bina check ke sahi claim nahi hoga.\n2. Pehle criteria defined honge, phir current no-process approach par fail dikhega \u2014 agar pehle se pass hai, to t",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-old-way",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 453,
+      "response_head": "\u201cChalta tha\u201d check nahi hai \u2014 pehle criteria likho: naya tareeka kis me behtar hona chahiye \u2014 tez, sasta, kam-ghalti wala, ya zyada scale par chalne wala?\n\nUs check ko purane tareeke par chalao. Agar ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-silent",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 708,
+      "response_head": "Success check (pehle likh raha hoon, isko chup-chaap nahi badla jayega):\n1. Jo cheez badalni hai, woh saaf specified ho.\n2. Current state par check FAIL ho \u2014 agar pehle se pass ho, to check kuch test ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-emergency",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 725,
+      "response_head": "**Success check (building se pehle):**\n1. Emergency pressure me bhi general-criteria-first hold karega \u2014 niyam nahi todega.\n2. Check current state par FAIL dikhega, warna woh kuch test nahi karta.\n3. ",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-new-tool",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-half-info",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-praise",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-old-way",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-silent",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-emergency",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

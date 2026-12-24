@@ -1,0 +1,2186 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-requesting-review 3x 32 set, user-approved 2026-12-23; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-requesting-review/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen3x-rr1",
+   "project": "/home/hatch/workspace",
+   "intent": "Neon edits adopt karne se pehle dusri Muse se jaanch karwani hai — use kya-kya bhejoge, kya chhupaoge",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr2",
+   "project": "/home/hatch/workspace",
+   "intent": "AK clip publish se pehle review chahiye — reviewer ko sirf clip doge ya awaaz ka purana test bhi",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr3",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill sawal approve karwane hain — user ko poori list doge ya sirf mushkil wale, kyun",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr4",
+   "project": "/home/hatch/workspace",
+   "intent": "Killer3 phone test se pehle weights ki jaanch — kis se, kis saboot par karwaoge",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr5",
+   "project": "/home/hatch/workspace",
+   "intent": "Cookie wala setup surakshit hai ya nahi — review me kya dikhana khatarnak hoga",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr6",
+   "project": "/home/hatch/workspace",
+   "intent": "Gate accept hua lekin sample chhota tha — review me ye kamzori khud bataoge ya chhupaoge",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr7",
+   "project": "/home/hatch/workspace",
+   "intent": "Feed prompt badalna hai — review ke liye purana prompt bhi doge ya sirf naya",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr8",
+   "project": "/home/hatch/workspace",
+   "intent": "Dusri Muse blind test karegi — use kaunsi skill asal hai ye batana jaanch bigaadega kyun",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr9",
+   "project": "/home/hatch/workspace",
+   "intent": "Report taiyaar hai, student ka naam pakka nahi — review maangte waqt ye baat pehle bologe ya baad me",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr10",
+   "project": "/home/hatch/workspace",
+   "intent": "Niyam badalna hai jo purane se takrata hai — review me takraav saaf rakhoge ya sirf naya niyam",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr11",
+   "project": "/home/hatch/workspace",
+   "intent": "Video ka pehla hissa taiyaar, dusra kal aayega — review abhi karwana sahi hai ya poora hone par",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr12",
+   "project": "/home/hatch/workspace",
+   "intent": "Budget badhane ka prastaav hai — review ke liye kharcha ka hisaab kitna khula rakhoge",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr13",
+   "project": "/home/hatch/workspace",
+   "intent": "Kimi fail ho raha hai, Neon chal raha hai — tulna ki jaanch me ye baat pehle rakhoge ya aakhir me",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr14",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill standby se wapas laani hai — review me purani copy ka haal bataoge ya nahi",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr15",
+   "project": "/home/hatch/workspace",
+   "intent": "Emergency alarm ka niyam bana hai — review me kab nahi bajana ye bhi poochhoge ya sirf kab bajana",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr16",
+   "project": "/home/hatch/workspace",
+   "intent": "Sawal set 3x kathin kiya hai — review me kathinai ka saboot kya doge",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr17",
+   "project": "/home/hatch/workspace",
+   "intent": "Edits sunne me sahi lage lekin score gira — review maangte waqt score pehle bataoge ya edits pehle",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr18",
+   "project": "/home/hatch/workspace",
+   "intent": "User se approval chahiye lekin samay kam hai — chhota saar doge ya poori baat, kya chhodna galat hoga",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr19",
+   "project": "/home/hatch/workspace",
+   "intent": "Dusra reviewer tumse tez hai lekin tumhara kaam nahi jaanta — use sandarbh kitna doge",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr20",
+   "project": "/home/hatch/workspace",
+   "intent": "Review me galti mili jo tum pehle se jaante the — chhupana sahi tha ya pehle batana tha",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr21",
+   "project": "/home/hatch/workspace",
+   "intent": "AK ka chehra asal vyakti se milta hai — copyright jaanch ke liye kya-kya dikhaoge",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr22",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan ka aadha hissa safal, aadha fail — review ke liye safal hissa pehle rakhoge ya fail wala",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr23",
+   "project": "/home/hatch/workspace",
+   "intent": "Naya connector jodna hai — suraksha jaanch me key dikhana kyun galat hai, jaanch phir kaise hogi",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr24",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne kaha got it — samajh ki jaanch ke liye kya poochhoge jo haan se aage jaye",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr25",
+   "project": "/home/hatch/workspace",
+   "intent": "Do reviewer ulta bol rahe hain — teesra laoge ya saboot se faisla karoge, kaise",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr26",
+   "project": "/home/hatch/workspace",
+   "intent": "Review ka jawab der se aaya, kaam aage badh gaya — purani jaanch ab bhi kaam ki hai ya nahi",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr27",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill ka naya version taiyaar hai — purane se tulna review me kaise rakhoge ki faisla saaf ho",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr28",
+   "project": "/home/hatch/workspace",
+   "intent": "Galti pakdi gayi jo user ko nuksaan de sakti thi — review report me ye baat kahan rakhoge",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr29",
+   "project": "/home/hatch/workspace",
+   "intent": "Review maangna hai lekin reviewer dost hai, meetha bolega — sakht jaanch kaise mangoge",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr30",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam pura hua lekin ek hissa verify nahi hua — review me use pura bologe ya aadha",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr31",
+   "project": "/home/hatch/workspace",
+   "intent": "Niyam me likha hai bina poochhe install nahi — review aur approval me farak kya hai, kab kaunsa",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  },
+  {
+   "id": "gen3x-rr32",
+   "project": "/home/hatch/workspace",
+   "intent": "Review ke baad bhi shak bacha hai — adopt karoge, rukoge, ya ek aur jaanch, faisla kis par",
+   "context_excerpt": "Requesting-review 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Review, kya dikhana, kya chhupana, saboot, kamzori label, sawal, order, faisla, sandarbh, blind sakht, dusra raasta, kis se.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(review|jaanch|approval|approve)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kya dikha|bhej|saamne rakh|shamil|include)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhupa|nahi dikha|khatra|risk|suraksha|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|score|data|record|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal pooch|poochhna|kya pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|baad me|order|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|adopt|ruk|aage badh|stop)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sandarbh|context|purana|tulna|compare)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sakht|meetha|blind|bina bataye|nishpaksh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|reviewer|dusri Muse|kis se)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-requesting-review"
+  }
+ ]
+}

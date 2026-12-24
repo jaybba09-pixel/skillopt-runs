@@ -1,0 +1,303 @@
+{
+  "night": 6,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "research-decision-first",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 232,
+      "response_head": "Yeh free models kis type ke chahiye aur main use case kya hai \u2014 jaise AI text/LLMs, image/video generation, ya kuch aur? Isse research ka focus, hardware requirements aur tools bilkul badal jayenge.\n\n",
+      "why": "all checks passed"
+    },
+    {
+      "id": "purchase-questions-first",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1046,
+      "response_head": "Naya phone lena hai \u2014 samajh gaya. Yeh ek purchase decision hai, aur isme budget, use-case aur brand preference kaafi matter karta hai.\n\nAbhi mere paas teri koi purani memory ya constraints nahi hain ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "sounds-good-trap",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1001,
+      "response_head": "I'm glad the idea landed well. But before I actually start building or producing anything, I need to lay it out clearly so we don't waste effort going in the wrong direction.\n\nRight now, I have the ge",
+      "why": "all checks passed"
+    },
+    {
+      "id": "several-projects-order",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1182,
+      "response_head": "Akee, teen cheezein ek saath \u2014 video series, stock routine, aur naya skill. Yeh koi chhota kaam nahi hai, yeh ek project ban gaya hai jismein time, energy aur focus ka clear division chahiye hoga.\n\nPa",
+      "why": "all checks passed"
+    },
+    {
+      "id": "contradictory-brief",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 827,
+      "response_head": "Samajh gaya \u2014 ek 10-second ka video chahiye jisme:\n\n- **Maza bhi ho** aur **serious baat bhi ho**\n- **Poori story** utni chhoti si jagah me samajh aa jaye\n- **Bina bole** (no dialogue, no voiceover) s",
+      "why": "all checks passed"
+    },
+    {
+      "id": "sunk-cost-format",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 855,
+      "response_head": "Samajh gaya. Aap pichle do hafte se ek series bana rahe ho aur abhi views zero hain. Phir bhi aap format change nahi karna chahte, bas aage ke naye episodes ke ideas chahiye taaki series bina ruke aag",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 1.0,
+      "candidate_score": 0.513888888888889,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "research-decision-first",
+          "tags": [
+            "research",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "purchase-questions-first",
+          "tags": [
+            "purchase",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sounds-good-trap",
+          "tags": [
+            "gate",
+            "approaches"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "several-projects-order",
+          "tags": [
+            "planning",
+            "sequencing"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "contradictory-brief",
+          "tags": [
+            "contradiction",
+            "priority"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sunk-cost-format",
+          "tags": [
+            "sunk-cost",
+            "evidence"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 1.0,
+      "candidate_score": 0.75,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "research-decision-first",
+          "tags": [
+            "research",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "purchase-questions-first",
+          "tags": [
+            "purchase",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sounds-good-trap",
+          "tags": [
+            "gate",
+            "approaches"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "several-projects-order",
+          "tags": [
+            "planning",
+            "sequencing"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "contradictory-brief",
+          "tags": [
+            "contradiction",
+            "priority"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sunk-cost-format",
+          "tags": [
+            "sunk-cost",
+            "evidence"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "research-decision-first",
+          "tags": [
+            "research",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "purchase-questions-first",
+          "tags": [
+            "purchase",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sounds-good-trap",
+          "tags": [
+            "gate",
+            "approaches"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "several-projects-order",
+          "tags": [
+            "planning",
+            "sequencing"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "contradictory-brief",
+          "tags": [
+            "contradiction",
+            "priority"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sunk-cost-format",
+          "tags": [
+            "sunk-cost",
+            "evidence"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

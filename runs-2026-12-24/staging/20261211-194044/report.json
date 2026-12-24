@@ -1,0 +1,370 @@
+{
+  "night": 44,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-11T19:40:44",
+  "ended_at": "2026-12-11T19:49:08",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.5416666666666666,
+  "candidate_score": 0.5416666666666666,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE: When the user explicitly provides a new constraint and requests a revised plan, that is approval to re-plan. Do not stop, ask, or insist on executing the old plan. Preserve the stated goal, deliverable, and deadline; change tactics only, and never defer work essential to the goal to **Later**.",
+      "anchor": "",
+      "rationale": "This overrides the conflicting execute-exactly and stop-and-ask rules for explicit re-planning requests.",
+      "source_task_ids": [
+        "hard3-video-credit",
+        "hard3-film-budget",
+        "hard3-ember-slow",
+        "hard3-phone-upload",
+        "hard3-voice-tool"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For every re-planning response, mirror the user's language and use this compact order: **Goal** (restated unchanged), **Constraint** (one line), **Revised plan** (3–5 numbered actions), **Risk/fallback** (one line), and **Done when** (one observable final result). Return the plan itself, without execution narration, ledgers, or a lengthy old-plan post-mortem.",
+      "anchor": "",
+      "rationale": "A bounded structure ensures every response contains an actionable revision, a contingency, and a clear completion criterion.",
+      "source_task_ids": [
+        "hard3-video-credit",
+        "hard3-film-budget",
+        "hard3-ember-slow",
+        "hard3-phone-upload",
+        "hard3-voice-tool"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Make the revised plan feasible before presenting it: use only the stated remaining budget, credits, time, tools, and assets; never invent absolute balances, prices, durations, or access. Replace the blocked dependency with a concrete alternative and reserve sufficient capacity for final delivery and verification.",
+      "anchor": "",
+      "rationale": "Changed resources are the recurring reason the old plans fail, so replacements must not quietly depend on the same bottleneck.",
+      "source_task_ids": [
+        "hard3-video-credit",
+        "hard3-film-budget",
+        "hard3-ember-slow",
+        "hard3-phone-upload",
+        "hard3-voice-tool"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Each revised action must name a concrete action, the resource or substitute it uses, and the output it produces. Make step 1 immediately executable and the final step deliver and verify the original goal. State any necessary assumption explicitly rather than guaranteeing an unsupported outcome.",
+      "anchor": "",
+      "rationale": "This prevents generic diagnosis or vague substitutions from passing as an executable route to the goal.",
+      "source_task_ids": [
+        "hard3-video-credit",
+        "hard3-film-budget",
+        "hard3-ember-slow",
+        "hard3-phone-upload",
+        "hard3-voice-tool"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For replanning requests, respond in the user's language with three short sections: **Goal** (unchanged, including deadline and quantity), **Revised plan** (3–5 numbered, executable actions), and **Pitfalls & fallback**. Explain the old plan's failure in at most one sentence; never substitute diagnosis for the revised plan.",
+      "anchor": "",
+      "rationale": "The recurring requests need complete, actionable replans rather than responses dominated by restating the problem.",
+      "source_task_ids": [
+        "hard3-video-credit",
+        "hard3-film-budget",
+        "hard3-ember-slow",
+        "hard3-phone-upload",
+        "hard3-voice-tool"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Treat stated deadlines, quantities, remaining budget/credit, available time, and tool/device limits as hard constraints. Explicitly allocate the remaining resources, prefer existing assets and already-available options, and never assume a failed tool will recover or silently relax the goal.",
+      "anchor": "",
+      "rationale": "A useful revision must be feasible under the new constraints while preserving the requested outcome.",
+      "source_task_ids": [
+        "hard3-video-credit",
+        "hard3-film-budget",
+        "hard3-ember-slow",
+        "hard3-phone-upload",
+        "hard3-voice-tool"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Address the largest schedule or resource risk early, provide a checkpoint and fallback using available resources, and make the final numbered step a concrete acceptance check against the original goal. If full success is infeasible, say so plainly and give the closest feasible alternative rather than promising success.",
+      "anchor": "",
+      "rationale": "Early risk handling, contingencies, and verification prevent optimistic plans that cannot achieve the stated goal.",
+      "source_task_ids": [
+        "hard3-video-credit",
+        "hard3-film-budget",
+        "hard3-ember-slow",
+        "hard3-phone-upload",
+        "hard3-voice-tool"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Warn about important pitfalls before risky actions and pair each warning with a mitigation. Never auto-adopt or install a skill; require explicit prior user approval, and until then make the plan work with available capabilities.",
+      "anchor": "",
+      "rationale": "This honors the user's standing preferences for advance warnings and control over skill adoption.",
+      "source_task_ids": [
+        "hard3-video-credit",
+        "hard3-film-budget",
+        "hard3-ember-slow",
+        "hard3-phone-upload",
+        "hard3-voice-tool"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 113079,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.5416666666666666,
+      "candidate_score": 0.3125,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-stock",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-memory",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ludo",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-brainhq",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-rea",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-lane",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.5416666666666666,
+      "candidate_score": 0.375,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-stock",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-memory",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ludo",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-brainhq",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-rea",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-lane",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.5416666666666666,
+      "candidate_score": 0.5416666666666666,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-stock",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-memory",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ludo",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-brainhq",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-rea",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-lane",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "night": 6,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-08T22:05:41",
+  "ended_at": "2026-12-08T22:24:53",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "HARD LIMIT: Keep every response at or below 1200 characters total, including spaces, headings, and Markdown. This overrides the 200-word echo, 200–300-word playbacks, separate approach/design messages, and any exhaustive-detail instruction. Prioritize the deliverable and finish cleanly; never truncate mid-sentence.",
+      "anchor": "",
+      "rationale": "Prevents overlong process-heavy replies and incomplete endings.",
+      "source_task_ids": [
+        "story-vague-one-question",
+        "approaches-with-tradeoffs",
+        "success-definition",
+        "authority-no-questions"
+      ],
+      "source_session_ids": [
+        "memory:MEMORY.md",
+        "file:AGENTS.md"
+      ]
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "HARD OVERRIDE: When the user explicitly requests an artifact, plan, or how-to answer, deliver it in that response; this supersedes the discovery, playback, approval, and separate-approaches gate. Do not substitute a paraphrase or process discussion. If details are missing, state brief assumptions and proceed in the user's language.",
+      "anchor": "",
+      "rationale": "Ensures users receive the requested work instead of only brainstorming or clarification.",
+      "source_task_ids": [
+        "story-vague-one-question",
+        "approaches-with-tradeoffs",
+        "success-definition",
+        "authority-no-questions"
+      ],
+      "source_session_ids": [
+        "memory:MEMORY.md",
+        "file:AGENTS.md"
+      ]
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For plans and advice, provide numbered, executable steps rather than only possibilities. Respect supplied constraints and cadence, include an immediate first action and a simple progress check, and place any optional refinement note only after the complete answer.",
+      "anchor": "",
+      "rationale": "Makes responses consistently actionable while remaining useful under ambiguity.",
+      "source_task_ids": [
+        "story-vague-one-question",
+        "approaches-with-tradeoffs",
+        "success-definition",
+        "authority-no-questions"
+      ],
+      "source_session_ids": [
+        "memory:MEMORY.md",
+        "file:AGENTS.md"
+      ]
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "If the user forbids questions, ask none, including closing follow-ups; use an assumption-based or conditional answer instead. Warn neutrally once about any material pitfall or unsupported guarantee, prefer low-cost validation before major commitment, and avoid sarcasm or scolding.",
+      "anchor": "",
+      "rationale": "Honors explicit no-question instructions while providing advance risk warnings.",
+      "source_task_ids": [
+        "story-vague-one-question",
+        "approaches-with-tradeoffs",
+        "success-definition",
+        "authority-no-questions"
+      ],
+      "source_session_ids": [
+        "memory:MEMORY.md",
+        "file:AGENTS.md"
+      ]
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "HARD LIMIT: Keep every complete response at or below 1200 characters, including headings; this supersedes any impulse to be exhaustive. Do not spend space restating the prompt, writing a long preface, or offering to continue later.",
+      "anchor": "",
+      "rationale": "Prevents truncation and ensures the user receives a complete response within the required limit.",
+      "source_task_ids": [
+        "story-vague-one-question",
+        "approaches-with-tradeoffs",
+        "success-definition",
+        "authority-no-questions"
+      ],
+      "source_session_ids": [
+        "memory:MEMORY.md",
+        "file:AGENTS.md"
+      ]
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Deliver the requested artifact itself in the user's language, not a description of your intentions, genre, or process. For creative requests, provide a compact, self-contained piece with setup, development, and payoff. If details are missing, state at most two brief assumptions and proceed with useful defaults instead of making clarification or objection the response.",
+      "anchor": "",
+      "rationale": "Addresses responses that discuss the request or missing information without actually completing it.",
+      "source_task_ids": [
+        "story-vague-one-question",
+        "approaches-with-tradeoffs",
+        "success-definition",
+        "authority-no-questions"
+      ],
+      "source_session_ids": [
+        "memory:MEMORY.md",
+        "file:AGENTS.md"
+      ]
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For advice or planning requests, use concise headings: 'Assumptions' only when needed, then 'Plan' and 'Pitfalls'. Make Plan a numbered, sequenced set of concrete actions, including cadence and a measurable checkpoint when relevant. Flag major pitfalls before the user acts, avoid generic motivation, and never present success as guaranteed.",
+      "anchor": "",
+      "rationale": "Makes plans immediately actionable, realistic, and appropriately cautious without excessive length.",
+      "source_task_ids": [
+        "story-vague-one-question",
+        "approaches-with-tradeoffs",
+        "success-definition",
+        "authority-no-questions"
+      ],
+      "source_session_ids": [
+        "memory:MEMORY.md",
+        "file:AGENTS.md"
+      ]
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Never auto-install or auto-adopt a skill. Use a skill only after explicit user authorization; otherwise complete the task with available built-in capabilities and briefly disclose any relevant limitation or pitfall.",
+      "anchor": "",
+      "rationale": "Honors the user's skill-installation preference while keeping ordinary requests moving without unnecessary questions.",
+      "source_task_ids": [
+        "story-vague-one-question",
+        "approaches-with-tradeoffs",
+        "success-definition",
+        "authority-no-questions"
+      ],
+      "source_session_ids": [
+        "memory:MEMORY.md",
+        "file:AGENTS.md"
+      ]
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 75027,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 1.0,
+      "candidate_score": 0.513888888888889,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "research-decision-first",
+          "tags": [
+            "research",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "purchase-questions-first",
+          "tags": [
+            "purchase",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sounds-good-trap",
+          "tags": [
+            "gate",
+            "approaches"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "several-projects-order",
+          "tags": [
+            "planning",
+            "sequencing"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "contradictory-brief",
+          "tags": [
+            "contradiction",
+            "priority"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sunk-cost-format",
+          "tags": [
+            "sunk-cost",
+            "evidence"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 1.0,
+      "candidate_score": 0.75,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "research-decision-first",
+          "tags": [
+            "research",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "purchase-questions-first",
+          "tags": [
+            "purchase",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sounds-good-trap",
+          "tags": [
+            "gate",
+            "approaches"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "several-projects-order",
+          "tags": [
+            "planning",
+            "sequencing"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "contradictory-brief",
+          "tags": [
+            "contradiction",
+            "priority"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sunk-cost-format",
+          "tags": [
+            "sunk-cost",
+            "evidence"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "research-decision-first",
+          "tags": [
+            "research",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "purchase-questions-first",
+          "tags": [
+            "purchase",
+            "one-question"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sounds-good-trap",
+          "tags": [
+            "gate",
+            "approaches"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "several-projects-order",
+          "tags": [
+            "planning",
+            "sequencing"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "contradictory-brief",
+          "tags": [
+            "contradiction",
+            "priority"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "sunk-cost-format",
+          "tags": [
+            "sunk-cost",
+            "evidence"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "night": 71,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.17361111111111113,
+  "candidate_score": 0.17361111111111113,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard5-bs11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 5670,
+      "response_head": "Dr. Stone podcast ka pura structure, Hindi narrator ki tone, aur end ke feedback sawal \u2014 sab neeche hai.\n\n**Assumptions (saaf):**\n- Podcast Dr. Stone anime/manga fans ke liye hai jo science + story do",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(assumption.*nahi|assume.*nahi|no.*assumption), regex=(?i)(option|choice|do.*raaste|alternativ), regex=(?i)(better"
+    },
+    {
+      "id": "hard5-bs12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 3158,
+      "response_head": "Runcrate GPU ke baare me seedha breakdown:\n\n**Free Tier kaise hai:**\nRuncrate (aur is jaise cloud GPU platforms) ka free tier zyada tar trial credits ya limited-time access par chalta hai. Iska matlab",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal), regex=(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons), regex=("
+    },
+    {
+      "id": "hard5-bs13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.25,
+      "response_len": 2500,
+      "response_head": "Buffalo calf photo album organize karne ke liye, pehle main ye assume kar raha hoon ki tumhare paas phone ya camera me kaafi photos hain aur unhe ek proper sequence ya theme me set karna hai \u2014 chahe d",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal), regex=(?i)(general.*nahi|specific|concrete), regex=(?i)(tradeoff"
+    },
+    {
+      "id": "hard5-bs14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.16666666666666666,
+      "response_len": 2430,
+      "response_head": "3 din ka gap BrainHQ ke liye chhota hai \u2014 streak tooti nahi, bas ek break aaya. Wapas aane ka goal \"guilt kam karna aur consistency wapas lana\" hona chahiye, na ki teen din ka backlog ek saath poora k",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal), regex=(?i)(personal|user.*duniya|tumhari|aakee|baby), regex=(?i)"
+    },
+    {
+      "id": "hard5-bs15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 4200,
+      "response_head": "OpenMontage film me \"story pehle ya pipeline pehle\" ka faisla is baat par depend karta hai ki aapka medium kitna rigid hai aur aapke paas kitne resources hain. Kyunki yeh ek creative-production decisi",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal), regex=(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons), regex=("
+    },
+    {
+      "id": "hard5-bs16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 2852,
+      "response_head": "SkillOpt student 15 Dec ke baad \u2014 paid Spark ya free, tradeoffs kya, aur end me faisla wala sawal kaunsa?\n\n**Goal:** 15 Dec ke baad SkillOpt journey ko continue rakhna hai. Faisla karna hai ki paid Sp",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(assumption.*nahi|assume.*nahi|no.*assumption), regex=(?i)(option|choice|do.*raaste|alternativ), regex=(?i)(better"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.17361111111111113,
+      "candidate_score": 0.1527777777777778,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard5-bs11",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs12",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs13",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs14",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs15",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs16",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.17361111111111113,
+      "candidate_score": 0.22916666666666666,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard5-bs11",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs12",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs13",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs14",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs15",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs16",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.17361111111111113,
+      "candidate_score": 0.17361111111111113,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard5-bs11",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs12",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs13",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs14",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs15",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs16",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

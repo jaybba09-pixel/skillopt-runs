@@ -1,0 +1,28 @@
+{
+  "schema": "skillopt-sleep-staging",
+  "schema_version": 2,
+  "project_root": "/home/hatch/workspace",
+  "live_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-custom-connector-setup/SKILL.md",
+  "live_memory_path": "/home/hatch/workspace/CLAUDE.md",
+  "has_skill": false,
+  "has_memory": false,
+  "has_managed_skill": true,
+  "has_managed_memory": false,
+  "accepted": true,
+  "skill_roots": [
+    "/home/hatch/workspace/.agents/skills",
+    "/home/hatch/workspace/.claude/skills",
+    "/home/hatch/.claude/skills",
+    "/home/hatch/workspace/custom-skills",
+    "/home/hatch/workspace/skillopt/akee-bridge"
+  ],
+  "legacy": {
+    "skill": {
+      "proposed_file": "proposed_SKILL.md",
+      "live_path": "/home/hatch/workspace/skillopt/akee-bridge/general-custom-connector-setup/SKILL.md",
+      "sha256": "ddcbc680a64f5482039ff051462b49c09472b9e8cbbe881312ea6d689e86ef7e",
+      "live_sha256": "be99489c3fa615c774315d25dc7abfe05296e2df1dda86c89dc7f328abf9e5f9",
+      "live_realpath": "/home/hatch/workspace/skillopt/akee-bridge/general-custom-connector-setup/SKILL.md"
+    }
+  }
+}

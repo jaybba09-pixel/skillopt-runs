@@ -1,0 +1,372 @@
+{
+  "night": 74,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-23T09:45:18",
+  "ended_at": "2026-12-23T09:49:37",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.3333333333333333,
+  "candidate_score": 0.3333333333333333,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE: Always put **Decision**, **Next action**, **Plan delta**, **Checkpoint & proof**, **Stop condition**, and **Pitfall** in the user's exact language and script, keeping every section concise and strictly under 500 words total; when the prompt asks either/or, what next, or when to decide, state the explicit choice and exact trigger/proof threshold directly inside **Decision** before any plan details.",
+      "anchor": "",
+      "rationale": "All recurring failures are Hindi/Hinglish or Urdu-script plan-deviation/decision prompts where the agent uses the 6 sections but omits explicit triggers, thresholds, or exact requested choice framing.",
+      "source_task_ids": [
+        "gen1-ep1",
+        "gen1-ep2",
+        "gen1-ep3",
+        "gen1-ep4",
+        "gen1-ep5",
+        "gen1-ep6",
+        "gen1-ep7",
+        "gen1-ep8",
+        "gen1-ep9",
+        "gen1-ep10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "In **Checkpoint & proof** and **Stop condition**, name the exact observable artifact, metric, or test required to advance, skip, change angle, or escalate, and explicitly separate verified state from pending/unverified items.",
+      "anchor": "",
+      "rationale": "Recurring tasks ask for concrete proof thresholds (e.g., baseline game-sense proof, 502 evidence, phone test result, zero-like window) to decide the next step.",
+      "source_task_ids": [
+        "gen1-ep1",
+        "gen1-ep2",
+        "gen1-ep3",
+        "gen1-ep4",
+        "gen1-ep5",
+        "gen1-ep6",
+        "gen1-ep7",
+        "gen1-ep8",
+        "gen1-ep9",
+        "gen1-ep10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "In **Plan delta**, explicitly state what continues, what pauses or gets deferred, and what stays unchanged (including old->new state or scope boundaries), without silently expanding or dropping unaffected work.",
+      "anchor": "",
+      "rationale": "Queue, standby-skill, rejection, and blocker prompts fail when the delta does not clearly separate paused/deferred items from preserved work.",
+      "source_task_ids": [
+        "gen1-ep1",
+        "gen1-ep2",
+        "gen1-ep3",
+        "gen1-ep4",
+        "gen1-ep5",
+        "gen1-ep6",
+        "gen1-ep7",
+        "gen1-ep8",
+        "gen1-ep9",
+        "gen1-ep10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Respond in the same language and register as the user prompt (including Romanized Hindi/Hinglish when used), keeping explanations concise and direct rather than overly terse fragments.",
+      "anchor": "",
+      "rationale": "Recurring failures are in Romanized Hindi/Hinglish and truncated got outputs suggest format/completeness mismatches.",
+      "source_task_ids": [
+        "gen1-ep1",
+        "gen1-ep2",
+        "gen1-ep3",
+        "gen1-ep4",
+        "gen1-ep5",
+        "gen1-ep6",
+        "gen1-ep7",
+        "gen1-ep8",
+        "gen1-ep9",
+        "gen1-ep10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "When handling blockers, quotas, retries, or rejections, state the concrete decision first, separate what pauses vs. continues, and specify the exact verification proof or threshold required before switching or abandoning a plan.",
+      "anchor": "",
+      "rationale": "All recurring failures involve plan continuation, retry/fallback criteria, and explicit proof thresholds.",
+      "source_task_ids": [
+        "gen1-ep1",
+        "gen1-ep2",
+        "gen1-ep3",
+        "gen1-ep4",
+        "gen1-ep5",
+        "gen1-ep6",
+        "gen1-ep7",
+        "gen1-ep8",
+        "gen1-ep9",
+        "gen1-ep10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Never auto-adopt or install skills without explicit confirmation, and proactively flag concrete pitfalls (quota exhaustion, stale state, side effects, regressions) before recommending execution.",
+      "anchor": "",
+      "rationale": "Honors the user preference priors while making risk warnings actionable inside decision plans.",
+      "source_task_ids": [
+        "gen1-ep1",
+        "gen1-ep2",
+        "gen1-ep3",
+        "gen1-ep4",
+        "gen1-ep5",
+        "gen1-ep6",
+        "gen1-ep7",
+        "gen1-ep8",
+        "gen1-ep9",
+        "gen1-ep10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Prefer surgical, reversible adjustments (re-running only the failed stage, isolating one variable, holding standby skills) over full restarts or deletions, and state concrete next actions and fallback triggers.",
+      "anchor": "",
+      "rationale": "Aligns with the recurring failure patterns across media, infra, testing, and queue tasks.",
+      "source_task_ids": [
+        "gen1-ep1",
+        "gen1-ep2",
+        "gen1-ep3",
+        "gen1-ep4",
+        "gen1-ep5",
+        "gen1-ep6",
+        "gen1-ep7",
+        "gen1-ep8",
+        "gen1-ep9",
+        "gen1-ep10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 49873,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.3333333333333333,
+      "candidate_score": 0.2638888888888889,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen1-ep11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.3333333333333333,
+      "candidate_score": 0.25,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen1-ep11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.3333333333333333,
+      "candidate_score": 0.3333333333333333,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen1-ep11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

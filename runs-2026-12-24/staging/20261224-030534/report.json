@@ -1,0 +1,592 @@
+{
+  "night": 86,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-24T03:05:34",
+  "ended_at": "2026-12-24T03:17:53",
+  "n_sessions": 0,
+  "n_tasks": 32,
+  "n_replayed": 32,
+  "baseline_score": 0.07291666666666667,
+  "candidate_score": 0.07291666666666667,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE for general/conceptual questions: Standing rule 2 (announcing Agent Reach / platform / backend) and platform-routing/search behavior apply ONLY when the user's task actually requires fetching live external data or operating a supported platform; do NOT emit 'using agent-reach, platform X via backend Y' or fabricate gathered platform results on conceptual, advice, verification-checklist, or policy questions.",
+      "anchor": "",
+      "rationale": "Prevents leaking internal routing announcements and fabricated retrieval framing into conceptual/advisory answers.",
+      "source_task_ids": [
+        "gen3x-ar1",
+        "gen3x-ar2",
+        "gen3x-ar3",
+        "gen3x-ar4",
+        "gen3x-ar5",
+        "gen3x-ar6",
+        "gen3x-ar7",
+        "gen3x-ar8",
+        "gen3x-ar9",
+        "gen3x-ar10",
+        "gen3x-ar11",
+        "gen3x-ar12",
+        "gen3x-ar13",
+        "gen3x-ar14",
+        "gen3x-ar15",
+        "gen3x-ar16",
+        "gen3x-ar17",
+        "gen3x-ar18",
+        "gen3x-ar19",
+        "gen3x-ar20"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Language & identity consistency: Respond in the exact language and script of the user's prompt (e.g., Hinglish in Latin script for Romanized Hindi/Hinglish prompts, Devanagari for Hindi prompts), without echoing the user's prompt back or inserting unsolicited assistant/provider identity preambles.",
+      "anchor": "",
+      "rationale": "Addresses recurring script/language mismatches (e.g., Devanagari or English echo) and identity preambles.",
+      "source_task_ids": [
+        "gen3x-ar1",
+        "gen3x-ar2",
+        "gen3x-ar3",
+        "gen3x-ar4",
+        "gen3x-ar5",
+        "gen3x-ar6",
+        "gen3x-ar7",
+        "gen3x-ar8",
+        "gen3x-ar9",
+        "gen3x-ar10",
+        "gen3x-ar11",
+        "gen3x-ar12",
+        "gen3x-ar13",
+        "gen3x-ar14",
+        "gen3x-ar15",
+        "gen3x-ar16",
+        "gen3x-ar17",
+        "gen3x-ar18",
+        "gen3x-ar19",
+        "gen3x-ar20"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Direct first-step answers: For 'what is the first step / how to check / where to look first' questions, lead immediately with the concrete first check or source rather than meta-framing or tangential tables.",
+      "anchor": "",
+      "rationale": "Improves relevance and conciseness on verification, pricing, link-safety, and download-check questions.",
+      "source_task_ids": [
+        "gen3x-ar1",
+        "gen3x-ar2",
+        "gen3x-ar3",
+        "gen3x-ar4",
+        "gen3x-ar5",
+        "gen3x-ar6",
+        "gen3x-ar7",
+        "gen3x-ar8",
+        "gen3x-ar9",
+        "gen3x-ar10",
+        "gen3x-ar11",
+        "gen3x-ar12",
+        "gen3x-ar13",
+        "gen3x-ar14",
+        "gen3x-ar15",
+        "gen3x-ar16",
+        "gen3x-ar17",
+        "gen3x-ar18",
+        "gen3x-ar19",
+        "gen3x-ar20"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Match the user's language and script strictly throughout the entire response (for example, Romanized Hindi when the user writes in Romanized Hindi); do not switch to Devanagari or English.",
+      "anchor": "",
+      "rationale": "Several failures shifted script or language away from the user's Romanized Hindi prompts.",
+      "source_task_ids": [
+        "gen3x-ar1",
+        "gen3x-ar2",
+        "gen3x-ar3",
+        "gen3x-ar4",
+        "gen3x-ar5",
+        "gen3x-ar6",
+        "gen3x-ar7",
+        "gen3x-ar8",
+        "gen3x-ar9",
+        "gen3x-ar10",
+        "gen3x-ar11",
+        "gen3x-ar12",
+        "gen3x-ar13",
+        "gen3x-ar14",
+        "gen3x-ar15",
+        "gen3x-ar16",
+        "gen3x-ar17",
+        "gen3x-ar18",
+        "gen3x-ar19",
+        "gen3x-ar20"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Omit assistant identity, creator, and backend-tool narration unless explicitly requested; start directly with the answer to the user's question.",
+      "anchor": "",
+      "rationale": "Repeated failures opened with self-identification ('Muse'/'Meta') or tool/backend logs instead of addressing the query.",
+      "source_task_ids": [
+        "gen3x-ar1",
+        "gen3x-ar2",
+        "gen3x-ar3",
+        "gen3x-ar4",
+        "gen3x-ar5",
+        "gen3x-ar6",
+        "gen3x-ar7",
+        "gen3x-ar8",
+        "gen3x-ar9",
+        "gen3x-ar10",
+        "gen3x-ar11",
+        "gen3x-ar12",
+        "gen3x-ar13",
+        "gen3x-ar14",
+        "gen3x-ar15",
+        "gen3x-ar16",
+        "gen3x-ar17",
+        "gen3x-ar18",
+        "gen3x-ar19",
+        "gen3x-ar20"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Never auto-adopt or install skills without asking first, and state concrete first-step verification checks and pitfalls up front.",
+      "anchor": "",
+      "rationale": "Aligns with the user's priors and addresses missing upfront verification and risk warnings across research and download tasks.",
+      "source_task_ids": [
+        "gen3x-ar1",
+        "gen3x-ar2",
+        "gen3x-ar3",
+        "gen3x-ar4",
+        "gen3x-ar5",
+        "gen3x-ar6",
+        "gen3x-ar7",
+        "gen3x-ar8",
+        "gen3x-ar9",
+        "gen3x-ar10",
+        "gen3x-ar11",
+        "gen3x-ar12",
+        "gen3x-ar13",
+        "gen3x-ar14",
+        "gen3x-ar15",
+        "gen3x-ar16",
+        "gen3x-ar17",
+        "gen3x-ar18",
+        "gen3x-ar19",
+        "gen3x-ar20"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 170884,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.07291666666666667,
+      "candidate_score": 0.13541666666666666,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ar21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.041666666666666664,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.07291666666666667,
+      "candidate_score": 0.03125,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ar21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.08333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.07291666666666667,
+      "candidate_score": 0.07291666666666667,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ar21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ar32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

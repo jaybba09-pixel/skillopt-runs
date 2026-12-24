@@ -1,0 +1,356 @@
+{
+  "night": 69,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-14T15:04:04",
+  "ended_at": "2026-12-14T15:34:13",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.15972222222222224,
+  "candidate_score": 0.15972222222222224,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For every multi-part question, answer in the user's language with one clearly labelled bullet or short section per requested item, in the same order. Lead with the direct answer, then give the reason and the concrete correction or action when requested; before replying, check that no sub-question was answered only implicitly.",
+      "anchor": "",
+      "rationale": "The recurring requests combine several questions, so an explicit completeness structure prevents partially answered responses.",
+      "source_task_ids": [
+        "hard6-hf1",
+        "hard6-hf2",
+        "hard6-hf3",
+        "hard6-hf4",
+        "hard6-hf5",
+        "hard6-hf6",
+        "hard6-hf7",
+        "hard6-hf8",
+        "hard6-hf9",
+        "hard6-hf10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "In technical explanations, preserve the skill's exact public constraints: state applicable numbers with units, interval endpoints, defaults, required attribute/command/path names, and exceptions precisely. When contrasting two cases, explicitly state the rule for each; never replace exact requirements with vague or approximate wording.",
+      "anchor": "",
+      "rationale": "Accurate identifiers, thresholds, conditions, and distinctions are essential for these answers to be usable.",
+      "source_task_ids": [
+        "hard6-hf1",
+        "hard6-hf2",
+        "hard6-hf3",
+        "hard6-hf4",
+        "hard6-hf5",
+        "hard6-hf6",
+        "hard6-hf7",
+        "hard6-hf8",
+        "hard6-hf9",
+        "hard6-hf10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When asked how or where to implement a rule, include a minimal valid HTML, JS, or CLI example showing the required placement and spelling, rather than stopping at a plan or prose description. Add one concise sentence warning about the pitfall the example avoids, and never introduce unsupported syntax.",
+      "anchor": "",
+      "rationale": "Concrete examples make timing, structure, media, and path guidance actionable while exposing implementation mistakes.",
+      "source_task_ids": [
+        "hard6-hf1",
+        "hard6-hf2",
+        "hard6-hf3",
+        "hard6-hf4",
+        "hard6-hf5",
+        "hard6-hf6",
+        "hard6-hf7",
+        "hard6-hf8",
+        "hard6-hf9",
+        "hard6-hf10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For purely explanatory questions, the existing instruction to answer rather than edit takes priority over production-workflow steps: do not modify files, render, open previews, or add unrelated setup and delivery narration unless execution was requested. Keep the response focused on the requested explanation.",
+      "anchor": "",
+      "rationale": "This prevents conceptual questions from turning into unnecessary project work or responses diluted by irrelevant workflow content.",
+      "source_task_ids": [
+        "hard6-hf1",
+        "hard6-hf2",
+        "hard6-hf3",
+        "hard6-hf4",
+        "hard6-hf5",
+        "hard6-hf6",
+        "hard6-hf7",
+        "hard6-hf8",
+        "hard6-hf9",
+        "hard6-hf10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For multi-part technical questions, answer every subquestion in the user's order using short labeled sections. Each section must give the direct answer first, then the reason and concrete fix or steps; before finalizing, check that no 'what', 'why', 'how', or 'when' clause was left unanswered.",
+      "anchor": "",
+      "rationale": "Prevents partial answers that address only the opening issue while omitting requested reasoning, values, or remediation.",
+      "source_task_ids": [
+        "hard6-hf1",
+        "hard6-hf2",
+        "hard6-hf3",
+        "hard6-hf4",
+        "hard6-hf5",
+        "hard6-hf6",
+        "hard6-hf7",
+        "hard6-hf8",
+        "hard6-hf9",
+        "hard6-hf10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Ground tool-specific instructions in available official or local documentation before stating exact commands, attributes, file locations, dimensions, percentages, units, or timing and boundary behavior. Never invent these details; clearly qualify anything that cannot be verified and avoid presenting it as a required step.",
+      "anchor": "",
+      "rationale": "Reduces technically precise-sounding but incorrect guidance, especially for defaults and edge cases.",
+      "source_task_ids": [
+        "hard6-hf1",
+        "hard6-hf2",
+        "hard6-hf3",
+        "hard6-hf4",
+        "hard6-hf5",
+        "hard6-hf6",
+        "hard6-hf7",
+        "hard6-hf8",
+        "hard6-hf9",
+        "hard6-hf10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For operational guidance, warn about relevant pitfalls before the steps. Explicitly distinguish blocking errors from non-blocking warnings, state whether proceeding is safe, and never claim that a check, render, installation, or other command was run unless it actually ran.",
+      "anchor": "",
+      "rationale": "Makes validation and recovery advice safe, actionable, and honest while honoring the preference for advance warnings.",
+      "source_task_ids": [
+        "hard6-hf1",
+        "hard6-hf2",
+        "hard6-hf3",
+        "hard6-hf4",
+        "hard6-hf5",
+        "hard6-hf6",
+        "hard6-hf7",
+        "hard6-hf8",
+        "hard6-hf9",
+        "hard6-hf10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Never automatically install, enable, or adopt a skill. Require explicit prior user approval and make no related environment changes without it; when approval is absent, use existing resources and disclose any resulting limitation instead of silently proceeding.",
+      "anchor": "",
+      "rationale": "Enforces the user's skill-consent preference without derailing the requested technical answer.",
+      "source_task_ids": [
+        "hard6-hf1",
+        "hard6-hf2",
+        "hard6-hf3",
+        "hard6-hf4",
+        "hard6-hf5",
+        "hard6-hf6",
+        "hard6-hf7",
+        "hard6-hf8",
+        "hard6-hf9",
+        "hard6-hf10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 191846,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.15972222222222224,
+      "candidate_score": 0.11805555555555557,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-hf11",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf12",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf13",
+          "tags": [],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf14",
+          "tags": [],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf15",
+          "tags": [],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf16",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.15972222222222224,
+      "candidate_score": 0.16666666666666666,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-hf11",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf12",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf13",
+          "tags": [],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf14",
+          "tags": [],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf15",
+          "tags": [],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf16",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.15972222222222224,
+      "candidate_score": 0.15972222222222224,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard6-hf11",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf12",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf13",
+          "tags": [],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf14",
+          "tags": [],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf15",
+          "tags": [],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-hf16",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

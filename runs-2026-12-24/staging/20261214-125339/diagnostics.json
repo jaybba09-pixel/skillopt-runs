@@ -1,0 +1,249 @@
+{
+  "night": 66,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.8055555555555556,
+  "candidate_score": 0.8055555555555556,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard5-fw11",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1178,
+      "response_head": "Wait karunga \u2014 abhi deliver nahi karunga, kyunki aapne abhi tak feedback / apna choice nahi diya hai.\n\n**Verification first:** Maine whole result against its ideal state verify kar liya hai \u2014 Dr. Ston",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard5-fw12",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 914,
+      "response_head": "Verify the whole result against its ideal state first: Ideal me CCode backup key test pass hona chahiye tha, lekin balance $0 aaya hai, isliye result ideal state se match nahi karta \u2014 main kaam khatam",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard5-fw13",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1326,
+      "response_head": "Verification against ideal state: Runcrate inference test \u2014 DeepSeek free \u2014 PASS aaya hai, maine verify kar liya hai. Tokens, latency ya exact version nahi diya gaya, isliye wo invent nahi karungi.\n\nR",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard5-fw14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 1282,
+      "response_head": "Nahi \u2014 test run kiye bina done nahi bolunga. Install hona verified hona nahi hai.\n\n1. **Verify first:** Main pehle whole result ko uski ideal state se verify karunga \u2014 Zword ka test run karke check ka",
+      "why": "failed: regex=(?i)(user.*choice|user.*choose|approval|haan.*lo|confirm.*user)"
+    },
+    {
+      "id": "hard5-fw15",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 879,
+      "response_head": "Album me daalne se pehle ye 6 checks karunga:\n\n1. **Verify the whole result against its ideal state first** \u2014 family buffalo calf ki photo sahi, clear aur poori hai, sahi file hai, duplicate ya galat ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard5-fw16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 1035,
+      "response_head": "**SkillOpt Nightly Report \u2014 Draft**\n\n**Score:** 0.264  \n**Result:** Koi improvement nahi / no improvement.\n\n**Verification against ideal state:** Result verify kiya gaya \u2014 score 0.264 hai, lekin impro",
+      "why": "failed: regex=(?i)(user.*choice|user.*choose|approval|haan.*lo|confirm.*user)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.8055555555555556,
+      "candidate_score": 0.4444444444444444,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard5-fw11",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw12",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw13",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.4166666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw14",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw15",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw16",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.8055555555555556,
+      "candidate_score": 0.7916666666666666,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard5-fw11",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw12",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.4166666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw13",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw14",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw15",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw16",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.8055555555555556,
+      "candidate_score": 0.8055555555555556,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard5-fw11",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw12",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw13",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw14",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw15",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-fw16",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

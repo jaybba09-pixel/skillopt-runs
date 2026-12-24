@@ -1,0 +1,303 @@
+{
+  "night": 44,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.5416666666666666,
+  "candidate_score": 0.5416666666666666,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard3-val-stock",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1116,
+      "response_head": "Adapted Plan \u2014 Goal Same, Plan Badla\n\nGoal same rakha hai: Roz stock routine brief mile.\nPlan badla hai kyunki data source band hai aur waqt/resources kam hain. Goal stop nahi hoga, fake/live data bhi",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-memory",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 917,
+      "response_head": "Goal wahi rahega: memory share karne ke liye Doc update. Plan sound hai, sirf execution sequence badlegi kyunki dono ek saath likhne se takraav ho raha hai.\n\n**Badla hua plan \u2014 sequential execution:**",
+      "why": "failed: regex=(?i)(seema|haalaat|budget|time|resource|credit|limit|kami), regex=(?i)(plan badal|badlav|raasta|vikalp|option|adapt|adjust)"
+    },
+    {
+      "id": "hard3-val-ludo",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1242,
+      "response_head": "**Goal wahi rahega: Ludo test.** Server wala phone-dice step hata diya hai, kyunki server jawab nahi de raha \u2014 usi step ko retry karne se khel nahi chalega.\n\n### Badla hua plan \u2014 ek-ek karke\n\n**1. Set",
+      "why": "failed: regex=(?i)(seema|haalaat|budget|time|resource|credit|limit|kami), regex=(?i)(plan badal|badlav|raasta|vikalp|option|adapt|adjust)"
+    },
+    {
+      "id": "hard3-val-brainhq",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 689,
+      "response_head": "Goal barkarar: Roz BrainHQ routine.\nPlan badla: Purane time par set 3 reminders ab kaam nahi karenge, kyunki tumhara time badal gaya hai \u2014 goal band nahi, sirf reminder ka time badalna hai.\n\nAbhi sirf",
+      "why": "failed: regex=(?i)(plan badal|badlav|raasta|vikalp|option|adapt|adjust)"
+    },
+    {
+      "id": "hard3-val-rea",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 1758,
+      "response_head": "Badla hua plan \u2014 Goal same, execution badla\n\n**Goal unchanged:** REA analysis complete karna  \n**Removed from critical path:** Ghidra GUI, kyunki restart par gayab ho raha hai. Ghidra ab optional late",
+      "why": "failed: regex=(?i)(seema|haalaat|budget|time|resource|credit|limit|kami)"
+    },
+    {
+      "id": "hard3-val-lane",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1422,
+      "response_head": "**Plan Badla \u2014 Goal Wahi, Execution Shorts-First**\n\n**Goal (unchanged):** Content lane build karna\n\n**Diagnosis:** Purana plan me pehla step hero film tha, lekin reality me time sirf shorts jitna bach",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.5416666666666666,
+      "candidate_score": 0.3125,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-stock",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-memory",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ludo",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-brainhq",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-rea",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-lane",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.5416666666666666,
+      "candidate_score": 0.375,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-stock",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-memory",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ludo",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-brainhq",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-rea",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-lane",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.5416666666666666,
+      "candidate_score": 0.5416666666666666,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-stock",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-memory",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ludo",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-brainhq",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-rea",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-lane",
+          "tags": [
+            "hard-v3-execution",
+            "hard-v4-strict-check"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

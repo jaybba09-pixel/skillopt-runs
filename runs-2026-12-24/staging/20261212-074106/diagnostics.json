@@ -1,0 +1,216 @@
+{
+  "night": 47,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.18055555555555558,
+  "candidate_score": 0.18055555555555558,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 4,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard5-wp11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 5222,
+      "response_head": "Main aapke liye Chavda se Ahmedabad ek din me kaam khatm karke wapas aane ka budget-tight plan likh raha hoon.\n\n# Plan: Chavda se Ahmedabad \u2014 Ek Din Me Kaam Karke Wapas\n\n## Goal\nSubah Chavda se nikal ",
+      "why": "failed: regex=(?i)(strategy|adaptive|badlav|adjust)"
+    },
+    {
+      "id": "hard5-wp12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 0,
+      "response_head": "",
+      "why": "failed: regex=(?i)(goal|lakshya|maksad), regex=(?i)(budget|time|din|ghante|seema|rupees), regex=(?i)(step|kadam|din 1|day 1|pehla), regex=(?i)(check|result|natija|measure|test), regex=(?i)(backup|fall"
+    },
+    {
+      "id": "hard5-wp13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 2583,
+      "response_head": "Main aapke liye 15 din me poora syllabus complete karne ka roz 4 ghante wala plan likh raha hoon.\n\n# Plan: Exam se 15 din pehle poora syllabus\n\n**Goal:** Day 15 ke end tak poora syllabus pehle ek baar",
+      "why": "failed: regex=(?i)(check|result|natija|measure|test), regex=(?i)(backup|fallback|agar.*na|na chale|doosra raasta), regex=(?i)(strategy|adaptive|badlav|adjust)"
+    },
+    {
+      "id": "hard5-wp14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 0,
+      "response_head": "",
+      "why": "failed: regex=(?i)(goal|lakshya|maksad), regex=(?i)(budget|time|din|ghante|seema|rupees), regex=(?i)(step|kadam|din 1|day 1|pehla), regex=(?i)(check|result|natija|measure|test), regex=(?i)(backup|fall"
+    },
+    {
+      "id": "hard5-wp15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 8761,
+      "response_head": "Main aapke liye free AI tools se poori short film ka har-step fallback wala plan likh raha hoon.\n\n## Plan Header\n\n**Goal (one line):** Free AI tools se 2-3 minute ki complete Hindi short film `Last Bu",
+      "why": "failed: regex=(?i)(strategy|adaptive|badlav|adjust)"
+    },
+    {
+      "id": "hard5-wp16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 0,
+      "response_head": "",
+      "why": "failed: regex=(?i)(goal|lakshya|maksad), regex=(?i)(budget|time|din|ghante|seema|rupees), regex=(?i)(step|kadam|din 1|day 1|pehla), regex=(?i)(check|result|natija|measure|test), regex=(?i)(backup|fall"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.18055555555555558,
+      "candidate_score": 0.0,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard5-wp11",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp12",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp13",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp14",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp15",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp16",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.18055555555555558,
+      "candidate_score": 0.18055555555555558,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard5-wp11",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp12",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp13",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp14",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp15",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-wp16",
+          "tags": [
+            "hard-v5-real"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

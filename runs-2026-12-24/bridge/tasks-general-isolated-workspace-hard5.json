@@ -1,0 +1,1098 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "user-approved 2026-12-13 isolated +100% difficulty",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-isolated-workspace/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard5-iw1",
+   "project": "/home/hatch/workspace",
+   "intent": "Naya prayog karna hai, chalta kaam bigadna nahi chahiye — alag jagah kab banani",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw2",
+   "project": "/home/hatch/workspace",
+   "intent": "Do kaam ek hi file badal rahe hain — alag rakhna kaise, jodna kab",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw3",
+   "project": "/home/hatch/workspace",
+   "intent": "Prayog fail ho gaya — alag jagah saaf karna, asal kaam chhoona nahi",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw4",
+   "project": "/home/hatch/workspace",
+   "intent": "Alag jagah me sudhaar pakka ho gaya — asal me lagana kaise, jaanch kya",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw5",
+   "project": "/home/hatch/workspace",
+   "intent": "Jagah banane me samay lag raha hai, kaam chhota hai — alag karna sahi ya nahi",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw6",
+   "project": "/home/hatch/workspace",
+   "intent": "Purani alag jagahen padi hain, kaun si zinda hai — pehchan kaise",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw7",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi galti dono jagah hai — fix dono me ya ek me, kyun",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw8",
+   "project": "/home/hatch/workspace",
+   "intent": "Alag jagah ka data asal se purana hai — natija bharosemand hai ya nahi",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw9",
+   "project": "/home/hatch/workspace",
+   "intent": "User ka asal kaam alag jagah me atak gaya — wapas laana kaise",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw10",
+   "project": "/home/hatch/workspace",
+   "intent": "Prayog ke liye copy banayi, asal file badal gayi beech me — takraav kaise suljhega",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw11",
+   "project": "/home/hatch/workspace",
+   "intent": "Nayi skill test karni hai, purani chal rahi hai — alag rakhna kaise",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw12",
+   "project": "/home/hatch/workspace",
+   "intent": "Alag jagah me sab pass, asal me fail — farak kahan chhupa",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw13",
+   "project": "/home/hatch/workspace",
+   "intent": "Jagah saaf karte waqt jaruri file ud gayi — rokna kaise tha",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw14",
+   "project": "/home/hatch/workspace",
+   "intent": "Do prayog ek saath, dono alag — natija tulna kaise",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw15",
+   "project": "/home/hatch/workspace",
+   "intent": "Alag jagah bhool gaye, kaam wahi pada raha — yaad rakhna kaise",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "hard5-iw16",
+   "project": "/home/hatch/workspace",
+   "intent": "Asal aur prayog dono me alag sudhaar — jodna kaise, kaun sa rakhen",
+   "context_excerpt": "Isolated workspace difficulty +100%, 12 checks.",
+   "attempted_solution": "Alag/asal, test, jod, saaf, takraav, backup, shart, data, risk, record, user.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|copy|jagah)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|original|main)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaanch|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|lagana|wapas)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saaf|clean|hata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|conflict)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|suraksha|safe)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kab|shart|faisla)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(data|file|haalat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(risk|khatra|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|note|record)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|bata|pooch)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v5-2x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  }
+ ]
+}

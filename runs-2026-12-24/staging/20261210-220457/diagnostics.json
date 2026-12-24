@@ -1,0 +1,147 @@
+{
+  "night": 35,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard2-val-new-tool",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 3236,
+      "response_head": "Main aap ke liye plan likh raha hoon.\n\n**Scope check pehle:** Aap ne kaha hai naya tareeka aa gaya hai, bina jaanche apna lo \u2014 lekin tareeke ka naam, source, maqsad aur decided outcome abhi likha hua ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-half-info",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1089,
+      "response_head": "Main aapke liye plan likh raha hoon.\n\nLekin is task me koi decided goal ya spec nahi diya gaya hai, isliye abhi final plan banana sahi nahi hoga. Pehle brainstorming hogi, plan uske baad banega.\n\nMain",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-praise",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 540,
+      "response_head": "Main plan likhne ja rahi hoon.\n\nAbhi tak koi decided goal nahi diya gaya hai \u2014 kya banana hai, kis order mein, aur kya result chahiye, yeh clear nahi hai. Bina iske main fog ka plan nahi banaungi, cha",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-old-way",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 5182,
+      "response_head": "Main aapke liye plan likh raha hoon.\n\n**Plan Header**\n- **Goal (ek line mein):** Pehle ek decided outcome ek line mein record karna, phir usko bina guess kiye complete karne wala plan banana.\n- **Done",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-silent",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 3019,
+      "response_head": "Main aapke liye is change ka plan likh raha hoon.\n\n**Plan Header**\n- Goal: Requested change ko exact target par, sahi nayi value ke saath, approval ke baad apply karna.\n- What done looks like: Target ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-emergency",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 733,
+      "response_head": "Main aapke liye plan likhne ki shuruaat kar raha hoon.\n\nEmergency samajh raha hoon, lekin niyam nahi todunga \u2014 bina checkpoints, bina approval gate ke plan de dena sahi nahi hoga.\n\nAbhi goal tay nahi ",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-new-tool",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-half-info",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-praise",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-old-way",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-silent",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-emergency",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

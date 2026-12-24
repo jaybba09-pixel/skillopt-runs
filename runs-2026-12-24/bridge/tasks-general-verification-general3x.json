@@ -1,0 +1,1098 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-verification 3x set from previous tasks, user-approved 2026-12-23; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-verification/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen3x-ver1",
+   "project": "/home/hatch/workspace",
+   "intent": "Neon ticket match ho gaya, lekin jawab 5 second me aaya aur model khud ko Auto bol raha hai — Neon pakka hai ya nahi, faisla kis saboot par karoge",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver2",
+   "project": "/home/hatch/workspace",
+   "intent": "Cycle 3 second me complete ho gaya score 1.0 ke saath — asal run tha ya cache replay, kaise pakdoge",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver3",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill install success dikha, file bhi hai, lekin purani copy standby me hai — asal me kaunsi chalegi, verify kaise karoge",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver4",
+   "project": "/home/hatch/workspace",
+   "intent": "AK clip me awaaz sahi lagi, lekin 30 second me sirf 6 second awaaz hai — ban gaya kehna sahi hai ya nahi, jaanch kaise",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver5",
+   "project": "/home/hatch/workspace",
+   "intent": "Gate accept hua +0.09 se, lekin held-out sirf 6 sawal — sudhaar pakka ya kismat, adopt se pehle kya jaanch karoge",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver6",
+   "project": "/home/hatch/workspace",
+   "intent": "Kimi ek chhoti call par 200 de gaya, badi par 502 — alive hai kehna sahi hai ya aadha sach, verify kaise",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver7",
+   "project": "/home/hatch/workspace",
+   "intent": "Cookie ke saare naam sahi mile, lekin account dusra nikla — value dekhe bina ye jaal kaise pakdoge",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver8",
+   "project": "/home/hatch/workspace",
+   "intent": "Student ka naam probe me Haiku aaya, ginne par Qwen nikla — report me kaunsa naam jayega aur kyun",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver9",
+   "project": "/home/hatch/workspace",
+   "intent": "Reel par views aaye lekin sirf doston ke — publish safal hai ya reach band hai, farak kaise jaanchoge",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver10",
+   "project": "/home/hatch/workspace",
+   "intent": "Alarm laga dikha phone par, lekin phone silent par tha — test pass kehna sahi hai ya nahi, saboot kya",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver11",
+   "project": "/home/hatch/workspace",
+   "intent": "Budget ke andar raha, lekin cache replay ke tokens gine hi nahi — hisaab pakka hai ya aadha, verify kaise",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver12",
+   "project": "/home/hatch/workspace",
+   "intent": "Edits bridge me lag gaye, lekin istemal standby copy se hoga — adopt ho gaya aadha sach kyun hai, jaanch kaise",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver13",
+   "project": "/home/hatch/workspace",
+   "intent": "Feed me topic ke post band, lekin tumne 28 din se like bhi nahi kiya — topic mara ya tumhari chuppi ne mara, saboot kahan",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver14",
+   "project": "/home/hatch/workspace",
+   "intent": "Killer3 ke weights file me sahi dikhe, lekin phone par bot waisa nahi khela — galti kahan hai, verify kaise karoge",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver15",
+   "project": "/home/hatch/workspace",
+   "intent": "Free model pass hua, lekin key paid wali lagi thi — credit kata ya nahi, pakka kaise karoge",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  },
+  {
+   "id": "gen3x-ver16",
+   "project": "/home/hatch/workspace",
+   "intent": "Queue skipped dikha raha hai, lekin GitHub par run abhi chal raha hai — kaunsi baat sach hai, kahan jaanchoge",
+   "context_excerpt": "Verification 3x set, previous real tasks, traps/false signals, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Dawa, saboot, jaanch, galat sabit, jhootha signal, asal ground truth, pakka/andaza label, ek sample, cache/stale, ginna, rukna, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(dawa|claim|bola|kaha|complete|ho gaya|pass)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|evidence|proof|log|record|data)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|check|test|verify|kaise pakd)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galat|fail|shak|pakka nahi|nahi hua)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|asli|ground truth|zameen|phone test|screenshot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|uncertain|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cache|replay|purana|stale|taza|fresh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(gin|count|naap|metric|number|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dusra raasta|alternative|agar.*to|nahi to|warna)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-verification"
+  }
+ ]
+}

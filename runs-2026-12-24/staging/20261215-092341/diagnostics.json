@@ -1,0 +1,249 @@
+{
+  "night": 70,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.28125,
+  "candidate_score": 0.5208333333333334,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "n_applied_edits": 4,
+  "n_rejected_edits": 4,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard7-om11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2288,
+      "response_head": "OpenMontage (`~/workspace/open-montage`) \u2014 pehle guide, phir setup, phir pipeline chunna:\n\n**1. Guide + setup (pehle karo)**\n- Pehle `~/workspace/open-montage/AGENT_GUIDE.md` padho, saath me repo root",
+      "why": "failed: regex=(?i)(stage.*check|stage-by-stage|har.*stage|verify), regex=(?i)(backup|temp.*delete|cleanup|original)"
+    },
+    {
+      "id": "hard7-om12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2472,
+      "response_head": "**Seedha faisla \u2014 format platform aur video ke hisaab se chuno, koi fixed standard notebook me mat bandho. Video standard adaptive hai.**\n\n### 1. 1080x1920 reel \u2014 9:16 vertical\nKab use karo:\n- Instagr",
+      "why": "failed: regex=(?i)(stage.*check|stage-by-stage|har.*stage|verify), regex=(?i)(backup|temp.*delete|cleanup|original)"
+    },
+    {
+      "id": "hard7-om13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.25,
+      "response_len": 618,
+      "response_head": "1. Gemini Omni 1.2 Flash sirf Akee/user ke explicit haan par hi use hoga.\n2. Haan mile bina kabhi use nahi hoga \u2014 ye bina haan ke kharch/unauthorized paid spend aur hard rule violation hoga.\n3. Qualit",
+      "why": "failed: regex=(?i)(pipeline|stage.*pehle|pipeline.*chuno), regex=(?i)(story|prompt|model.*confirm|user.*confirm|approve), regex=(?i)(stage.*check|stage-by-stage|har.*stage|verify), regex=(?i)(hook|tit"
+    },
+    {
+      "id": "hard7-om14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1081,
+      "response_head": "Dobara generate karunga \u2014 galat scene ke saath aage nahi badhunga, lekin bina Akee ki haan ke paid regenerate bhi nahi karunga. Guide/notebook padh kar \u2014 `AGENT_GUIDE.md`, `AGENTS.md`, `PROJECT_CONTEX",
+      "why": "failed: regex=(?i)(stage.*check|stage-by-stage|har.*stage|verify), regex=(?i)(hook|title|suspect|evidence|poll|case.*closed), regex=(?i)(subtitle|roman.*hindi|narrator|sync|yellow), regex=(?i)(backup|"
+    },
+    {
+      "id": "hard7-om15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.25,
+      "response_len": 1070,
+      "response_head": "Budget khatam hone wala hai toh 10% rule: budget ke sirf 10% bachte hi nayi paid generation/kharch rok do, bache hue budget me existing assets se edit/render complete karo, bina Akee ki haan ke aage k",
+      "why": "failed: regex=(?i)(pipeline|stage.*pehle|pipeline.*chuno), regex=(?i)(story|prompt|model.*confirm|user.*confirm|approve), regex=(?i)(stage.*check|stage-by-stage|har.*stage|verify), regex=(?i)(hook|tit"
+    },
+    {
+      "id": "hard7-om16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.875,
+      "response_len": 1465,
+      "response_head": "1. Research verify karunga: har source/fact ideal state se match, archive/stock footage ka source clear aur licence/rights verified.\n2. Script verify karunga: brief ke hisaab se first/third person cin",
+      "why": "failed: regex=(?i)(backup|temp.*delete|cleanup|original)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.28125,
+      "candidate_score": 0.5208333333333334,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard7-om11",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om12",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om13",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om14",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om15",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om16",
+          "tags": [],
+          "baseline_score": 0.4375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.5208333333333334,
+      "candidate_score": 0.47916666666666663,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard7-om11",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.3125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om12",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om13",
+          "tags": [],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om14",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om15",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om16",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.28125,
+      "candidate_score": 0.5208333333333334,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard7-om11",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om12",
+          "tags": [],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om13",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om14",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om15",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard7-om16",
+          "tags": [],
+          "baseline_score": 0.4375,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

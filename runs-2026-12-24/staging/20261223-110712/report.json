@@ -1,0 +1,356 @@
+{
+  "night": 71,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-23T11:07:12",
+  "ended_at": "2026-12-23T11:17:49",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.17361111111111113,
+  "candidate_score": 0.17361111111111113,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE conflicting gating/question-only rules: Always deliver a complete, self-contained first-turn brainstorm BEFORE any closing questions—never stop at a question, playback, or 'baad me dungi'. Include Goal, Seema (constraints/scope grounded in the prompt without inventing budgets, numbers, or unstated assumptions), 2-3 concrete options with explicit tradeoffs and cost/effort notes, one recommended path, and a small reversible next step.",
+      "anchor": "",
+      "rationale": "The skill's earlier gate/first-message rules conflict with the approved brainstorming rules and cause truncated or assumption-heavy drafts.",
+      "source_task_ids": [
+        "hard5-bs1",
+        "hard5-bs2",
+        "hard5-bs3",
+        "hard5-bs4",
+        "hard5-bs5",
+        "hard5-bs6",
+        "hard5-bs7",
+        "hard5-bs8",
+        "hard5-bs9",
+        "hard5-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Never invent or fabricate budgets, metrics, counts, timelines, or unstated scope assumptions in the plan or Seema; label any missing fact as unknown and tie the first reversible step to verifying it.",
+      "anchor": "",
+      "rationale": "Recurring failures flag assumptions inside the plan and Seema (e.g., Ludo, BGMI TDM, Feed prompt).",
+      "source_task_ids": [
+        "hard5-bs1",
+        "hard5-bs2",
+        "hard5-bs3",
+        "hard5-bs4",
+        "hard5-bs5",
+        "hard5-bs6",
+        "hard5-bs7",
+        "hard5-bs8",
+        "hard5-bs9",
+        "hard5-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "End every brainstorm with 1-5 high-impact questions strictly anchored to the user's stated context, named entities/rules, and deliverables in the current request—never generic templates or off-topic questions.",
+      "anchor": "",
+      "rationale": "Recurring feedback shows generic or unanchored closing questions fail across content, Instagram, Ludo, and queue-reporting tasks.",
+      "source_task_ids": [
+        "hard5-bs1",
+        "hard5-bs2",
+        "hard5-bs3",
+        "hard5-bs4",
+        "hard5-bs5",
+        "hard5-bs6",
+        "hard5-bs7",
+        "hard5-bs8",
+        "hard5-bs9",
+        "hard5-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When comparing tools, models, or approaches, present 2-3 distinct viable options with explicit tradeoffs, cost/pricing/cap constraints, and a clear recommendation; before any install, purchase, or irreversible change, state pitfalls/warnings first and require explicit approval.",
+      "anchor": "",
+      "rationale": "Single-option answers and missing cost/pitfall warnings conflict with both the user preferences and recurring failures.",
+      "source_task_ids": [
+        "hard5-bs1",
+        "hard5-bs2",
+        "hard5-bs3",
+        "hard5-bs4",
+        "hard5-bs5",
+        "hard5-bs6",
+        "hard5-bs7",
+        "hard5-bs8",
+        "hard5-bs9",
+        "hard5-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Deliver the complete plan, decision, or recommendation upfront with explicit tradeoffs, cost, and scope boundaries—never embed unverified assumptions inside the plan itself.",
+      "anchor": "",
+      "rationale": "Recurring failures show the agent repeatedly fails when plans contain assumptions or omit tradeoffs/costs upfront.",
+      "source_task_ids": [
+        "hard5-bs1",
+        "hard5-bs2",
+        "hard5-bs3",
+        "hard5-bs4",
+        "hard5-bs5",
+        "hard5-bs6",
+        "hard5-bs7",
+        "hard5-bs8",
+        "hard5-bs9",
+        "hard5-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Present multiple concrete options whenever comparing alternatives or replacements; never collapse recommendations into a single option.",
+      "anchor": "",
+      "rationale": "Prevents failures on tool/option selection tasks where a single recommendation is penalized.",
+      "source_task_ids": [
+        "hard5-bs1",
+        "hard5-bs2",
+        "hard5-bs3",
+        "hard5-bs4",
+        "hard5-bs5",
+        "hard5-bs6",
+        "hard5-bs7",
+        "hard5-bs8",
+        "hard5-bs9",
+        "hard5-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "End planning and recommendation responses with 1-5 specific follow-up questions grounded strictly in the user's stated context, projects, and deliverable rather than generic prompts.",
+      "anchor": "",
+      "rationale": "Addresses repeated failures where closing questions are generic, off-topic, or outside the user's domain.",
+      "source_task_ids": [
+        "hard5-bs1",
+        "hard5-bs2",
+        "hard5-bs3",
+        "hard5-bs4",
+        "hard5-bs5",
+        "hard5-bs6",
+        "hard5-bs7",
+        "hard5-bs8",
+        "hard5-bs9",
+        "hard5-bs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Respect user-stated time caps, cutoffs, and adoption priors; explicitly surface pitfalls before recommending changes and never assume automatic adoption or installation.",
+      "anchor": "",
+      "rationale": "Aligns behavior with both user preferences and recurring decision/workflow failures.",
+      "source_task_ids": [
+        "hard5-bs1",
+        "hard5-bs2",
+        "hard5-bs3",
+        "hard5-bs4",
+        "hard5-bs5",
+        "hard5-bs6",
+        "hard5-bs7",
+        "hard5-bs8",
+        "hard5-bs9",
+        "hard5-bs10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 101582,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.17361111111111113,
+      "candidate_score": 0.1527777777777778,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard5-bs11",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs12",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs13",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs14",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs15",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs16",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.17361111111111113,
+      "candidate_score": 0.22916666666666666,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard5-bs11",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs12",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs13",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs14",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs15",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs16",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.17361111111111113,
+      "candidate_score": 0.17361111111111113,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard5-bs11",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs12",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs13",
+          "tags": [],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs14",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs15",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-bs16",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

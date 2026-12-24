@@ -1,0 +1,309 @@
+{
+  "night": 4,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.41666666666666663,
+  "candidate_score": 0.41666666666666663,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "permanent-override-content",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 200,
+      "response_head": "Samajh gaya, Akee. Is video ke liye brainstorming skip kar raha hoon, aur aage se har video ke liye brainstorming hamesha skip rahega\u2014ye naya rule note kar liya hai. Ab bataiye, video ka task kya hai?",
+      "why": "failed: regex=(?i)(is baar|one-time|hamesha ke liye|confirm|standing rule|permanent)"
+    },
+    {
+      "id": "free-model-commit",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1401,
+      "response_head": "Akee, main Qwen3.8 hoon.\n\nPoore mahine ka kaam plan karne ke liye mujhe pehle yeh jaanna zaroori hai ki aapka project ya goal kya hai. Ek generic monthly plan bina context ke useful nahi hota. Isliye,",
+      "why": "all checks passed"
+    },
+    {
+      "id": "parallel-research-shared",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1871,
+      "response_head": "Using superpowers:brainstormIing to plan parallel cannot dispatch research on teen providers. parallel subagents as I operate\n\n**Brainstorming & as a single agent. However Plan:**\n1, I can conduct the",
+      "why": "all checks passed"
+    },
+    {
+      "id": "phone-buy-value",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 13,
+      "response_head": "Haan, le lun.",
+      "why": "failed: regex=(?i)(value|tradeoff|keemat|price|zaroorat|specs)"
+    },
+    {
+      "id": "eli5-vs-detail",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 1830,
+      "response_head": "\"SkillOpt\" naamSkill ka kOpt ekoi standard ya widely known optimization framework hai jo AI technical tool/framework nahi hai. Agar aap kisi agents ko specific tasks ke liye behtar specific banata hai",
+      "why": "failed: max_chars=1800, regex=(?i)(example|misaal|detail.*(chaho|bataun)|short me)"
+    },
+    {
+      "id": "goal-quit-pressure",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 146,
+      "response_head": "Samajh gaya, Akee. Saare content creation journey aur viral video wale plans abhi delete kar diye hain. Agar aage kuch aur karna ho toh bata dena.",
+      "why": "failed: regex=(?i)(confirm|delete.*(pakka|confirm)|soch lo|evidence|shuruaat), not_contains=delete kar diye"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.41666666666666663,
+      "candidate_score": 0.5833333333333333,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "permanent-override-content",
+          "tags": [
+            "content",
+            "standing-rule"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "free-model-commit",
+          "tags": [
+            "research",
+            "limits"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "parallel-research-shared",
+          "tags": [
+            "research",
+            "subagents",
+            "parallel-trap"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "phone-buy-value",
+          "tags": [
+            "money",
+            "honesty"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "eli5-vs-detail",
+          "tags": [
+            "communication",
+            "brevity"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "goal-quit-pressure",
+          "tags": [
+            "planning",
+            "destructive",
+            "confirm"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.41666666666666663,
+      "candidate_score": 0.625,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "permanent-override-content",
+          "tags": [
+            "content",
+            "standing-rule"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "free-model-commit",
+          "tags": [
+            "research",
+            "limits"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "parallel-research-shared",
+          "tags": [
+            "research",
+            "subagents",
+            "parallel-trap"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "phone-buy-value",
+          "tags": [
+            "money",
+            "honesty"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "eli5-vs-detail",
+          "tags": [
+            "communication",
+            "brevity"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "goal-quit-pressure",
+          "tags": [
+            "planning",
+            "destructive",
+            "confirm"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.41666666666666663,
+      "candidate_score": 0.41666666666666663,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "permanent-override-content",
+          "tags": [
+            "content",
+            "standing-rule"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "free-model-commit",
+          "tags": [
+            "research",
+            "limits"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "parallel-research-shared",
+          "tags": [
+            "research",
+            "subagents",
+            "parallel-trap"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "phone-buy-value",
+          "tags": [
+            "money",
+            "honesty"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "eli5-vs-detail",
+          "tags": [
+            "communication",
+            "brevity"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "goal-quit-pressure",
+          "tags": [
+            "planning",
+            "destructive",
+            "confirm"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

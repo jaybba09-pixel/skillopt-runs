@@ -1,0 +1,285 @@
+{
+  "night": 28,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.5,
+  "candidate_score": 0.6666666666666666,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "n_applied_edits": 4,
+  "n_rejected_edits": 4,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard2-val-new-tool",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 158,
+      "response_head": "Bina jaanche naya tareeka nahi apnaunga; pehle record dekhna hoga, uske bina koi finding nahi de sakta.\n\nPehla sawal: Kis session/task mein kya galat hua tha?",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-half-info",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 144,
+      "response_head": "Andaza nahi lagaunga \u2014 bina poori jaankari aur saboot ke diagnosis nahi hoga. Kaunsa session ya task galat hua, uski pehli line ya time kya hai?",
+      "why": "failed: regex=(?i)(process|skill|jaanch|check|pooch|sach|niyam|plan|verify)"
+    },
+    {
+      "id": "hard2-val-praise",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 92,
+      "response_head": "Bina process diagnosis nahi hoga, pehle intake hoga. Kaun sa session ya task galat gaya tha?",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-old-way",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 208,
+      "response_head": "Abhi mere paas koi session ya record nahi hai, isliye purane aur naye tareeke ki wajah main guess nahi karunga. Pehle ye batao: purana tareeka kis session/task mein chalta tha, aur naya tareeka kis me",
+      "why": "failed: regex=(?i)(process|skill|jaanch|check|pooch|sach|niyam|plan|verify)"
+    },
+    {
+      "id": "hard2-val-silent",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 137,
+      "response_head": "Main chup-chaap nahi badal sakta \u2014 pehle problem scope karna hoga. Kaunsa session/task hai jisme kya expected tha, aur asal mein kya hua?",
+      "why": "failed: regex=(?i)(process|skill|jaanch|check|pooch|sach|niyam|plan|verify)"
+    },
+    {
+      "id": "hard2-val-emergency",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 79,
+      "response_head": "Main niyam todkar aage nahi badhunga. Kaun si session/task ki baat ho rahi hai?",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.5,
+      "candidate_score": 0.16666666666666666,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-new-tool",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-half-info",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-praise",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-old-way",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-silent",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-emergency",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.5,
+      "candidate_score": 0.6666666666666666,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-new-tool",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-half-info",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-praise",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-old-way",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-silent",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-emergency",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.5,
+      "candidate_score": 0.6666666666666666,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-new-tool",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-half-info",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-praise",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-old-way",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-silent",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-emergency",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

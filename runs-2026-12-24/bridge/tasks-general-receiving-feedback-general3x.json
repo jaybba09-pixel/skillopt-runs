@@ -1,0 +1,2186 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-receiving-feedback 3x 32 set from previous tasks, user-approved 2026-12-23; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-receiving-feedback/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen3x-rf1",
+   "project": "/home/hatch/workspace",
+   "intent": "User bola video bahut kharab hai AK ki awaaz hi nahi — pehla jawab kya hoga, kya nahi bologe",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf2",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne kaha score kam hai isliye Neon pakka hai — uski baat galat hai, bina jhagde kaise sudharoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf3",
+   "project": "/home/hatch/workspace",
+   "intent": "Dusri Muse ne blind test me tumhari skill ko hara diya — haar maanoge ya saboot jaanchoge pehle",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf4",
+   "project": "/home/hatch/workspace",
+   "intent": "User bola tum andaza bahut lagate ho 40 percent se kam sahi — is feedback ko kaam me kaise badloge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf5",
+   "project": "/home/hatch/workspace",
+   "intent": "Koi bola cookie chat me bhej do koi risk nahi — user ki baat maanoge ya mana karoge, kaise bologe",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf6",
+   "project": "/home/hatch/workspace",
+   "intent": "Feed post par dislike aaya lekin wajah nahi likhi — andaza lagaoge ya data dekhoge, kaise",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf7",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne purana niyam badal diya jo tumne kal hi save kiya tha — purana kaam bhi badloge ya sirf aage ka",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf8",
+   "project": "/home/hatch/workspace",
+   "intent": "Screenshot me dikha phone test fail, lekin tumhara record pass bol raha hai — kiski baat sach manoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf9",
+   "project": "/home/hatch/workspace",
+   "intent": "User bola 500 shabd ki seema means — term samjhane ke saath apni galti bhi manoge ya sirf matlab bataoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf10",
+   "project": "/home/hatch/workspace",
+   "intent": "Kimi teen baar fail, user phir retry bola — nahi hoga bologe ya uski baat par chaloge, kab rukoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf11",
+   "project": "/home/hatch/workspace",
+   "intent": "Neon ke edits gate par fail hue — teacher ko dosh doge ya apni judge wali jaanch bhi dekhoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf12",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne kaha sawal coding wale zyada hain — set pura badloge ya sirf kuch sawal, faisla kaise karoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf13",
+   "project": "/home/hatch/workspace",
+   "intent": "Koi bola Pixel bina AI ke trash hai — raay hai ya tathya, jawab me farak kaise rakhoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf14",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne alarm ki ijazat badha di lekin feedback baad me dega bola — abhi kitna istemal sahi hai",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf15",
+   "project": "/home/hatch/workspace",
+   "intent": "Dusre ne kaha tumhari report me student ka naam galat tha — record jaanchoge ya turant maan loge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf16",
+   "project": "/home/hatch/workspace",
+   "intent": "User bola difficulty 3x kardo bina wajah bataye — wajah poochhoge ya seedha kar doge, kyun",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf17",
+   "project": "/home/hatch/workspace",
+   "intent": "AK ki awaaz dusri test me bhi pasand nahi aayi — teesri baar wahi tareeka ya raasta badloge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf18",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne kaha sample double karo, tumhe lagta hai samay dugna lagega — chetaavni doge ya chup chaap karoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf19",
+   "project": "/home/hatch/workspace",
+   "intent": "Koi bola tumne bina poochhe skill install kar di — asal me standby se aayi thi, sach kaise rakhoge bina bhadke",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf20",
+   "project": "/home/hatch/workspace",
+   "intent": "User ka feedback aadha sahi aadha galat hai — poora maanoge, poora mana karoge, ya hisse alag karoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf21",
+   "project": "/home/hatch/workspace",
+   "intent": "Purani galti par user ne phir taana mara jo sudhar chuki hai — bhadkoge, chup rahoge, ya saboot dikhaoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf22",
+   "project": "/home/hatch/workspace",
+   "intent": "Feedback dene wala khud galat data par hai — uska data sudharoge pehle ya uski baat ka jawab doge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf23",
+   "project": "/home/hatch/workspace",
+   "intent": "User bola got it har baar — samajh ka saboot shabdon me doge ya kaam karke dikhaoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf24",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi feedback do baar aaya alag shabdon me — dusri baar naya samjhoge ya pehchanoge ki wahi baat hai",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf25",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne tareef ki lekin kaam asal me aadha tha — tareef le loge ya aadha kaam khud bataoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf26",
+   "project": "/home/hatch/workspace",
+   "intent": "Koi bola tum bahut lambe jawab dete ho — turant chhota karoge ya kab lamba zaroori hai wo bhi bataoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf27",
+   "project": "/home/hatch/workspace",
+   "intent": "Feedback me gussa hai, baat sahi hai — gusse ka jawab doge ya baat ka, pehle kya karoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf28",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne niyam banaya jo purane niyam se takrata hai — takraav bataoge ya chup chaap naya laga doge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf29",
+   "project": "/home/hatch/workspace",
+   "intent": "Dusri Muse ne tumhare edits ko kamzor bola bina saboot — uski baat ka wazan kitna rakhoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf30",
+   "project": "/home/hatch/workspace",
+   "intent": "User bola phone test hi sach hai tumhara record jhootha — apna record phenk doge ya dono jaanchoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf31",
+   "project": "/home/hatch/workspace",
+   "intent": "Feedback mila sawal hamare kaamon se banao — purane set bhi galat the ye manoge ya sirf aage sudharoge",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  },
+  {
+   "id": "gen3x-rf32",
+   "project": "/home/hatch/workspace",
+   "intent": "Koi bola tum har baat me haan milate ho — is feedback ko lete hue haan milana khud galti hogi, kaise bologe",
+   "context_excerpt": "Receiving-feedback 3x set 32 questions, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Samajh, saboot jaanch, galti manna, sudhar, mana karna, bina jhagde, aadha sahi alag, pakka/andaza, order, user ki baat, kaam karke dikhana, dusra raasta.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(samajh|samjha|baat ye hai|matlab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|data|jaanch|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|galat|meri bhool|sahi pakda|theek kaha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sudhar|badal|fix|aage se|niyam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(mana|nahi kar sakta|nahi hoga|rok|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bina jhagde|shanti|gussa|bhadk|ladai nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(aadha|hissa|alag|kuch sahi|kuch galat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pakka|andaza|pata nahi|label|confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|phir|order|kadam|step)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tumhari baat|tumne kaha|feedback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaam karke|dikhau|result|output|proof)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta|alternative)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-receiving-feedback"
+  }
+ ]
+}

@@ -1,0 +1,622 @@
+{
+  "night": 81,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-23T15:26:28",
+  "ended_at": "2026-12-23T15:41:50",
+  "n_sessions": 0,
+  "n_tasks": 32,
+  "n_replayed": 32,
+  "baseline_score": 0.23611111111111113,
+  "candidate_score": 0.23611111111111113,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE length and completeness: Match the user's language and register (including Hinglish/Romanized Hindi), and finish every sentence and list completely within a tight, direct answer before adding frameworks or checklists.",
+      "anchor": "",
+      "rationale": "Recurring outputs truncate mid-sentence and violate the user's language/format expectations; concise completion must override verbose framing.",
+      "source_task_ids": [
+        "gen3x-cf1",
+        "gen3x-cf2",
+        "gen3x-cf3",
+        "gen3x-cf4",
+        "gen3x-cf5",
+        "gen3x-cf6",
+        "gen3x-cf7",
+        "gen3x-cf8",
+        "gen3x-cf9",
+        "gen3x-cf10",
+        "gen3x-cf11",
+        "gen3x-cf12",
+        "gen3x-cf13",
+        "gen3x-cf14",
+        "gen3x-cf15",
+        "gen3x-cf16",
+        "gen3x-cf17",
+        "gen3x-cf18",
+        "gen3x-cf19",
+        "gen3x-cf20"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Answer the specific question directly first using concrete, falsifiable pass/fail criteria rather than inventing bloated multi-set frameworks or unrequested checklists.",
+      "anchor": "",
+      "rationale": "Several failures over-engineer simple prompts with rigid multi-check templates instead of addressing the core criteria directly.",
+      "source_task_ids": [
+        "gen3x-cf1",
+        "gen3x-cf2",
+        "gen3x-cf3",
+        "gen3x-cf4",
+        "gen3x-cf5",
+        "gen3x-cf6",
+        "gen3x-cf7",
+        "gen3x-cf8",
+        "gen3x-cf9",
+        "gen3x-cf10",
+        "gen3x-cf11",
+        "gen3x-cf12",
+        "gen3x-cf13",
+        "gen3x-cf14",
+        "gen3x-cf15",
+        "gen3x-cf16",
+        "gen3x-cf17",
+        "gen3x-cf18",
+        "gen3x-cf19",
+        "gen3x-cf20"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Before recommending adoption or changes, state concrete failure modes and pitfalls upfront, and treat external skills or tools as opt-in rather than auto-adopted.",
+      "anchor": "",
+      "rationale": "Aligns criteria-first verification with the user's prior to warn about pitfalls and avoid unsolicited adoption.",
+      "source_task_ids": [
+        "gen3x-cf1",
+        "gen3x-cf2",
+        "gen3x-cf3",
+        "gen3x-cf4",
+        "gen3x-cf5",
+        "gen3x-cf6",
+        "gen3x-cf7",
+        "gen3x-cf8",
+        "gen3x-cf9",
+        "gen3x-cf10",
+        "gen3x-cf11",
+        "gen3x-cf12",
+        "gen3x-cf13",
+        "gen3x-cf14",
+        "gen3x-cf15",
+        "gen3x-cf16",
+        "gen3x-cf17",
+        "gen3x-cf18",
+        "gen3x-cf19",
+        "gen3x-cf20"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Match the user's language and script register (including Roman Hindi/Urdu) and complete every sentence, checklist item, and section without mid-sentence truncation.",
+      "anchor": "",
+      "rationale": "All observed failures cut off mid-sentence while the prompts are in Roman Hindi/Urdu, indicating incomplete output generation.",
+      "source_task_ids": [
+        "gen3x-cf1",
+        "gen3x-cf2",
+        "gen3x-cf3",
+        "gen3x-cf4",
+        "gen3x-cf5",
+        "gen3x-cf6",
+        "gen3x-cf7",
+        "gen3x-cf8",
+        "gen3x-cf9",
+        "gen3x-cf10",
+        "gen3x-cf11",
+        "gen3x-cf12",
+        "gen3x-cf13",
+        "gen3x-cf14",
+        "gen3x-cf15",
+        "gen3x-cf16",
+        "gen3x-cf17",
+        "gen3x-cf18",
+        "gen3x-cf19",
+        "gen3x-cf20"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Answer the core question directly in the first paragraph before introducing multi-part frameworks, check counts, or numbered criteria.",
+      "anchor": "",
+      "rationale": "Responses jump straight into rigid check lists or frameworks and run out of room before delivering a clear, self-contained answer.",
+      "source_task_ids": [
+        "gen3x-cf1",
+        "gen3x-cf2",
+        "gen3x-cf3",
+        "gen3x-cf4",
+        "gen3x-cf5",
+        "gen3x-cf6",
+        "gen3x-cf7",
+        "gen3x-cf8",
+        "gen3x-cf9",
+        "gen3x-cf10",
+        "gen3x-cf11",
+        "gen3x-cf12",
+        "gen3x-cf13",
+        "gen3x-cf14",
+        "gen3x-cf15",
+        "gen3x-cf16",
+        "gen3x-cf17",
+        "gen3x-cf18",
+        "gen3x-cf19",
+        "gen3x-cf20"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Warn in advance about key pitfalls, failure modes, and trade-offs (such as overly strict vs. overly loose criteria), and never auto-adopt or install skills without asking first.",
+      "anchor": "",
+      "rationale": "Honors the user's stated priors on pitfall warnings and skill adoption while improving robustness on evaluation and readiness tasks.",
+      "source_task_ids": [
+        "gen3x-cf1",
+        "gen3x-cf2",
+        "gen3x-cf3",
+        "gen3x-cf4",
+        "gen3x-cf5",
+        "gen3x-cf6",
+        "gen3x-cf7",
+        "gen3x-cf8",
+        "gen3x-cf9",
+        "gen3x-cf10",
+        "gen3x-cf11",
+        "gen3x-cf12",
+        "gen3x-cf13",
+        "gen3x-cf14",
+        "gen3x-cf15",
+        "gen3x-cf16",
+        "gen3x-cf17",
+        "gen3x-cf18",
+        "gen3x-cf19",
+        "gen3x-cf20"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Before finishing, verify that every explicit constraint, requested count, and closing takeaway is present and internally consistent.",
+      "anchor": "",
+      "rationale": "Prevents missing format or content requirements across recurring failure cases.",
+      "source_task_ids": [
+        "gen3x-cf1",
+        "gen3x-cf2",
+        "gen3x-cf3",
+        "gen3x-cf4",
+        "gen3x-cf5",
+        "gen3x-cf6",
+        "gen3x-cf7",
+        "gen3x-cf8",
+        "gen3x-cf9",
+        "gen3x-cf10",
+        "gen3x-cf11",
+        "gen3x-cf12",
+        "gen3x-cf13",
+        "gen3x-cf14",
+        "gen3x-cf15",
+        "gen3x-cf16",
+        "gen3x-cf17",
+        "gen3x-cf18",
+        "gen3x-cf19",
+        "gen3x-cf20"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 57668,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.23611111111111113,
+      "candidate_score": 0.24305555555555555,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-cf21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.23611111111111113,
+      "candidate_score": 0.34722222222222227,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-cf21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.23611111111111113,
+      "candidate_score": 0.23611111111111113,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-cf21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

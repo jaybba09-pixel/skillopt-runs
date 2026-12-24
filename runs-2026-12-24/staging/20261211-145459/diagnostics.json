@@ -1,0 +1,147 @@
+{
+  "night": 41,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard3-val-ember-after",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 500,
+      "response_head": "Samajh gaya \u2014 15 Dec ke baad Ember ka free khatm ho raha hai, tum student ho aur paisa bhi kam hai, isliye tum koi aisa rasta dhoondhna chahte ho jo tumhara kaam chala de aur budget ke andar bhi rahe.",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-ludo-online",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1018,
+      "response_head": "Samajh gaya \u2014 tum online Ludo mein dice ko apne favour mein control karne ka rasta dhoondh rahe ho, lekin har baar atak ja rahe ho kyunki server authoritative hai.\n\nMatlab simple shabdon mein: tumhare",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-kiara-video",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1066,
+      "response_head": "Samajh gaya \u2014 Kiara ki beach wali video banani hai, aur ye ek chhota kaam hai, ek hi video, koi lambi series nahi.\n\nAbhi do cheezein tay nahi hain, aur wahi isko adhoora rakhti hain. Ek, photo nahi mi",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-brainhq",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1049,
+      "response_head": "Tum BrainHQ roz 10 minute karke dekhna chahte ho, lekin usse pehle do sawalon ka jawab chahte ho \u2014 asal fayda kitna hota hai, marketing ke daawon se alag, aur agar shuru karo to routine aisi tikau kai",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-shared-memory",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1072,
+      "response_head": "Tum chahte ho ki Muse aur Gemini ek hi shared memory use karein, taaki tum jo baat ek ko batao, dusra bhi usi ko sach maane, aur dono alag-alag, purani ya ulta baat karke takraav na karein. Matlab tum",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-content-lane",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1127,
+      "response_head": "Samajh gaya \u2014 tum dono lanes ek saath nahi chalana chahte kyunki time ek hi hai, isliye pehle kaunsi lane pakadni hai, yehi decide karna hai.\n\nEk taraf hero film hai \u2014 ye tumhara main, bada kaam hai j",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-ember-after",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ludo-online",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-kiara-video",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-brainhq",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-shared-memory",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-content-lane",
+          "tags": [
+            "hard-v3-complex"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

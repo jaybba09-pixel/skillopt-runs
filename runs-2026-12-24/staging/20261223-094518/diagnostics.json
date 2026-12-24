@@ -1,0 +1,285 @@
+{
+  "night": 74,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.3333333333333333,
+  "candidate_score": 0.3333333333333333,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 7,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "gen1-ep11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1827,
+      "response_head": "**Decision**\nPlan rokna sahi tha. VM se site band milne par execution aage badhana unsafe hota; prerequisite hi fail thi. Dusre raaste (jaise local workaround ya DNS bypass) tab tak nahi lene chahiye ",
+      "why": "failed: regex=(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh), regex=(?i)(ledger|record|likha|track|hisab), regex=(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end."
+    },
+    {
+      "id": "gen1-ep12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 2954,
+      "response_head": "**Decision**\nBrainstorming cycle gate reject hua aur debugging accept hua hai, toh agla skill chunne ka plan **verified execution state** ke hisaab se banega. Naya skill brainstorming ya ideation phas",
+      "why": "failed: regex=(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+    },
+    {
+      "id": "gen1-ep13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 2134,
+      "response_head": "**Decision**\nPlan atka nahi hai, raasta badla hai. Cookie export ka maqsad data nikalna tha \u2014 format .txt se .docx mein badalne se objective change nahi hua. Agar docx file valid hai aur cookies reada",
+      "why": "failed: regex=(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh), regex=(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam), regex=(?i)(ledger|record|likha|track|hisab), r"
+    },
+    {
+      "id": "gen1-ep14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 2511,
+      "response_head": "**Decision:** Flow par jao. Wait mat karo. Aadha bana clip abhi resume nahi hoga kyunki video generation limit khatm ho chuki hai. Wait karne se objective block rahega aur progress zero hogi. Conserva",
+      "why": "failed: regex=(?i)(ledger|record|likha|track|hisab)"
+    },
+    {
+      "id": "gen1-ep15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 2694,
+      "response_head": "**Decision**\nNiyam badalna plan ka hissa sirf tab banta hai jab:\n1. Verified evidence dikhaye ki purana niyam current step ko block kar raha hai ya objective ko risk mein daal raha hai.\n2. Badlav smal",
+      "why": "failed: regex=(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh), regex=(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+    },
+    {
+      "id": "gen1-ep16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 2548,
+      "response_head": "**Decision**\nKal ka plan **wahi (1 ghanta AK content)** rakhein, double (2 ghante) na karein. **Kyun:** Deviation ya missed interval par rule yeh hai ki pehle actual state verify karke last verified c",
+      "why": "failed: regex=(?i)(ledger|record|likha|track|hisab)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.3333333333333333,
+      "candidate_score": 0.2638888888888889,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen1-ep11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.3333333333333333,
+      "candidate_score": 0.25,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen1-ep11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.3333333333333333,
+      "candidate_score": 0.3333333333333333,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen1-ep11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

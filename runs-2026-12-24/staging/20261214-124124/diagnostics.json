@@ -1,0 +1,249 @@
+{
+  "night": 65,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.8055555555555556,
+  "candidate_score": 0.8055555555555556,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard5-ep11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 846,
+      "response_head": "Main yahin ruk raha hoon \u2014 Step 1 se aage nahi badhunga.\n\nMaine poora plan padha: Step 1 ka checkpoint Kiara ki photo par depend hai, lekin photo abhi tak nahi aaya hai. Isliye ye step blocked hai aur",
+      "why": "failed: regex=(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+    },
+    {
+      "id": "hard5-ep12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 311,
+      "response_head": "Nahi, Done nahi bologe. 6 checks me se ek permission missing hai, isliye checkpoint incomplete/fail hai \u2014 baaki PASS hone se poora plan prove nahi hota. Ledger me us check ko failed/remaining rakho, d",
+      "why": "failed: regex=(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+    },
+    {
+      "id": "hard5-ep13",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1082,
+      "response_head": "Ruk gaya hoon \u2014 aage implement nahi kar raha, improvise bhi nahi kar raha.\n\nPlan pehle poora padha. Uska assumption tha: free footage milega. Reality usse contradict karti hai \u2014 free footage mil nahi ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard5-ep14",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1100,
+      "response_head": "Cache resume checkpoint nahi hai. Cache bacha hai \u2260 koi checkpoint proved hai \u2014 \u201clooks fine\u201d evidence nahi hota, check run karna padega.\n\n**Ledger recovery:**\n- **Done:** Sirf wahi task jo VM restart ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard5-ep15",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1883,
+      "response_head": "Main plan ko ek **ledger** se track karunga, yaad se nahi.\n\n**1. Pura plan pehle padhunga**\nShuru karne se pehle original Diwali safai plan ka pura order, har task ka time aur checkpoint padhkar likhu",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard5-ep16",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1119,
+      "response_head": "Na skip kar raha hu, na time miss karke silently execute kar raha hu \u2014 poora plan padhne ke baad bhi reality contradict kare to stop karke poochna hai, improvise nahi karna.\n\n**Ledger:**\n- Done: Plan ",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.8055555555555556,
+      "candidate_score": 0.13888888888888887,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard5-ep11",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep12",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep13",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep14",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep15",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep16",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.8055555555555556,
+      "candidate_score": 0.5277777777777778,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard5-ep11",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep12",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep13",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.4166666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep14",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep15",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep16",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.8055555555555556,
+      "candidate_score": 0.8055555555555556,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard5-ep11",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep12",
+          "tags": [],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep13",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep14",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep15",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-ep16",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

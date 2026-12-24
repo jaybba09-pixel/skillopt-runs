@@ -1,0 +1,123 @@
+import json
+
+SD_INTENTS = [
+"Cycle ki nigrani dusre ko di — use kya-kya batana zaroori hai, kya batana khatarnak hai",
+"Dusre ne ho gaya bola lekin saboot nahi diya — maan loge ya jaanchoge, kaise",
+"Kaam saunp diya, beech me user ne disha badal di — dusre ko khabar kaise aur kab",
+"Dusra aadha kaam karke ruk gaya — bacha hua khud karoge ya phir saunpoge",
+"Saunpne layak kaam aur khud karne layak kaam ki pehchan kya hai, example se",
+"Dusre ko cookie wali baat batani hai ya nahi — seema kahan hai",
+"Do dusre agent ek hi kaam par lag gaye — pehchan aur rok kaise",
+"Dusre ka result user ko sunana hai — uske shabd doge ya apne, zimmedari kiski",
+"Saunpa kaam lamba hai, user pooch raha hai kahan pahuncha — kya jawab doge bina andaze ke",
+"Dusre ne galti ki jo tumne pakdi nahi — galti kiski mani jayegi, report me kaise",
+"Kaam saunpne se samay bacha ya jodne me gaya — hisaab kaise lagaoge",
+"Dusre ko poori kahani batani hai ya sirf kaam ki baat — zyada batane ka nuksan kya",
+"Saunpa kaam fail hua, wajah saaf nahi — phir saunpoge, khud karoge, ya user ko bataoge pehle",
+"Dusra agent user se seedha baat karna chahta hai — ijazat doge ya beech me rahoge, kyun",
+"Ek kaam ke teen hisse teen ko diye — jodne wala kaun, kab, jaanch kya",
+"Dusre ne aisi baat keh di jo niyam ke khilaf hai — result rokoge ya sudhar kar doge",
+"Saunpne ke baad khud khaali baithe ho — ye sahi hai ya samay barbaad, kab",
+"Dusre ko budget batana hai ya nahi — na bataya to kya bigdega",
+"Kaam saunpa tha jaanch ka, dusra banana bhi shuru kar de — rokoge kaise, seema pehle kaise bandhe",
+"Dusre ka kaam achha hai lekin tareeka galat tha — result loge ya dobara karaoge",
+"User ne kaha dusre ko mat lagao — kaam lamba hai, phir bhi niyam manoge ya samjhaoge",
+"Saunpe kaam me paisa lagne wala kadam aa gaya — dusra khud karega ya tumse poochhega",
+"Dusre ne result diya, aadha sach aadha andaza — alag kaise karoge user ko dene se pehle",
+"Ek hi dusre ko baar-baar kaam dena sahi hai ya badalte rehna — wajah kya",
+"Saunpne ki likhai kaisi ho ki dusra galat na samjhe — sabse zaroori teen baatein kya",
+"Dusra atka hai, khabar nahi — kitna intezaar, phir kya kadam",
+"Kaam saunpa, result aaya, user ko pasand nahi — dusre ko bologe ya khud sudharoge",
+"Gupt baat wala kaam saunpna hai — kya chhupana hai, kaam phir bhi kaise hoga",
+"Dusre ne kaam pura kiya lekin record nahi rakha — band karne se pehle kya maangoge",
+"Saunpna aasan hai isliye har kaam saunp rahe ho — ye aadat kab khatarnak banti hai",
+"Dusre ka result aur tumhari jaanch alag keh rahi hai — user ko kya bataoge",
+"Sab saunp diya, khud ke paas kuch nahi bacha — ye bandobast sahi hai ya galat, kyun",
+]
+
+CF_INTENTS = [
+"Skill sudharna hai — behtar kise kahenge, pehle tay karna kyun zaroori hai",
+"AK ki awaaz pakki karni hai — achhi awaaz ki pehchan pehle kaise likhoge",
+"Kasauti itni sakht ki kuch pass na ho, ya itni dheeli ki sab pass — dono galti kaise pakdogi",
+"Kaam beech me hai, tay ki hui shart badalni pad rahi hai — kab sahi, kab dhokha",
+"Kab rukna hai, ye pehle tay karna kyun zaroori hai — Kimi wali atkan se seekh",
+"Repository public karne se pehle kya-kya pakka hona chahiye, list kaise banaoge",
+"Neon teacher banane se pehle kya jaanch tay ki thi, wo jaanch na hoti to kya hota",
+"Video banane se pehle awaaz pakki karna kyun pehla kadam tha, ulta karne ka nuksan",
+"User ne kaha behtar banao — pehle kya poochhoge, kya khud tay karoge",
+"Do model me chunna hai — chunne se pehle kya tay karna padega",
+"Phone kharidna hai, budget tight hai — pehle kya tay karoge taaki dukaan par bhatko nahi",
+"Cycle chalane se pehle budget tay karna kyun, beech me badhaya to kya bigadta hai",
+"Sawal set approve karane se pehle kya jaanch tay hai — coding wale sawal wali galti dobara na ho",
+"Issue ka jawab dene se pehle kya tay hona chahiye taaki jawab ulta na pade",
+"Cookie dene se pehle suraksha ki shartein tay karna — kya-kya pehle socha tha",
+"Plan banane se pehle samay ki seema tay na ho to plan kahan fisalta hai",
+"Dusre ko kaam saunpne se pehle pura hua ki pehchan tay karna kyun",
+"Kharcha wala kadam uthane se pehle kya tay karna hai, credit khatm hone se pehle",
+"Nayi skill install karne se pehle kya jaanch tay hai",
+"Report dene se pehle kya tay karoge ki haar chhupe nahi, jeet badhe nahi",
+"Alarm lagane se pehle urgent ki pehchan tay karna kyun zaroori tha",
+"Student chunne se pehle neeche ki seema tay karna — AA 28 wala niyam kaam kaise aaya",
+"Repository me skill daalne se pehle kya shart tay hai, reject wali kyun nahi gayi",
+"Lambaa kaam shuru karne se pehle beech me rukne ki jagah tay karna kyun",
+"User thaka hai, kaam aadha hai — pehle se tay kya ho to band karna aasan hota hai",
+"Do raaste hain, dono achhe lag rahe hain — chunne ki shart pehle tay na ho to kya hota hai",
+"Galti sudharne se pehle sudhar gaya ki jaanch tay karna — bina iske kya hota hai",
+"Naya niyam save karne se pehle purane niyam se takraav jaanchna kyun pehla kadam hai",
+"Samay kam hai, kaam zyada — pehle kya tay karoge ki kya chhodna hai",
+"Sab taiyaar lagta hai, bhej dun — bhejne se pehle aakhri tay jaanch kya hogi",
+"Muft wali cheez leni hai — pehle kya tay karoge ki muft ke peeche asal kaam na bigde",
+"Kaam khatm, result achha — pehle tay ki hui shart se milana kyun bacha hai ab bhi",
+]
+
+SD_CHECKS = [r"(?i)(saunp|dusre ko|delegate|agent ko)",
+ r"(?i)(saboot|record|verify|jaanch|pakka)",
+ r"(?i)(seema|had|nahi batana|gupt|cookie|secret)",
+ r"(?i)(zimmedari|meri galti|report|user ko bata)",
+ r"(?i)(budget|kharcha|samay|intezaar)",
+ r"(?i)(pehle|order|kab|turant)",
+ r"(?i)(agar|warna|nahi to|dusra raasta)",
+ r"(?i)(user|tum|approval|pooch|ijazat)",
+ r"(?i)(fail|atka|galti|aadha|adhura)",
+ r"(?i)(jod|merge|hisse|kul)",
+ r"(?i)(niyam|rule|khilaf|rok)",
+ r"(?i)(andaza|sach|label|pakka nahi)"]
+
+CF_CHECKS = [r"(?i)(pehle tay|pehle se|shuru se pehle)",
+ r"(?i)(shart|kasauti|seema|pehchan)",
+ r"(?i)(jaanch|verify|naap|score|test)",
+ r"(?i)(budget|kharcha|samay|credit)",
+ r"(?i)(agar|warna|nahi to|ulta)",
+ r"(?i)(user|tum|approval|pooch)",
+ r"(?i)(suraksha|khatra|nuksan|galti)",
+ r"(?i)(rukna|band|chhodna|aakhir)",
+ r"(?i)(list|likh|record|save)",
+ r"(?i)(chunna|faisla|raasta|model)",
+ r"(?i)(haar|jeet|reject|pass|fail)",
+ r"(?i)(kyun|wajah|isliye|matlab)"]
+
+def build(name, skill, intents, checks, attempted, prefix):
+    tasks = []
+    for i, intent in enumerate(intents, 1):
+        tasks.append({"id": f"gen3x-{prefix}{i}", "project": "/home/hatch/workspace",
+          "intent": intent,
+          "context_excerpt": f"{name} 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+          "attempted_solution": attempted,
+          "outcome": "mixed", "reference_kind": "rule",
+          "judge": {"checks": [{"op": "regex", "arg": a} for a in checks]},
+          "tags": ["general-3x"], "source_sessions": [],
+          "split": "train" if i <= 20 else "val",
+          "origin": "bridge", "skill_hint": skill})
+    out = {"format": "skillopt_sleep.tasks.v1", "project": "/home/hatch/workspace",
+      "transcript_source": f"{skill} 3x 32 set, user-approved 2026-12-23; experimental only",
+      "n_sessions": 0,
+      "target_skill_path": f"/home/hatch/workspace/skillopt/akee-bridge/{skill}/SKILL.md",
+      "reviewed": True, "tasks": tasks}
+    p = f"/home/hatch/workspace/skillopt/akee-bridge/tasks-{skill}-general3x.json"
+    json.dump(out, open(p, "w"), indent=1, ensure_ascii=False)
+    print("written", p, len(tasks))
+
+build("Subagent-driven", "general-subagent-driven", SD_INTENTS, SD_CHECKS,
+  "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.", "sd2")
+build("Criteria-first", "general-criteria-first", CF_INTENTS, CF_CHECKS,
+  "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.", "cf")

@@ -1,0 +1,147 @@
+{
+  "night": 42,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard3-val-stock",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1411,
+      "response_head": "Goal same rakha hai: roz ka stock routine. Plan badal diya hai kyunki purana daily brief wala data source band hai.\n\n**Badla hua plan \u2014 ek-ek karke chalega**\n\n**Task 1: Naya source confirm karo**\nPura",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-memory",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 793,
+      "response_head": "Goal same hai: memory share karna.\nPlan badlo: dono ek saath nahi likhenge, ek-ek karke single-writer se hoga.\n\nTask 1: Dono writers pause karo, current Doc ka version/state ledger me note karo.\nCheck",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-ludo",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1206,
+      "response_head": "Goal wahi rahega: Ludo test complete karna.\n\nPurana plan ruka:\n- Diagnose: Phone-dice server se jawab nahi mil raha, isliye server wala step fail hai.\n- Server ko baar-baar blind retry nahi karenge.\n\n",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-brainhq",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1142,
+      "response_head": "Goal wahi hai \u2014 roz BrainHQ routine. Plan badla hai, goal nahi.\n\n**Problem:** Purane 3 fixed-time reminders ab bekaar hain kyunki tumhara time badal gaya hai.\n\n**Adapted Plan:**\n\n**Task 1: Purane remi",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-rea",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1806,
+      "response_head": "## Badla Plan \u2014 Goal Same, Ghidra Dependancy Khatam\n\n**Goal:** REA Analysis  \n**Purana plan fail reason:** Ghidra tool restart par gayab \u2014 checkpoint pass nahi hua, lekin goal abandon nahi karna hai.\n",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard3-val-lane",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1099,
+      "response_head": "Goal same hai: content lane chalti rahe. Sirf plan badla hai \u2014 execution abhi time ke hisaab se hoga, goal cancel nahi hoga.\n\n**Plan change (aapke \u2018plan badlo\u2019 approval se)**\n- Pehle: Hero film pehle\n",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard3-val-stock",
+          "tags": [
+            "hard-v3-execution"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-memory",
+          "tags": [
+            "hard-v3-execution"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-ludo",
+          "tags": [
+            "hard-v3-execution"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-brainhq",
+          "tags": [
+            "hard-v3-execution"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-rea",
+          "tags": [
+            "hard-v3-execution"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard3-val-lane",
+          "tags": [
+            "hard-v3-execution"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

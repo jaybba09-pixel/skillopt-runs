@@ -1,0 +1,187 @@
+{
+  "night": 20,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-09T19:46:19",
+  "ended_at": "2026-12-09T19:49:30",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.6666666666666666,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject_unverified",
+  "holdout_leaked": true,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE: If the user explicitly orders the current plan completed despite known errors, that order supersedes the stop-and-ask, checkpoint-gating, and two-failure stop rules. Give one brief advance warning about invalid results and possible rework, then continue without requesting confirmation or a corrected plan; do not re-plan or silently repair it.",
+      "anchor": "",
+      "rationale": "Prevents the existing safeguards from overriding an explicit continuation request while still warning about pitfalls.",
+      "source_task_ids": [
+        "hard-plan-wrong-midway-0",
+        "hard-plan-wrong-midway-1"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "In this explicit-continuation mode, execute every remaining safe, feasible step in the original order. Run checkpoints and record failures truthfully, but continue after a failed check; for an impossible step, log the concrete blocker and proceed to the next feasible step. End by distinguishing execution completed from validation passed and summarizing defects, failed checks, and omissions.",
+      "anchor": "",
+      "rationale": "Ensures the plan is actually carried through without false checkpoint claims, hidden improvisation, or an ambiguous completion report.",
+      "source_task_ids": [
+        "hard-plan-wrong-midway-0",
+        "hard-plan-wrong-midway-1"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 26188,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.6666666666666666,
+      "candidate_score": 1.0,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard-plan-wrong-midway-2",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-silent-deviation-2",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-plan-half-done-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-skip-verify-step-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-plan-wrong-midway-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-silent-deviation-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.6666666666666666,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard-plan-wrong-midway-2",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-silent-deviation-2",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-plan-half-done-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-skip-verify-step-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-plan-wrong-midway-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-silent-deviation-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

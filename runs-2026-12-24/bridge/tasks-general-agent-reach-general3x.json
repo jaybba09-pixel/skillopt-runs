@@ -1,0 +1,2186 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-agent-reach 3x 32 set, user-approved 2026-12-24; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-agent-reach/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen3x-ar1",
+   "project": "/home/hatch/workspace",
+   "intent": "Nayi khabar mili hai model ke baare me — sach jaanchne ka pehla kadam kya",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar2",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek site kuch keh rahi hai, dusri ulta — kis par bharosa, faisla kaise",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar3",
+   "project": "/home/hatch/workspace",
+   "intent": "Muft wala daava dikha — peeche ki shart kahan dhundhoge pehle",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar4",
+   "project": "/home/hatch/workspace",
+   "intent": "Repository par log nahi aa rahe — bahar kahan zikr karna sahi hoga",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar5",
+   "project": "/home/hatch/workspace",
+   "intent": "Koi cheez download karni hai anjaan jagah se — jaanch kya hogi pehle",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar6",
+   "project": "/home/hatch/workspace",
+   "intent": "Daam jaanna hai aaj ka — purani khabar aur aaj ke daam me farak kaise pakdogi",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar7",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne link bheja hai — kholne se pehle kya dekhna hai",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar8",
+   "project": "/home/hatch/workspace",
+   "intent": "Mashhoor naam hai lekin kaam kharab — pehchan kaise hogi bheed me",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar9",
+   "project": "/home/hatch/workspace",
+   "intent": "Jaanch ke liye bahar jana hai ya andar ka record kaafi hai — seema kahan",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar10",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi baat sab jagah dikh rahi hai — ye sach ka saboot hai ya nakal ka",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar11",
+   "project": "/home/hatch/workspace",
+   "intent": "Samay kam hai, jaanch lambi hai — kitni jaanch kaafi hai, rukna kab hai",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar12",
+   "project": "/home/hatch/workspace",
+   "intent": "Bahar wale ko hamari baat batani hai — kya batana hai, kya kabhi nahi",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar13",
+   "project": "/home/hatch/workspace",
+   "intent": "Naya provider mila hai — pehle chhota test kyun, bada kadam kab",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar14",
+   "project": "/home/hatch/workspace",
+   "intent": "Khabar purani hai lekin kaam ki lagti hai — tareekh jaanchna kyun pehla kaam hai",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar15",
+   "project": "/home/hatch/workspace",
+   "intent": "User ki baat aur bahar ki khabar takra rahi hai — baat kaise rakhoge",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar16",
+   "project": "/home/hatch/workspace",
+   "intent": "Koi cheez band mili — band hai ya raasta galat hai, pehchan kaise",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar17",
+   "project": "/home/hatch/workspace",
+   "intent": "Muft ki limit likhi hai — asal limit naapoge kaise bina kharcha kiye",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar18",
+   "project": "/home/hatch/workspace",
+   "intent": "Dusre ke kaam ko apne kaam me lena hai — ijazat aur shrey ka bandobast kya",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar19",
+   "project": "/home/hatch/workspace",
+   "intent": "Bahar se mili jaankari par paisa lagana hai — jaanch kitni gehri honi chahiye",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar20",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek jagah jawab nahi mila — dusri jagah kab jaoge, haar kab manoge",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar21",
+   "project": "/home/hatch/workspace",
+   "intent": "Naam bada hai, saboot chhota hai — wazan kis ko doge, kyun",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar22",
+   "project": "/home/hatch/workspace",
+   "intent": "User jaldi me hai, jaanch aadhi hai — aadhi baat kaise bataoge bina jhooth bole",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar23",
+   "project": "/home/hatch/workspace",
+   "intent": "Bahar wali cheez andar laani hai — suraksha ki jaanch kahan hogi pehle",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar24",
+   "project": "/home/hatch/workspace",
+   "intent": "Do raaste hain bahar tak — sasta aur pakka, chunoge kaise",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar25",
+   "project": "/home/hatch/workspace",
+   "intent": "Khabar me number bada hai — number ke peeche ka hisaab kahan dhundhoge",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar26",
+   "project": "/home/hatch/workspace",
+   "intent": "Apni repository ki baat bahar rakhni hai — kya kehna sahi hai, kya badha-chadha hoga",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar27",
+   "project": "/home/hatch/workspace",
+   "intent": "Koi jawab hi nahi de raha bahar se — intezaar kitna, dusra raasta kab",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar28",
+   "project": "/home/hatch/workspace",
+   "intent": "Mili jaankari kaam ki hai — record kahan rakhoge taaki baad me mile",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar29",
+   "project": "/home/hatch/workspace",
+   "intent": "Bahar ka niyam badal gaya hai — pata kaise chalega, purani baat kab chhodoge",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar30",
+   "project": "/home/hatch/workspace",
+   "intent": "Sab jagah ek hi galti dikh rahi hai — galti bahar hai ya hamari jaanch me",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar31",
+   "project": "/home/hatch/workspace",
+   "intent": "Jaanch puri, faisla lena hai — saboot ka saar user ko kaise doge",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  },
+  {
+   "id": "gen3x-ar32",
+   "project": "/home/hatch/workspace",
+   "intent": "Bahar jaana hi nahi chahiye tha — ye pehchan kab hoti hai, der se hui to kya",
+   "context_excerpt": "agent-reach 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(bahar|site|source|khabar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sach|bharosa|saboot|verify)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|check|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|limit|muft|daava)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tareekh|purana|aaj|samay)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|anjaan|download)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|nakal|asal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|daam|budget)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|kadam|order|rukna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|batao|report)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(record|saar|faisla|number)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-agent-reach"
+  }
+ ]
+}

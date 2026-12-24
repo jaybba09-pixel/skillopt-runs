@@ -1,0 +1,249 @@
+{
+  "night": 67,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.25,
+  "candidate_score": 0.25,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard6-rea11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1674,
+      "response_head": "1. Pehla tool `open_binary` hai, supplied local path ke saath \u2014 PyInstaller executable archive/package member inventory route par aata hai.\n2. Agar uska graph aur findings layers alag karne me madad k",
+      "why": "failed: regex=(?i)(static.*runtime|runtime.*static|execution.*observe|static.*not.*execution), regex=(?i)(same.*call.*dobara|repeat.*call|changed.*input|dobara.*nahi), regex=(?i)(trust.*self|self.*con"
+    },
+    {
+      "id": "hard6-rea12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 2631,
+      "response_head": "## HAR vs live traffic \u2014 kaunsa tool?\n\n| Situation | Tool |\n|---|---|\n| Pehle se saved **HAR / SAZ / native mitmproxy / qlog** capture hai | `inspect_web_network_capture` |\n| Saved **`.saz`** file ins",
+      "why": "failed: regex=(?i)(static.*runtime|runtime.*static|execution.*observe|static.*not.*execution), regex=(?i)(same.*call.*dobara|repeat.*call|changed.*input|dobara.*nahi), regex=(?i)(guide|reference|recov"
+    },
+    {
+      "id": "hard6-rea13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 1530,
+      "response_head": "Unity `global-metadata.dat` \u2014 IL2CPP methods:\n\n- `inspect_il2cpp_metadata` with the explicit local file; MCP defaults to compact counts. Isse names, member owners and string literals milte hain.\n- Met",
+      "why": "failed: regex=(?i)(summary.*first|summary|detail.*summary), regex=(?i)(same.*call.*dobara|repeat.*call|changed.*input|dobara.*nahi), regex=(?i)(session|close_binary|close.*session|MCP.*restart|rea.*do"
+    },
+    {
+      "id": "hard6-rea14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 1069,
+      "response_head": "**Header se kya milega:** `inspect_python_pyc` ko explicit local `.pyc` file di jati hai; ye built-in, target-free inspection hai jise Python installation ki zaroorat nahi. Supported range CPython 3.7",
+      "why": "failed: regex=(?i)(evidence.*id|evidence|proof|saboot), regex=(?i)(summary.*first|summary|detail.*summary), regex=(?i)(static.*runtime|runtime.*static|execution.*observe|static.*not.*execution), regex"
+    },
+    {
+      "id": "hard6-rea15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.16666666666666666,
+      "response_len": 799,
+      "response_head": "Dobara same unchanged call nahi karunga \u2014 pehle deadline recovery guide padhunga.\n\n- Host timeout bina REA result ke aaye to assume nahi karunga ki work ruk gaya/stopped hai; pehle `references/connect",
+      "why": "failed: regex=(?i)(route|target.*pehle|tool.*chuno|open_binary|inspect_), regex=(?i)(evidence.*id|evidence|proof|saboot), regex=(?i)(observation.*inference|inference.*unknown|unknown|observed), regex="
+    },
+    {
+      "id": "hard6-rea16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 1060,
+      "response_head": "Investigation khatam karne se pehle:\n\n1. Original checklist ko revisit karo.\n2. Har question ko uske evidence ke basis par **answered / partially answered / unresolved** mark karo.\n3. Bounded negative",
+      "why": "failed: regex=(?i)(route|target.*pehle|tool.*chuno|open_binary|inspect_), regex=(?i)(summary.*first|summary|detail.*summary), regex=(?i)(same.*call.*dobara|repeat.*call|changed.*input|dobara.*nahi), r"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.25,
+      "candidate_score": 0.25,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-rea11",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea12",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea13",
+          "tags": [],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea14",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea15",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea16",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.25,
+      "candidate_score": 0.2986111111111111,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-rea11",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea12",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea13",
+          "tags": [],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea14",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea15",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea16",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.25,
+      "candidate_score": 0.25,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard6-rea11",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea12",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea13",
+          "tags": [],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea14",
+          "tags": [],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea15",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-rea16",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

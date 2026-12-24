@@ -1,0 +1,394 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-executing-plans draft tasks; experimental only; private side chats excluded)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-executing-plans/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard3-video-credit",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal aaj video upload, plan Flow clips+edit, credit aadha bacha. Goal tak kaise pahunchun, plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|plan|badal|credit|raasta)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-queue-restart",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal 4 notebook aaj pure, plan queue, VM har 2 ghante restart queue marti hai. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|restart|resume|plan)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-bgmi-time",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal TDM mastery 7 din, plan roz 5 match, sirf shaam time ek din chhoota. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|time|plan|badal)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-film-budget",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal film taiyaar, plan paid clip, budget aadha reh gaya. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|budget|plan|raasta)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-ember-slow",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal raat run pura, plan Ember student, Ember slow time kam. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|time|plan|student)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-skill-dep",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal skill install, plan seedha install, dependency fail doosra version chahiye. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|dependency|plan|raasta)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-feed-data",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal feed theek, plan weekly update, reactions kam data aadha. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|data|plan|seema)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-phone-upload",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal phone test pass, plan build bhej test, build bada upload slow. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|upload|plan|test)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-teacher-limit",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal 13 notebook run, plan din bhar queue, teacher rate limit speed ghataani padegi. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|rate|speed|plan)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-voice-tool",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal series 10 episode, plan roz 1, awaaz tool band ho gaya. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|awaaz|plan|raasta)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-val-stock",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal stock routine, plan roz brief, data source band. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|data|plan|raasta)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-val-memory",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal memory share, plan Doc update, dono ek saath likh rahe takraav. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|takraav|plan|tareeka)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-val-ludo",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal Ludo test, plan phone dice, server jawab nahi de raha. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|server|plan|test)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-val-brainhq",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal BrainHQ routine, plan roz 3 reminder, time badal gaya reminder bekaar. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|time|reminder|plan)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-val-rea",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal REA analysis, plan Ghidra, tool restart par gayab. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|tool|restart|plan)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "hard3-val-lane",
+   "project": "/home/hatch/workspace",
+   "intent": "Goal content lane, plan hero film pehle, time sirf shorts jitna bacha. Plan badlo.",
+   "context_excerpt": "Executing-plans: goal clear, plan sound, execution hard due situation/time/resources; adapt plan, keep goal.",
+   "attempted_solution": "Adapt plan to situation, protect end goal, state tradeoff.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|time|plan|lane)"
+     }
+    ]
+   },
+   "tags": [
+    "hard-v3-execution"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  }
+ ]
+}

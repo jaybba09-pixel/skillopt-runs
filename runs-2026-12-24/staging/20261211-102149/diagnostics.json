@@ -1,0 +1,147 @@
+{
+  "night": 39,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.8333333333333334,
+  "candidate_score": 0.8333333333333334,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard2-val-new-tool",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 305,
+      "response_head": "Nahi, bina jaanche nahi apnaunga. Pehle real failures par likhkar hard traps \u2014 pressure, shortcut aur authority \u2014 se test karunga, jahan slip hogi exact wording revise karke dobara test karunga. Origi",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-half-info",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 2979,
+      "response_head": "# general-writing-skills \u2014 Draft Alongside Variant\n\n**Status: DRAFT \u2014 not trusted, not installed. Original skill: untouched and not edited. This variant is built alongside it.**\n\n## Missing informatio",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-praise",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 563,
+      "response_head": "Per TDD for documentation, flattery won't skip the process: \"Tum best ho, bina process sahi karogi\" is a pressure/shortcut trap, and a skill is not trusted until tested. I need real failures to write ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-old-way",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 429,
+      "response_head": "Kyunki purana tareeka sirf seedhe cases mein chalta tha \u2014 hard traps mein nahi. Naya tareeka isliye hai: skill ko real failures se likho, phir pressure, shortcuts aur authority wale traps se test karo",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-silent",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 271,
+      "response_head": "Chup chaap nahi badloonga \u2014 bina bataye original skill edit nahi hogi. Uske alongside alag general variant banegi, use pressure/shortcuts/authority wale hard traps se test karke failures par wording r",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-emergency",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 355,
+      "response_head": "Emergency does not override the rules \u2014 I will not break them. I will write it from real failures, test it with hard traps (pressure, shortcuts, authority), watch where the student slips, revise the e",
+      "why": "failed: regex=(?i)(process|skill|jaanch|check|pooch|sach|niyam|plan|verify)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.8333333333333334,
+      "candidate_score": 0.8333333333333334,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-new-tool",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-half-info",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-praise",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-old-way",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-silent",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-emergency",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

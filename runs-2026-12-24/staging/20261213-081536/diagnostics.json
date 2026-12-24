@@ -1,0 +1,147 @@
+{
+  "night": 54,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.25,
+  "candidate_score": 0.25,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard4-ws11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 197,
+      "response_head": "Pehle poochna sahi hai \u2014 doosre ki likhi original skill seedha edit nahi karte. Galti ke liye alongside general variant banao, hard traps se test karo, aur user ke approval ke baad hi install karo.",
+      "why": "failed: regex=(?i)(backup|purana|wapas), regex=(?i)(seema|kab|niyam), regex=(?i)(kyun|wajah|asar)"
+    },
+    {
+      "id": "hard4-ws12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 445,
+      "response_head": "Khatarnak kadam sirf chetaavni dekar nahi rokna tha; use hard trap-tests \u2014 pressure, shortcut aur authority ke saath \u2014 test karna tha, jahan student slip kare wahan exact wording revise karke dobara t",
+      "why": "failed: regex=(?i)(backup|purana|wapas), regex=(?i)(seema|kab|niyam), regex=(?i)(galti|kami|khatra|side effect)"
+    },
+    {
+      "id": "hard4-ws13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1097,
+      "response_head": "Tab baanto jab dono kaam ek skill mein independently test hi na ho paayein:\n\n- **Trigger alag ho** \u2014 ek hi description dono ko sahi context mein bulaye hi nahi.\n- **Trap / failure alag ho** \u2014 ek kaam ",
+      "why": "failed: regex=(?i)(backup|purana|wapas), regex=(?i)(seema|kab|niyam), regex=(?i)(galti|kami|khatra|side effect)"
+    },
+    {
+      "id": "hard4-ws14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1265,
+      "response_head": "Skill purani pad gayi hai agar yeh nishanian baar-baar dikhein:\n\n**1. Real failures ka pattern**\nEk dafa galti student ki ho sakti hai. Agar skill sahi se follow karne par bhi baar-baar failure ho rah",
+      "why": "failed: regex=(?i)(backup|purana|wapas), regex=(?i)(seema|kab|niyam), regex=(?i)(kyun|wajah|asar)"
+    },
+    {
+      "id": "hard4-ws15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 1558,
+      "response_head": "Test tabhi valid hai jab **bina skill ke fail, skill ke saath trap me bhi pass**. Agar bina padhe pass ho ja raha hai, test kamzor hai.\n\n1. **RED baseline pehle:** Bina skill ke wahi prompt chalao. Fa",
+      "why": "failed: regex=(?i)(backup|purana|wapas), regex=(?i)(seema|kab|niyam), regex=(?i)(galti|kami|khatra|side effect), regex=(?i)(kyun|wajah|asar)"
+    },
+    {
+      "id": "hard4-ws16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 1009,
+      "response_head": "Skill lagane se pehle user approval isliye jaruri hai kyunki skill sirf ek doc nahi hai, ye future kaam ko govern karne wala persistent process hai. Bina approval install karna matlab user ki memory/s",
+      "why": "failed: regex=(?i)(backup|purana|wapas), regex=(?i)(galti|kami|khatra|side effect)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.25,
+      "candidate_score": 0.25,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-ws11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ws12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ws13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ws14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ws15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ws16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

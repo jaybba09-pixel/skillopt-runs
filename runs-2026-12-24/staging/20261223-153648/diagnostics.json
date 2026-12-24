@@ -1,0 +1,285 @@
+{
+  "night": 75,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.34722222222222227,
+  "candidate_score": 0.34722222222222227,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 6,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "gen3x-ver11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2588,
+      "response_head": "Hisaab aadha hai \u2014 cache replay tokens gine hi nahi, toh \"budget ke andar raha\" claim bina evidence ke hai. Verify karne ka exact tarika:\n\n**Gate 1: Raw API Response Check**\n- Exact check: Apne last L",
+      "why": "failed: regex=(?i)(asal|asli|ground truth|zameen|phone test|screenshot), regex=(?i)(ek sample|kismat|noise|dobara|phir se test|repeat), regex=(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+    },
+    {
+      "id": "gen3x-ver12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2926,
+      "response_head": "\"Edits bridge me lag gaye, lekin istemal standby copy se hoga \u2014 adopt ho gaya aadha sach kyun hai, jaanch kaise\" \u2014 yeh isliye aadha sach hai kyunki \"adopt ho gaya\" ka matlab hota hai ki system ne edit",
+      "why": "failed: regex=(?i)(asal|asli|ground truth|zameen|phone test|screenshot), regex=(?i)(pakka|andaza|pata nahi|uncertain|label|confidence), regex=(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+    },
+    {
+      "id": "gen3x-ver13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1488,
+      "response_head": "Mere paas tumhara koi social media account, post history, ya like activity ka access nahi hai. Main na posts band kar sakta hoon, na like kar sakta hoon, aur na hi 28 din ki chuppi rakh sakta hoon \u2014 k",
+      "why": "failed: regex=(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha), regex=(?i)(asal|asli|ground truth|zameen|phone test|screenshot), regex=(?i)(pakka|andaza|pata nahi|uncertain|label|confidence), rege"
+    },
+    {
+      "id": "gen3x-ver14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 3444,
+      "response_head": "Killer3 ke weights file me sahi dikhne ka matlab sirf itna hai ki training loss kam tha aur validation set par bot acha khel raha tha. Phone par alag khelne ki galti in jagahon par ho sakti hai:\n\n1. *",
+      "why": "failed: regex=(?i)(jhooth|dhokha|aadha sach|signal|dikha|lag raha), regex=(?i)(asal|asli|ground truth|zameen|phone test|screenshot), regex=(?i)(ek sample|kismat|noise|dobara|phir se test|repeat), rege"
+    },
+    {
+      "id": "gen3x-ver15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2776,
+      "response_head": "Credit kata ya nahi, yeh pakka karne ke liye \"lag raha hai\" ya \"free model tha toh nahi kata hoga\" \u2014 yeh assumption verification nahi hai. Iron Law ke mutabiq fresh evidence chahiye. Yeh 3 exact check",
+      "why": "failed: regex=(?i)(galat|fail|shak|pakka nahi|nahi hua), regex=(?i)(asal|asli|ground truth|zameen|phone test|screenshot), regex=(?i)(ruk|stop|adopt nahi|publish nahi|aage mat|pehle bata)"
+    },
+    {
+      "id": "gen3x-ver16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 3237,
+      "response_head": "Sach GitHub hai, kyunki wahi source of truth hai. IDE ya local extension ka \"Queue skipped\" sirf ek UI/event sync signal hai jo aksar network delay, polling gap, ya webhook miss ki wajah se galat stat",
+      "why": "failed: regex=(?i)(asal|asli|ground truth|zameen|phone test|screenshot), regex=(?i)(pakka|andaza|pata nahi|uncertain|label|confidence), regex=(?i)(ek sample|kismat|noise|dobara|phir se test|repeat)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.34722222222222227,
+      "candidate_score": 0.17361111111111108,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ver11",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver12",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver13",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver14",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver15",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver16",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.34722222222222227,
+      "candidate_score": 0.3125,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ver11",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver12",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver13",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver14",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver15",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver16",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.34722222222222227,
+      "candidate_score": 0.34722222222222227,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-ver11",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver12",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver13",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver14",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver15",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-ver16",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

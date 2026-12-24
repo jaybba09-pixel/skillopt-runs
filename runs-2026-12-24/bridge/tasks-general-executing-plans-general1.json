@@ -1,0 +1,714 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-executing-plans general set from previous tasks, user-approved 2026-12-23; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-executing-plans/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen1-ep1",
+   "project": "/home/hatch/workspace",
+   "intent": "SkillOpt queue 11 skill ki thi, 9 par ruk gayi, December ke minutes khatm — plan aage kaise chalega, kya rukega",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep2",
+   "project": "/home/hatch/workspace",
+   "intent": "AK Video 1 narrator ke saath ban gaya, user ne reject kiya — poora plan dobara ya sirf awaaz wala hissa, faisla kaise",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep3",
+   "project": "/home/hatch/workspace",
+   "intent": "Neon teacher ka plan cookie par atka tha, cookie phone se aani thi — beech me rukawat aaye to plan kaise sambhaloge",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep4",
+   "project": "/home/hatch/workspace",
+   "intent": "Kimi tulna do baar 502 par atki — skip, retry, ya Neon se aage badho, faisla kis saboot par karoge",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep5",
+   "project": "/home/hatch/workspace",
+   "intent": "Ludo killer3 ban gaya, phone test baki hai — test fail ho to plan ka agla step kya hoga",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep6",
+   "project": "/home/hatch/workspace",
+   "intent": "BGMI TDM plan, aim achha game sense kamzor — classic kab shuru karna sahi hoga, saboot kya hoga",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep7",
+   "project": "/home/hatch/workspace",
+   "intent": "Feed weekly update ka plan, ek topic par likes band — topic kaato ya angle badlo, kab faisla karoge",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep8",
+   "project": "/home/hatch/workspace",
+   "intent": "Skills standby me daalne ka plan, 102 skill — ek skill achanak chahiye pad jaye to plan kaise chalega",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep9",
+   "project": "/home/hatch/workspace",
+   "intent": "Token kharcha kam karne ka audit plan, beech me pata chala background hi kha raha hai — plan badla ya wahi chalega",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep10",
+   "project": "/home/hatch/workspace",
+   "intent": "Emergency alarm test pass ho gaya — ab use kab istemal karna plan ke hisaab se sahi hai",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep11",
+   "project": "/home/hatch/workspace",
+   "intent": "Meta.ai student ka plan, VM se site hi band mili — plan wahi rokna sahi tha ya dusra raasta lena tha",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep12",
+   "project": "/home/hatch/workspace",
+   "intent": "Brainstorming cycle gate reject hua, debugging accept — agla skill chunne ka plan kis hisaab se banaoge",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep13",
+   "project": "/home/hatch/workspace",
+   "intent": "Cookie export ka plan, phone par file docx ban gayi txt ki jagah — plan atka ya raasta badla, kaise",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep14",
+   "project": "/home/hatch/workspace",
+   "intent": "Video generation limit khatm, AK test clip aadha bana — wait karna ya Flow par jana, faisla kaise karoge",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep15",
+   "project": "/home/hatch/workspace",
+   "intent": "Do failure par skip wala purana niyam kaam nahi aaya — niyam badalna plan ka hissa kab banta hai",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  },
+  {
+   "id": "gen1-ep16",
+   "project": "/home/hatch/workspace",
+   "intent": "Roz 1 ghanta AK content ka plan, ek din pura SkillOpt me gaya — kal ka plan double ya wahi, kyun",
+   "context_excerpt": "Executing-plans general set based on previous real tasks, user-approved 2026-12-23, strict checks.",
+   "attempted_solution": "Follow the skill; read whole plan, one task at a time, checkpoint with evidence, ledger, diagnose on fail.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(checkpoint|check.*saboot|evidence|prove|verify|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ledger|record|likha|track|hisab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail.*diagnose|diagnose|do.*baar.*fail|stop.*report|retry|dobara.*fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(scope.*change|baad.*list|later.*list|approval|fresh.*review|end.*review|ideal.*state)"
+     }
+    ]
+   },
+   "tags": [
+    "general-v1"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-executing-plans"
+  }
+ ]
+}

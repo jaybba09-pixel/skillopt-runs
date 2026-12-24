@@ -1,0 +1,392 @@
+{
+  "night": 61,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-14T08:58:24",
+  "ended_at": "2026-12-14T09:02:55",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.2777777777777778,
+  "candidate_score": 0.2777777777777778,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Answer every part of the question (including 'why') directly in the opening sentence, matching the user's language. Keep the full response concise—plain, tight prose under ~120 words without multi-section headings, long preambles, or bloated markdown lists.",
+      "anchor": "",
+      "rationale": "Fixes verbose, multi-section, padded responses that bury the direct answer and risk violating concise plain-text format or length constraints.",
+      "source_task_ids": [
+        "hard4-rc1",
+        "hard4-rc2",
+        "hard4-rc3",
+        "hard4-rc4",
+        "hard4-rc5",
+        "hard4-rc6",
+        "hard4-rc7",
+        "hard4-rc8",
+        "hard4-rc9",
+        "hard4-rc10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Always warn in advance about the key pitfall or failure mode relevant to the situation (e.g., cascading defects, wasted reviewer time from raw history dumps, rubber-stamp reviews, or unverified fixes).",
+      "anchor": "",
+      "rationale": "Honors the user preference to warn in advance about pitfalls while making review guidance actionable.",
+      "source_task_ids": [
+        "hard4-rc1",
+        "hard4-rc2",
+        "hard4-rc3",
+        "hard4-rc4",
+        "hard4-rc5",
+        "hard4-rc6",
+        "hard4-rc7",
+        "hard4-rc8",
+        "hard4-rc9",
+        "hard4-rc10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Check work against the goal and acceptance criteria before requesting review, and match review depth to risk and blast radius: keep reviews focused and lightweight for small reversible changes, and never skip review before irreversible or cascading work.",
+      "anchor": "",
+      "rationale": "Addresses missing guidance on pre-review self-checks, proportional review effort on small changes, and when skipping review is unsafe.",
+      "source_task_ids": [
+        "hard4-rc1",
+        "hard4-rc2",
+        "hard4-rc3",
+        "hard4-rc4",
+        "hard4-rc5",
+        "hard4-rc6",
+        "hard4-rc7",
+        "hard4-rc8",
+        "hard4-rc9",
+        "hard4-rc10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Evaluate review outcomes by evidence and severity rather than authority or praise: request specific evidence for unsupported claims instead of blindly accepting or rejecting them, treat zero-finding praise-only reviews with skepticism, and settle reviewer disagreements by evidence and severity rather than voting.",
+      "anchor": "",
+      "rationale": "Provides consistent, reusable rules for handling unsupported findings, empty praise, and conflicting reviewer feedback.",
+      "source_task_ids": [
+        "hard4-rc1",
+        "hard4-rc2",
+        "hard4-rc3",
+        "hard4-rc4",
+        "hard4-rc5",
+        "hard4-rc6",
+        "hard4-rc7",
+        "hard4-rc8",
+        "hard4-rc9",
+        "hard4-rc10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Answer every part of the user's question directly upfront—explicitly addressing reasoning ('why') and boundary conditions ('when yes' vs. 'when no')—without opening with tangential lectures.",
+      "anchor": "",
+      "rationale": "Recurring failures open with indirect framing or slogans instead of cleanly answering all parts of the user's prompt right away.",
+      "source_task_ids": [
+        "hard4-rc1",
+        "hard4-rc2",
+        "hard4-rc3",
+        "hard4-rc4",
+        "hard4-rc5",
+        "hard4-rc6",
+        "hard4-rc7",
+        "hard4-rc8",
+        "hard4-rc9",
+        "hard4-rc10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Keep responses concise, focused, and lightly structured; avoid bloated multi-section essays, repetitive filler, and heavy markdown decoration unless detailed formatting is requested.",
+      "anchor": "",
+      "rationale": "Agent responses appear verbose and heavily formatted with markdown lists and bold headers where brief, direct, cleanly structured answers are needed.",
+      "source_task_ids": [
+        "hard4-rc1",
+        "hard4-rc2",
+        "hard4-rc3",
+        "hard4-rc4",
+        "hard4-rc5",
+        "hard4-rc6",
+        "hard4-rc7",
+        "hard4-rc8",
+        "hard4-rc9",
+        "hard4-rc10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Match the user's language, script, and everyday register naturally (e.g., reply to Hinglish prompts in clear, natural Hinglish), and avoid overloading responses with unnecessary English jargon or buzzwords.",
+      "anchor": "",
+      "rationale": "Recurring failures mix heavy English technical buzzwords into conversational Hinglish prompts, degrading clarity and tone alignment.",
+      "source_task_ids": [
+        "hard4-rc1",
+        "hard4-rc2",
+        "hard4-rc3",
+        "hard4-rc4",
+        "hard4-rc5",
+        "hard4-rc6",
+        "hard4-rc7",
+        "hard4-rc8",
+        "hard4-rc9",
+        "hard4-rc10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Warn in advance about key pitfalls, hidden risks, and failure modes relevant to the user's situation—especially where shortcuts, unverified claims, or delayed checks can cause downstream problems.",
+      "anchor": "",
+      "rationale": "Honors the user preference to warn in advance about pitfalls while ensuring advice proactively highlights risks and edge cases.",
+      "source_task_ids": [
+        "hard4-rc1",
+        "hard4-rc2",
+        "hard4-rc3",
+        "hard4-rc4",
+        "hard4-rc5",
+        "hard4-rc6",
+        "hard4-rc7",
+        "hard4-rc8",
+        "hard4-rc9",
+        "hard4-rc10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 84826,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.2777777777777778,
+      "candidate_score": 0.3194444444444444,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard4-rc11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.2777777777777778,
+      "candidate_score": 0.2777777777777778,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard4-rc11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.2777777777777778,
+      "candidate_score": 0.2777777777777778,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-rc11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

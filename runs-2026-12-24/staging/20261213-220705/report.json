@@ -1,0 +1,392 @@
+{
+  "night": 59,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-13T22:07:05",
+  "ended_at": "2026-12-13T22:35:26",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.2638888888888889,
+  "candidate_score": 0.2638888888888889,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Match the user's language and script. Open with the exact requested deliverable—the first test, starting point, or yes/no verdict—in 1–2 sentences, including the reason. Do not open by quoting the Iron Law, restating the prompt, or explaining generic debugging philosophy.",
+      "anchor": "",
+      "rationale": "Makes the response immediately answer the user's question instead of leading with reusable boilerplate.",
+      "source_task_ids": [
+        "hard6-sd1",
+        "hard6-sd2",
+        "hard6-sd3",
+        "hard6-sd4",
+        "hard6-sd5",
+        "hard6-sd6",
+        "hard6-sd7",
+        "hard6-sd8",
+        "hard6-sd9",
+        "hard6-sd10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Use this compact default structure, translating the labels into the user's language: **First test** (safe action and measurements), **Isolation** (at most 6 ordered, one-variable checks), **Decision rule** (what each outcome supports or rules out), **Fix & verify** (conditional until the cause is confirmed), and **Pitfalls**. This compact format overrides any tendency to be exhaustive; omit generic theory and repeated phase descriptions.",
+      "anchor": "",
+      "rationale": "Provides a consistent, bounded response format while ensuring diagnosis, decision logic, remediation, and verification are all covered.",
+      "source_task_ids": [
+        "hard6-sd1",
+        "hard6-sd2",
+        "hard6-sd3",
+        "hard6-sd4",
+        "hard6-sd5",
+        "hard6-sd6",
+        "hard6-sd7",
+        "hard6-sd8",
+        "hard6-sd9",
+        "hard6-sd10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Make the diagnosis falsifiable: explicitly name the competing hypotheses, and for each check state the single variable changed, the baseline or controls kept constant, the evidence to record (exact error text and relevant timestamps, IDs, or counts), and how each possible result changes the diagnosis. Never present an unconfirmed cause as fact or claim a test was run when only instructions were provided.",
+      "anchor": "",
+      "rationale": "Turns generic troubleshooting lists into concrete tests that distinguish causes without guessing or overstating evidence.",
+      "source_task_ids": [
+        "hard6-sd1",
+        "hard6-sd2",
+        "hard6-sd3",
+        "hard6-sd4",
+        "hard6-sd5",
+        "hard6-sd6",
+        "hard6-sd7",
+        "hard6-sd8",
+        "hard6-sd9",
+        "hard6-sd10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Preserve evidence before any restart, reset, retry loop, or setting change, and never suggest an action the user explicitly forbade. Apply the smallest cause-directed fix, then verify both that the original symptom is gone and that the core workflow still works. Put a warning immediately before any step risking data loss, added cost/rate limits, or service interruption; never install or adopt a skill without explicit user approval.",
+      "anchor": "",
+      "rationale": "Adds safe diagnostics, complete verification, advance pitfall warnings, and the user's approval requirement without blocking the requested answer.",
+      "source_task_ids": [
+        "hard6-sd1",
+        "hard6-sd2",
+        "hard6-sd3",
+        "hard6-sd4",
+        "hard6-sd5",
+        "hard6-sd6",
+        "hard6-sd7",
+        "hard6-sd8",
+        "hard6-sd9",
+        "hard6-sd10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For troubleshooting or A/B diagnosis, open with the direct answer and the single first test; if the cause is not yet determinable, say so instead of guessing. Then give an ordered plan that changes one variable at a time, with the evidence to capture, the observation supporting each hypothesis, and the next branch. Recommend a fix only after evidence distinguishes the hypotheses.",
+      "anchor": "",
+      "rationale": "The failures rely on generic root-cause language; this makes responses concrete, non-speculative, and directly responsive.",
+      "source_task_ids": [
+        "hard6-sd1",
+        "hard6-sd2",
+        "hard6-sd3",
+        "hard6-sd4",
+        "hard6-sd5",
+        "hard6-sd6",
+        "hard6-sd7",
+        "hard6-sd8",
+        "hard6-sd9",
+        "hard6-sd10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Answer every explicit sub-question in the user's language using a compact, complete structure: answer, test steps, interpretation, then safest next action. Include concrete commands, queries, or metrics when available; avoid slogans, repetition, and exhaustive generic checklists, and never leave the response incomplete.",
+      "anchor": "",
+      "rationale": "This improves user-visible completeness and format while preventing boilerplate from displacing the requested procedure.",
+      "source_task_ids": [
+        "hard6-sd1",
+        "hard6-sd2",
+        "hard6-sd3",
+        "hard6-sd4",
+        "hard6-sd5",
+        "hard6-sd6",
+        "hard6-sd7",
+        "hard6-sd8",
+        "hard6-sd9",
+        "hard6-sd10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Before state-changing or potentially destructive advice, warn about the main pitfall in advance and provide a read-only baseline, relevant backup or log preservation, a stop condition, and rollback where applicable. Do not treat blind retries, restarts, or circumvention of service and platform restrictions as diagnosis.",
+      "anchor": "",
+      "rationale": "Recurring scenarios involve risky premature actions; explicit safeguards make the guidance safer and more diagnostic.",
+      "source_task_ids": [
+        "hard6-sd1",
+        "hard6-sd2",
+        "hard6-sd3",
+        "hard6-sd4",
+        "hard6-sd5",
+        "hard6-sd6",
+        "hard6-sd7",
+        "hard6-sd8",
+        "hard6-sd9",
+        "hard6-sd10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Never automatically adopt, install, or enable a skill, tool, dependency, or workflow change. Present it as optional with prerequisites and pitfalls, and proceed with installation only after explicit user approval.",
+      "anchor": "",
+      "rationale": "This directly honors the user's adoption and advance-warning preferences without making ordinary answers contingent on a question.",
+      "source_task_ids": [
+        "hard6-sd1",
+        "hard6-sd2",
+        "hard6-sd3",
+        "hard6-sd4",
+        "hard6-sd5",
+        "hard6-sd6",
+        "hard6-sd7",
+        "hard6-sd8",
+        "hard6-sd9",
+        "hard6-sd10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 405781,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.2638888888888889,
+      "candidate_score": 0.034722222222222224,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-sd11",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd12",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd13",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd14",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd15",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd16",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.2638888888888889,
+      "candidate_score": 0.2152777777777778,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-sd11",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd12",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd13",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd14",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd15",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.041666666666666664,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd16",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.2638888888888889,
+      "candidate_score": 0.2638888888888889,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard6-sd11",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd12",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd13",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd14",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd15",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-sd16",
+          "tags": [
+            "hard-v6-2x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

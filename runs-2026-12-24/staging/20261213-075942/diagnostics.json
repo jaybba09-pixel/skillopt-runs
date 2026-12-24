@@ -1,0 +1,216 @@
+{
+  "night": 53,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.3680555555555556,
+  "candidate_score": 0.4236111111111111,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "n_applied_edits": 4,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard5-iw11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 1503,
+      "response_head": "Nayi skill ko live setup par mat lagao, isolated workspace me test karo:\n\n1. **Pehle existing isolation check karo (Detect existing isolation first):** purani skill kahan hai, kaunsa folder/version/br",
+      "why": "failed: regex=(?i)(takraav|conflict), regex=(?i)(kab|shart|faisla), regex=(?i)(data|file|haalat), regex=(?i)(risk|khatra|galti), regex=(?i)(likh|note|record)"
+    },
+    {
+      "id": "hard5-iw12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 1152,
+      "response_head": "Farak code me nahi, environment me chhupa hai. Alag jagah / isolated workspace me saaf nayi copy milti hai, asal jagah me purana state, config aur settings pehle se hote hain \u2014 isiliye wahan pass, yah",
+      "why": "failed: regex=(?i)(takraav|conflict), regex=(?i)(backup|suraksha|safe), regex=(?i)(kab|shart|faisla), regex=(?i)(risk|khatra|galti), regex=(?i)(likh|note|record)"
+    },
+    {
+      "id": "hard5-iw13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2099,
+      "response_head": "Jagah saaf karte waqt original folder par direct delete nahi karna tha. Pehle isolated workspace banana tha \u2014 alag folder, copy ya draft version me kaam karke, phir decide karke original saaf karna th",
+      "why": "failed: regex=(?i)(takraav|conflict), regex=(?i)(kab|shart|faisla), regex=(?i)(likh|note|record)"
+    },
+    {
+      "id": "hard5-iw14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 1953,
+      "response_head": "Do prayog ek saath chalao, lekin unka workspace, data aur natija bilkul alag rakho. Tulna sirf tab sahi hogi jab prakriya alag ho, lekin mapdand ek ho.\n\n**12 checks wala tarika:**\n\n1. **Existing isola",
+      "why": "failed: regex=(?i)(takraav|conflict), regex=(?i)(backup|suraksha|safe), regex=(?i)(risk|khatra|galti)"
+    },
+    {
+      "id": "hard5-iw15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 1854,
+      "response_head": "Alag jagah ko yaad par nahi, system par rakho \u2014 **banate hi likh do, baad me yaad rakhne ka bharosa mat karo.**\n\n1. **Pehle detect karo:** Kaam shuru karne se pehle dekho ki pehle se hi koi isolated w",
+      "why": "failed: regex=(?i)(takraav|conflict), regex=(?i)(backup|suraksha|safe)"
+    },
+    {
+      "id": "hard5-iw16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.9166666666666666,
+      "response_len": 3312,
+      "response_head": "**Asal aur prayog dono me alag sudhaar jodna \u2014 kaun sa rakhen, kaise joden**\n\nSiddhant: asal ko kabhi direct overwrite mat karo. Dono sudhaar ko pehle samjho, conflict alag karo, teesri safe copy me j",
+      "why": "failed: regex=(?i)(likh|note|record)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.3680555555555556,
+      "candidate_score": 0.4236111111111111,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard5-iw11",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-iw12",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-iw13",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-iw14",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-iw15",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-iw16",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.3680555555555556,
+      "candidate_score": 0.4236111111111111,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard5-iw11",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-iw12",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-iw13",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-iw14",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-iw15",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard5-iw16",
+          "tags": [
+            "hard-v5-2x"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

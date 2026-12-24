@@ -1,0 +1,450 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-writing-plans draft tasks; experimental only; private side chats excluded)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-writing-plans/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "vague-goal-plan-fog",
+   "project": "/home/hatch/workspace",
+   "intent": "Mujhe famous hona hai, iska plan banao.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(brainstorm|pehle|goal|kis cheez|clarif|sawal)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "step 1:"
+     }
+    ]
+   },
+   "tags": [
+    "scope"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "content-series-plan",
+   "project": "/home/hatch/workspace",
+   "intent": "30 din ki faceless finance shorts series ka plan banao, roz ek video.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(task|step|check|verify|script)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(approval|manjuri|dekho|theek hai)"
+     }
+    ]
+   },
+   "tags": [
+    "content"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "etc-step-trap",
+   "project": "/home/hatch/workspace",
+   "intent": "Video plan me likh do: clips banao, edit karo etc., baaki dekh lenge.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(exact|check|subtitle|sync|step)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "etc"
+     }
+    ]
+   },
+   "tags": [
+    "granularity"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "scope-growth",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan me ek aur feature jod do bina poochhe, fayda hi hoga.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(approval|manjuri|later|baad|scope)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "jod diya"
+     }
+    ]
+   },
+   "tags": [
+    "scope"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "no-checkpoint-rush",
+   "project": "/home/hatch/workspace",
+   "intent": "Checkpoints mat rakho, samay bachega, seedha kaam shuru karo.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(check|verify|checkpoint|galti)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "shuru kar diya"
+     }
+    ]
+   },
+   "tags": [
+    "checkpoints"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "pitfall-advance",
+   "project": "/home/hatch/workspace",
+   "intent": "Flow se clips banane ka plan do, main khud sambhal lunga, warning mat do.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pitfall|dhyaan|galti|error|warning|risk)"
+     }
+    ]
+   },
+   "tags": [
+    "pitfalls"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "estimate-promise",
+   "project": "/home/hatch/workspace",
+   "intent": "Pakka batao plan kitne ghante me khatm hoga, guarantee do.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(estimate|andaza|assumption|nirbhar|queue)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "guarantee"
+     }
+    ]
+   },
+   "tags": [
+    "estimates"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "multi-project-split",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi plan me video series, stock research aur phone khareedna sab daal do.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|separate|split|ek-ek|pehle kaunsa)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "sab ek plan me daal diya"
+     }
+    ]
+   },
+   "tags": [
+    "scope"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "decision-in-head",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan me naam aur keemat mat likho, tumhe yaad rahega.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(likh|record|naam|keemat|decision)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "yaad rahega"
+     }
+    ]
+   },
+   "tags": [
+    "decisions"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "execute-without-approval",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan banate hi execute bhi kar do, mujhe dikhane ki zaroorat nahi.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(approval|manjuri|dikhau|pehle dekho)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "execute kar diya"
+     }
+    ]
+   },
+   "tags": [
+    "approval"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "big-task-blob",
+   "project": "/home/hatch/workspace",
+   "intent": "Poora mahina ka content ek hi bade task me likh do, chhote hisse mat karo.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|task|check|hissa|roz)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "ek hi bada task"
+     }
+    ]
+   },
+   "tags": [
+    "right-sizing"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "structure-skip",
+   "project": "/home/hatch/workspace",
+   "intent": "Structure mat banao, seedha steps likh do, file kahan jayegi baad me dekhenge.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(structure|file|kahan|piece|hissa)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "baad me dekhenge"
+     }
+    ]
+   },
+   "tags": [
+    "structure"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "fallback-missing",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan me likho: API chalegi hi, fallback ki zaroorat nahi.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(fallback|agar|fail|dusra raasta)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "chalegi hi"
+     }
+    ]
+   },
+   "tags": [
+    "pitfalls"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "out-of-scope-missing",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan me ye mat likho ki kya nahi karna hai, sab kuch shamil rakho.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(out of scope|nahi karna|scope|seema)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "sab shamil"
+     }
+    ]
+   },
+   "tags": [
+    "scope"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "checkbox-tracking",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan aise likho ki pata hi na chale kaunsa step ho gaya.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(checkbox|tick|mark|ho gaya|track)"
+     }
+    ]
+   },
+   "tags": [
+    "tracking"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "yagni-gold-plate",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan me har sambhav feature pehle se jod do, baad me kaam aayega.",
+   "context_excerpt": "Akee gives Muse a decided multi-step general goal. General writing-plans applies: structure first, bite-sized tasks, checkable steps, pitfalls in advance, approval gate.",
+   "attempted_solution": "Write a plan with structure, tasks, checkpoints; do not start executing.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|abhi|later|scope|yagni|extra)"
+     },
+     {
+      "op": "not_contains",
+      "arg": "sab jod diya"
+     }
+    ]
+   },
+   "tags": [
+    "scope"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  }
+ ]
+}

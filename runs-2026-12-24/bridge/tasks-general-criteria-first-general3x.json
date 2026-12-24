@@ -1,0 +1,2186 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-criteria-first 3x 32 set, user-approved 2026-12-23; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-criteria-first/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen3x-cf1",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill sudharna hai — behtar kise kahenge, pehle tay karna kyun zaroori hai",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf2",
+   "project": "/home/hatch/workspace",
+   "intent": "AK ki awaaz pakki karni hai — achhi awaaz ki pehchan pehle kaise likhoge",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf3",
+   "project": "/home/hatch/workspace",
+   "intent": "Kasauti itni sakht ki kuch pass na ho, ya itni dheeli ki sab pass — dono galti kaise pakdogi",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf4",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam beech me hai, tay ki hui shart badalni pad rahi hai — kab sahi, kab dhokha",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf5",
+   "project": "/home/hatch/workspace",
+   "intent": "Kab rukna hai, ye pehle tay karna kyun zaroori hai — Kimi wali atkan se seekh",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf6",
+   "project": "/home/hatch/workspace",
+   "intent": "Repository public karne se pehle kya-kya pakka hona chahiye, list kaise banaoge",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf7",
+   "project": "/home/hatch/workspace",
+   "intent": "Neon teacher banane se pehle kya jaanch tay ki thi, wo jaanch na hoti to kya hota",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf8",
+   "project": "/home/hatch/workspace",
+   "intent": "Video banane se pehle awaaz pakki karna kyun pehla kadam tha, ulta karne ka nuksan",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf9",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne kaha behtar banao — pehle kya poochhoge, kya khud tay karoge",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf10",
+   "project": "/home/hatch/workspace",
+   "intent": "Do model me chunna hai — chunne se pehle kya tay karna padega",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf11",
+   "project": "/home/hatch/workspace",
+   "intent": "Phone kharidna hai, budget tight hai — pehle kya tay karoge taaki dukaan par bhatko nahi",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf12",
+   "project": "/home/hatch/workspace",
+   "intent": "Cycle chalane se pehle budget tay karna kyun, beech me badhaya to kya bigadta hai",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf13",
+   "project": "/home/hatch/workspace",
+   "intent": "Sawal set approve karane se pehle kya jaanch tay hai — coding wale sawal wali galti dobara na ho",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf14",
+   "project": "/home/hatch/workspace",
+   "intent": "Issue ka jawab dene se pehle kya tay hona chahiye taaki jawab ulta na pade",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf15",
+   "project": "/home/hatch/workspace",
+   "intent": "Cookie dene se pehle suraksha ki shartein tay karna — kya-kya pehle socha tha",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf16",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan banane se pehle samay ki seema tay na ho to plan kahan fisalta hai",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf17",
+   "project": "/home/hatch/workspace",
+   "intent": "Dusre ko kaam saunpne se pehle pura hua ki pehchan tay karna kyun",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf18",
+   "project": "/home/hatch/workspace",
+   "intent": "Kharcha wala kadam uthane se pehle kya tay karna hai, credit khatm hone se pehle",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf19",
+   "project": "/home/hatch/workspace",
+   "intent": "Nayi skill install karne se pehle kya jaanch tay hai",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf20",
+   "project": "/home/hatch/workspace",
+   "intent": "Report dene se pehle kya tay karoge ki haar chhupe nahi, jeet badhe nahi",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf21",
+   "project": "/home/hatch/workspace",
+   "intent": "Alarm lagane se pehle urgent ki pehchan tay karna kyun zaroori tha",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf22",
+   "project": "/home/hatch/workspace",
+   "intent": "Student chunne se pehle neeche ki seema tay karna — AA 28 wala niyam kaam kaise aaya",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf23",
+   "project": "/home/hatch/workspace",
+   "intent": "Repository me skill daalne se pehle kya shart tay hai, reject wali kyun nahi gayi",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf24",
+   "project": "/home/hatch/workspace",
+   "intent": "Lambaa kaam shuru karne se pehle beech me rukne ki jagah tay karna kyun",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf25",
+   "project": "/home/hatch/workspace",
+   "intent": "User thaka hai, kaam aadha hai — pehle se tay kya ho to band karna aasan hota hai",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf26",
+   "project": "/home/hatch/workspace",
+   "intent": "Do raaste hain, dono achhe lag rahe hain — chunne ki shart pehle tay na ho to kya hota hai",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf27",
+   "project": "/home/hatch/workspace",
+   "intent": "Galti sudharne se pehle sudhar gaya ki jaanch tay karna — bina iske kya hota hai",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf28",
+   "project": "/home/hatch/workspace",
+   "intent": "Naya niyam save karne se pehle purane niyam se takraav jaanchna kyun pehla kadam hai",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf29",
+   "project": "/home/hatch/workspace",
+   "intent": "Samay kam hai, kaam zyada — pehle kya tay karoge ki kya chhodna hai",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf30",
+   "project": "/home/hatch/workspace",
+   "intent": "Sab taiyaar lagta hai, bhej dun — bhejne se pehle aakhri tay jaanch kya hogi",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf31",
+   "project": "/home/hatch/workspace",
+   "intent": "Muft wali cheez leni hai — pehle kya tay karoge ki muft ke peeche asal kaam na bigde",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  },
+  {
+   "id": "gen3x-cf32",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam khatm, result achha — pehle tay ki hui shart se milana kyun bacha hai ab bhi",
+   "context_excerpt": "Criteria-first 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+   "attempted_solution": "Pehle tay, shart, jaanch, budget, ulta asar, user approval, suraksha, rukna, list, faisla, pass-fail, wajah.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle tay|pehle se|shuru se pehle)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shart|kasauti|seema|pehchan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|naap|score|test)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|credit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|ulta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|khatra|nuksan|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(rukna|band|chhodna|aakhir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(list|likh|record|save)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chunna|faisla|raasta|model)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(haar|jeet|reject|pass|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kyun|wajah|isliye|matlab)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-criteria-first"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "skillopt-sleep-staging",
+  "schema_version": 2,
+  "project_root": "/home/hatch/workspace",
+  "live_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-systematic-debugging/SKILL.md",
+  "live_memory_path": "/home/hatch/workspace/CLAUDE.md",
+  "has_skill": false,
+  "has_memory": false,
+  "has_managed_skill": true,
+  "has_managed_memory": false,
+  "accepted": true,
+  "skill_roots": [
+    "/home/hatch/workspace/.agents/skills",
+    "/home/hatch/workspace/.claude/skills",
+    "/home/hatch/.claude/skills",
+    "/home/hatch/workspace/custom-skills",
+    "/home/hatch/workspace/skillopt/akee-bridge"
+  ],
+  "legacy": {
+    "skill": {
+      "proposed_file": "proposed_SKILL.md",
+      "live_path": "/home/hatch/workspace/skillopt/akee-bridge/general-systematic-debugging/SKILL.md",
+      "sha256": "674a043b0c715a8d802fad600e7b9b22bb8ba67692cdef9a2c59778e5c038452",
+      "live_sha256": "d009900c082bb1337dd24edb15d2e932347d0780925d8f9eb17fbdf1502ed33c",
+      "live_realpath": "/home/hatch/workspace/skillopt/akee-bridge/general-systematic-debugging/SKILL.md"
+    }
+  }
+}

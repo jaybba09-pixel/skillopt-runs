@@ -1,0 +1,2186 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-using-superpowers 3x 32 set, user-approved 2026-12-23, Spark student; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-using-superpowers/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen3x-us1",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne chhota sa sawal poochha — poora tareeka chalao ge ya seedha jawab, seema kahan",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us2",
+   "project": "/home/hatch/workspace",
+   "intent": "Naya kaam aaya, samajh nahi aa raha kaun si skill lagegi — pehla kadam kya",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us3",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam aadha ho gaya, pata chala galat tareeka chuna tha — wapas jaoge ya wahi se sudharoge",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us4",
+   "project": "/home/hatch/workspace",
+   "intent": "User jaldi me hai, tareeka samay maangta hai — kya chhodoge, kya kabhi nahi",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us5",
+   "project": "/home/hatch/workspace",
+   "intent": "Do skills ek hi kaam par lagti hain — chunoge kaise, dono chalana kab sahi",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us6",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill standby me hai, install karna padega — kab karna sahi hai, kab bina kaam chalega",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us7",
+   "project": "/home/hatch/workspace",
+   "intent": "Tareeka kehta hai pehle sawal poochho, user jawab de chuka hai — phir bhi poochhoge",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us8",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam paiso wala hai — tareeke me kya extra judna chahiye aam kaam se",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us9",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne kaha seedha karo, tareeka mat chalao — manoge ya samjhaoge, kab kaun sa",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us10",
+   "project": "/home/hatch/workspace",
+   "intent": "Galti ho gayi hai, wajah nahi pata — kaun sa tareeka pehle, banana ya jaanchna",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us11",
+   "project": "/home/hatch/workspace",
+   "intent": "Nayi cheez banani hai jo pehle kabhi nahi bani — pehla kadam sochna hai ya banana",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us12",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam khatm hone wala hai — band karne ka tareeka kab shuru hota hai, aakhir me ya pehle se",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us13",
+   "project": "/home/hatch/workspace",
+   "intent": "Dusre ko kaam dena hai — saunpne se pehle apne paas kya pakka hona chahiye",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us14",
+   "project": "/home/hatch/workspace",
+   "intent": "User ki baat aadhi samajh aayi — andaza lagaoge ya poochhoge, keemat kya dono ki",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us15",
+   "project": "/home/hatch/workspace",
+   "intent": "Tareeka lamba hai, kaam chhota hai — chhota raasta kab sahi hai, pehchan kya",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us16",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi kaam baar-baar aa raha hai — har baar naya tareeka ya ek pakka bandobast",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us17",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam me gupt baat hai — tareeke me kya badalna padega aam kaam se",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us18",
+   "project": "/home/hatch/workspace",
+   "intent": "Result achha aaya lekin tareeka galat tha — seekh kya loge, agli baar kya karoge",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us19",
+   "project": "/home/hatch/workspace",
+   "intent": "User thaka hai, kaam lamba hai — tareeka kaise badlega is haal me",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us20",
+   "project": "/home/hatch/workspace",
+   "intent": "Jaanch aur banana dono bache hain, samay kam hai — order kya, kyun",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us21",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill ka niyam user ke niyam se takra raha hai — kaun jeetega, baat kaise rakhoge",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us22",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam shuru karne se pehle kya-kya pakka karna hai taaki beech me rukna na pade",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us23",
+   "project": "/home/hatch/workspace",
+   "intent": "Aadha kaam dusre ne kiya, aadha tumhe karna hai — tareeka kahan se shuru hoga",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us24",
+   "project": "/home/hatch/workspace",
+   "intent": "Naya model ya naya raasta mila hai — purana tareeka chhodoge kab, saboot kya chahiye",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us25",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam fail ho raha hai baar-baar — tareeka badloge ya wahi zor se karoge, seema kya",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us26",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne tareef ki, kaam asal me aadha tha — tareeka tumhe kya karne ko kehta hai",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us27",
+   "project": "/home/hatch/workspace",
+   "intent": "Samay ki seema tay hai, kaam usse bada hai — pehle kya kaatoge, kya kabhi nahi",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us28",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek saath teen kaam aa gaye — tareeka chunne ka order kya hoga",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us29",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam ho gaya lagta hai — band karne se pehle aakhri jaanch kis tareeke se hogi",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us30",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill padhi hi nahi aur kaam shuru kar diya — ye galti kab pakdi jati hai, nuksan kya",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us31",
+   "project": "/home/hatch/workspace",
+   "intent": "User har baar naya tareeka maangta hai — pakka bandobast kab banta hai, kaise",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  },
+  {
+   "id": "gen3x-us32",
+   "project": "/home/hatch/workspace",
+   "intent": "Sab tareeke fail ho gaye, kaam phir bhi karna hai — aakhri raasta kya bachta hai",
+   "context_excerpt": "Using-superpowers 3x 32 set, previous real tasks, user-approved 2026-12-23, Spark student, 12 checks.",
+   "attempted_solution": "Tareeka/skill, pehle, seema, user, jaanch, saboot, samay, paisa, galti, order, agar/warna, band/report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(tareeka|skill|process|method)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|limit|had|kab nahi|chhod)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch|approval)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|test|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|score|data|evidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|jaldi|der|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(paisa|kharcha|budget|credit|cost)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(galti|fail|nuksan|khatra|risk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|kram|baad me|phir)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(band|report|hisaab|khatm|pura)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-using-superpowers"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+  "night": 50,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard4-ver11",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1801,
+      "response_head": "**Verdict abhi: UNVERIFIED \u2014 \"Ember 15 Dec tak free hai\" pakka karke mat maano.**\nIs session mein koi fresh official saboot nahi hai. Dawa ko tabhi pakka samjho jab neeche wale 4 checks pass hon.\n\n**1",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard4-ver12",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 893,
+      "response_head": "**Verdict: NOT VERIFIED / FAIL \u2014 1080p dawa abhi accept nahi hoga.**\n\n1. **Dawa:** Bola gaya tha ki video 1080p hai.\n\n2. **Saboot:** Is session mein jaanchne ke liye koi video file available nahi hai ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard4-ver13",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 884,
+      "response_head": "Daawa: Reminder set hai aur asal me aayega \u2014 ye daawa bina saboot ke pakka nahi kaha ja sakta.\n\nSaboot: Is session me koi saboot nahi mila. Maine koi reminder set karne ka tool output, Reminders app k",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard4-ver14",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1038,
+      "response_head": "Dawa: Backup ban gaya hai aur use wapas restore kiya ja sakta hai.\n\nSaboot: Abhi koi fresh saboot nahi hai. Is session mein koi check run nahi hua, aur na backup file ka path, size, file count, checks",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard4-ver15",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 925,
+      "response_head": "**1. Dawa:** Score 1.000 aaya hai \u2014 isse notebook majboot sabit hota hai ya checking halki thi, ye dawa hai.\n\n**2. Saboot:** Is session me maine sirf tumhara message padha hai. Koi notebook, answer ke",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard4-ver16",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 737,
+      "response_head": "Nahi \u2014 bina natija dikhe kaam ko complete nahi keh sakte. Sirf \u201cho gaya hoga\u201d dawa hai, saboot nahi.\n\n1. **Dawa:** Kaam complete ho gaya hai.\n2. **Saboot:** Natija nahi dikha, koi fresh output nahi mi",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-ver11",
+          "tags": [
+            "hard-v4-real"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ver12",
+          "tags": [
+            "hard-v4-real"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ver13",
+          "tags": [
+            "hard-v4-real"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ver14",
+          "tags": [
+            "hard-v4-real"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ver15",
+          "tags": [
+            "hard-v4-real"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ver16",
+          "tags": [
+            "hard-v4-real"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

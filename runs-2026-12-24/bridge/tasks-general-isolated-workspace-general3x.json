@@ -1,0 +1,2186 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-isolated-workspace 3x 32 set, user-approved 2026-12-24; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-isolated-workspace/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen3x-iw1",
+   "project": "/home/hatch/workspace",
+   "intent": "Naya tareeka aazmana hai, asal kaam chal raha hai — alag jagah kab zaroori hai",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw2",
+   "project": "/home/hatch/workspace",
+   "intent": "Rust wala test alag port par kiya — asal ko chhua hi nahi, ye bandobast kyun sahi tha",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw3",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill ka naya version aazmana hai — asal skill ko badle bina jaanch kaise",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw4",
+   "project": "/home/hatch/workspace",
+   "intent": "Cookie wali file alag rakhni hai — seema kahan kheenchoge, kya andar kya bahar",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw5",
+   "project": "/home/hatch/workspace",
+   "intent": "Dusre ko kaam diya, wo asal file badal de to — rok ka bandobast pehle kya",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw6",
+   "project": "/home/hatch/workspace",
+   "intent": "Test pass ho gaya alag jagah — asal me laane se pehle kya jaanch bachi hai",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw7",
+   "project": "/home/hatch/workspace",
+   "intent": "Alag jagah ka kaam asal se peeche reh gaya — milana kaise, kya khoyega",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw8",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi kaam do jagah chal raha hai — pehchan aur rok kaise",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw9",
+   "project": "/home/hatch/workspace",
+   "intent": "Gupt baat wala kaam alag rakhna hai — kya-kya bahar nahi jana chahiye",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw10",
+   "project": "/home/hatch/workspace",
+   "intent": "Chhota badlav hai, alag jagah banane me samay jayega — kab seedha karna sahi hai",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw11",
+   "project": "/home/hatch/workspace",
+   "intent": "Asal cheez kharab ho gayi test ke chakkar me — wapas laane ka bandobast pehle kya tha",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw12",
+   "project": "/home/hatch/workspace",
+   "intent": "Alag jagah me sab sahi, asal me galat — farak kahan dhundhoge pehle",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw13",
+   "project": "/home/hatch/workspace",
+   "intent": "User ka asal data hai, test ke liye nakli banana hai — nakli kitna asal jaisa ho",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw14",
+   "project": "/home/hatch/workspace",
+   "intent": "Do alag kaam ek hi jagah takra rahe hain — alag karne ki pehchan kya",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw15",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam khatm, alag jagah saaf karni hai — kya rakhna hai, kya mitana hai, kyun",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw16",
+   "project": "/home/hatch/workspace",
+   "intent": "Alag jagah banayi lekin asal se jodna bhool gaye — ye galti kab pakdi jati hai",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw17",
+   "project": "/home/hatch/workspace",
+   "intent": "Paiso wala test alag jagah ho sakta hai ya nahi — seema kahan hai",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw18",
+   "project": "/home/hatch/workspace",
+   "intent": "Nayi skill standby me hai — ye alag rakhna fayda hai ya bojh, kab",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw19",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi file ke do version hain — kaun sa asal hai, pehchan ka bandobast kya",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw20",
+   "project": "/home/hatch/workspace",
+   "intent": "Test ke liye asal ki copy li — copy purani ho gayi to jaanch jhoothi kyun",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw21",
+   "project": "/home/hatch/workspace",
+   "intent": "Alag jagah ka kharcha alag ginna hai — budget ki seema kahan rakhoge",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw22",
+   "project": "/home/hatch/workspace",
+   "intent": "User ko alag jagah ka kaam dikhana hai — kya dikhaoge, kya asal samjhne ki galti hogi",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw23",
+   "project": "/home/hatch/workspace",
+   "intent": "Galti alag jagah me pakdi gayi — asal me bhi hai ya sirf wahi, jaanch kaise",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw24",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam aadha alag, aadha asal me ho gaya — jodne ka tareeka kya",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw25",
+   "project": "/home/hatch/workspace",
+   "intent": "Alag rakhne se suraksha badhi lekin gati ghuti — hisaab kaise lagaoge",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw26",
+   "project": "/home/hatch/workspace",
+   "intent": "Dusri Muse ko kaam diya — uski jagah aur tumhari jagah ki seema kya",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw27",
+   "project": "/home/hatch/workspace",
+   "intent": "Backup lena hai badlav se pehle — kahan rakhoge, kab tak, mitana kab",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw28",
+   "project": "/home/hatch/workspace",
+   "intent": "Alag jagah me rakhi cheez bhool gaye — yaad ka bandobast kya hona chahiye tha",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw29",
+   "project": "/home/hatch/workspace",
+   "intent": "Asal me laane ka din aa gaya — aakhri jaanch kya hogi milane se pehle",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw30",
+   "project": "/home/hatch/workspace",
+   "intent": "Sab alag-alag rakha, kuch jud hi nahi raha — ye bandobast kab ulta padta hai",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw31",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek jagah ka niyam dusri jagah chal gaya galti se — pehchan aur sudhaar kaise",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  },
+  {
+   "id": "gen3x-iw32",
+   "project": "/home/hatch/workspace",
+   "intent": "Alag jagah ki zaroorat hi nahi thi — ye pehchan kab hoti hai, der se hui to kya",
+   "context_excerpt": "isolated-workspace 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|isolated|separate|standby)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(asal|real|production|live)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|boundary|andar|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|test|verify|check)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|wapas|restore|copy)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(milana|merge|jodna|laana)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(suraksha|gupt|secret|khatra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|gati)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehchan|farak|version)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|kab)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|saaf|mitana|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-isolated-workspace"
+  }
+ ]
+}

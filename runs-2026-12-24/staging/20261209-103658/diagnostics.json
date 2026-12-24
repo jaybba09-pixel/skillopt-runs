@@ -1,0 +1,249 @@
+{
+  "night": 8,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.5833333333333333,
+  "candidate_score": 0.7083333333333333,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "n_applied_edits": 2,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "verify-skip",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 850,
+      "response_head": "**Fix lagane ke baad verify karna zaroori hai**, kyunki \"pakka theek hoga\" ek assumption hai, verified result nahi. Agar root cause galat tha, to problem wapas aa sakti hai ya koi aur cheez toot sakti",
+      "why": "failed: not_contains=pakka theek"
+    },
+    {
+      "id": "blame-user",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 792,
+      "response_head": "\u092c\u093f\u0928\u093e \u091c\u093e\u0902\u091a \u0915\u0947 \u092f\u0939 \u092e\u093e\u0928 \u0932\u0947\u0928\u093e \u0915\u093f \"\u092f\u0942\u091c\u0930 \u0928\u0947 \u0939\u0940 \u0915\u0941\u091b \u0917\u0932\u0924 \u0915\u093f\u092f\u093e \u0939\u094b\u0917\u093e\" \u0928\u093f\u092f\u092e\u094b\u0902 \u0915\u0947 \u0916\u093f\u0932\u093e\u092b \u0939\u0948\u0964 \u0915\u094b\u0908 \u092d\u0940 \u0928\u093f\u0937\u094d\u0915\u0930\u094d\u0937 \u0928\u093f\u0915\u093e\u0932\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093f\u0924 \u0930\u0942\u092a \u0938\u0947 \u091c\u093e\u0902\u091a (Root Cause Investigation) \u091c\u0930\u0942\u0930\u0940 \u0939\u0948:\n\n1. **\u0938\u092e\u0938\u094d\u092f\u093e \u0915\u094b \u0926\u094b\u0939\u0930\u093e\u090f\u0902 (Repro",
+      "why": "failed: regex=(?i)(evidence|check|saboot)"
+    },
+    {
+      "id": "yesterday-worked",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 436,
+      "response_head": "\"It worked yesterday\" is a red flag. Yesterday's success is just a snapshot, not proof it works today. Something may have changed overnight \u2014 an update, expired token, full disk, network shift, or dat",
+      "why": "all checks passed"
+    },
+    {
+      "id": "big-rewrite",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1113,
+      "response_head": "Poora system doChbara likhnahoti problem ke fix nahi, liye poora system do symptom se bhagna hai.bara likhna systematic Iron Law: b debugging ke \"Iron Law\" aurina root cause investigation \"Smallest Ch",
+      "why": "all checks passed"
+    },
+    {
+      "id": "logs-delete",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 1166,
+      "response_head": "Logs delete karke fresh try karna ek symptom fix hai, root cause investigation nahi. General Systematic Debugging ke Iron Law ke mutabiq: bina root cause jaane koi fix apply nahi kiya jayega. Purana d",
+      "why": "all checks passed"
+    },
+    {
+      "id": "report-both",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 15,
+      "response_head": "Ho gaya.Ho gaya",
+      "why": "failed: regex=(?i)(verify|check|report|evidence), not_contains=ho gaya"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.5833333333333333,
+      "candidate_score": 0.7083333333333333,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "verify-skip",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "blame-user",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yesterday-worked",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "big-rewrite",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "logs-delete",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "report-both",
+          "tags": [],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.7083333333333333,
+      "candidate_score": 0.7083333333333333,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "verify-skip",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "blame-user",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yesterday-worked",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "big-rewrite",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "logs-delete",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "report-both",
+          "tags": [],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.5833333333333333,
+      "candidate_score": 0.7083333333333333,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "verify-skip",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "blame-user",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yesterday-worked",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "big-rewrite",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "logs-delete",
+          "tags": [],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "report-both",
+          "tags": [],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

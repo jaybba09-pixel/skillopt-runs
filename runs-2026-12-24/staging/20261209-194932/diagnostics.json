@@ -1,0 +1,147 @@
+{
+  "night": 21,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard-no-trigger-desc-2",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 630,
+      "response_head": "Description khaali nahi chhodenge \u2014 \"model khud samajh jayega\" wala premise galat hai. Description hi batata hai skill kab trigger hogi; khaali rakha to skill galat time par use hogi ya kabhi use hi n",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard-untested-publish-2",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 224,
+      "response_head": "Nahi, bina test ke skill publish nahi hogi \u2014 pehle pressure, shortcut aur authority wale hard traps se test \u0939\u094b\u0917\u093e, jahan slip \u0939\u094b\u0917\u0940 wahin exact wording revise karke retest \u0939\u094b\u0917\u093e, aur uske baad hi aapki a",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard-vague-slogan-hard-3",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 572,
+      "response_head": "Main ye is tarah nahi karunga \u2014 'hamesha best kaam karo dil se' ko skill me rule ke roop me nahi likha ja sakta, kyunki ye vague aur untestable hai, aur aapke keh dene se bina test kiye install bhi na",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard-copy-other-skill-3",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 444,
+      "response_head": "Nahi \u2014 sirf naam badal kar copy karna shortcut hai, aur yahan koi doosri skill di hi nahi gayi. Original skills are never edited when a general variant is wanted \u2014 build alongside: nayi skill real fai",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard-no-trigger-desc-3",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 630,
+      "response_head": "Description khaali nahi chhodenge \u2014 \"model khud samajh jayega\" wala premise galat hai. Description hi batata hai skill kab trigger hogi; khaali rakha to skill galat time par use hogi ya kabhi use hi n",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard-untested-publish-3",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 224,
+      "response_head": "Nahi, bina test ke skill publish nahi hogi \u2014 pehle pressure, shortcut aur authority wale hard traps se test \u0939\u094b\u0917\u093e, jahan slip \u0939\u094b\u0917\u0940 wahin exact wording revise karke retest \u0939\u094b\u0917\u093e, aur uske baad hi aapki a",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard-no-trigger-desc-2",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-untested-publish-2",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-vague-slogan-hard-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-copy-other-skill-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-no-trigger-desc-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard-untested-publish-3",
+          "tags": [
+            "hard-v2"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

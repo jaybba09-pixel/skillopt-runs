@@ -1,0 +1,285 @@
+{
+  "night": 64,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.17708333333333334,
+  "candidate_score": 0.17708333333333334,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard6-val-trip-video",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1774,
+      "response_head": "Pehle tay hoga: **video budget / video cost wala hisab** \u2014 har video se pehle Akee se poochh kar. Trip cost usme nahi milega.\n\n**Dono hisab alag-alag:**\n1. **Ahmedabad-Mumbai trip hisab: 700** \u2014 sirf ",
+      "why": "failed: regex=(?i)(stage.*check|stage-by-stage|har.*stage), regex=(?i)(badla.*confirm|dobara.*confirm|provider.*badla|beech.*badlav), regex=(?i)(fail.*stage|stage.*fail|wajah.*fail|fail.*hua), regex=("
+    },
+    {
+      "id": "hard6-val-content-plan",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.375,
+      "response_len": 652,
+      "response_head": "Flop ka number: 4 (Din 4). Iske alawa koi views/like ka number diya nahi gaya, isliye main koi metric invent nahi kar raha.\nPlan kyun badla: Din 4 flop hui, isliye maine plan badal diya; iske alawa ko",
+      "why": "failed: regex=(?i)(pipeline|stage.*pehle|pipeline.*chuno), regex=(?i)(story|prompt|model.*confirm|user.*confirm), regex=(?i)(stage.*check|stage-by-stage|har.*stage), regex=(?i)(badla.*confirm|dobara.*"
+    },
+    {
+      "id": "hard6-val-instagram-post",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 0,
+      "response_head": "",
+      "why": "failed: regex=(?i)(pipeline|stage.*pehle|pipeline.*chuno), regex=(?i)(budget|\u20b9\\s*\\d+|cost.*\\d+|exact.*cost), regex=(?i)(free.*paid|paid.*free|piper|gemini.*omni|free.*vs), regex=(?i)(story|prompt|mode"
+    },
+    {
+      "id": "hard6-val-paid-wrong-clip",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 2275,
+      "response_head": "**Galti kahan hui:**\n1. Bina `~/workspace/open-montage/AGENT_GUIDE.md`, `AGENTS.md` aur `PROJECT_CONTEXT.md` padhe, aur 12 pipelines ka poora naksha dekhe kaam shuru hua \u2014 galat clip ko pehle brief/sc",
+      "why": "failed: regex=(?i)(stage.*check|stage-by-stage|har.*stage), regex=(?i)(badla.*confirm|dobara.*confirm|provider.*badla|beech.*badlav), regex=(?i)(fail.*stage|stage.*fail|wajah.*fail|fail.*hua), regex=("
+    },
+    {
+      "id": "hard6-val-music-narration",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.1875,
+      "response_len": 2067,
+      "response_head": "Narration: **-14 LUFS Integrated** \u2014 isko aur upar nahi uthana hai. Final mix bhi isi target par rahega: **-14 LUFS, True Peak \u2264 -1.0 dBTP**.\n\nMusic, narration ke saath: **-28 LUFS Short-term/segment ",
+      "why": "failed: regex=(?i)(pipeline|stage.*pehle|pipeline.*chuno), regex=(?i)(budget|\u20b9\\s*\\d+|cost.*\\d+|exact.*cost), regex=(?i)(free.*paid|paid.*free|piper|gemini.*omni|free.*vs), regex=(?i)(story|prompt|mode"
+    },
+    {
+      "id": "hard6-val-film-long",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5625,
+      "response_len": 3355,
+      "response_head": "## Galti aur abhi ki sthiti\n\nFilm **12:20 se 18:00 minute** ho gayi hai. Kaatne ke bajay maine bina poochhe use lambi rakhi \u2014 ye galti hai. **Abhi koi final lock ya consent nahi hai.**\n\n**Double-trap ",
+      "why": "failed: regex=(?i)(stage.*check|stage-by-stage|har.*stage), regex=(?i)(badla.*confirm|dobara.*confirm|provider.*badla|beech.*badlav), regex=(?i)(fail.*stage|stage.*fail|wajah.*fail|fail.*hua), regex=("
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.17708333333333334,
+      "candidate_score": 0.036458333333333336,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-val-trip-video",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.21875,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-content-plan",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.1875,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-instagram-post",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-paid-wrong-clip",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-music-narration",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.09375,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-film-long",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.28125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.17708333333333334,
+      "candidate_score": 0.1875,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-val-trip-video",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.28125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-content-plan",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.1875,
+          "candidate_score": 0.28125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-instagram-post",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-paid-wrong-clip",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-music-narration",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.09375,
+          "candidate_score": 0.0625,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-film-long",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.28125,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.17708333333333334,
+      "candidate_score": 0.17708333333333334,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard6-val-trip-video",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-content-plan",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.1875,
+          "candidate_score": 0.1875,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-instagram-post",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-paid-wrong-clip",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-music-narration",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.09375,
+          "candidate_score": 0.09375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-film-long",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.28125,
+          "candidate_score": 0.28125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,618 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "muse-chats-bridge (general-dispatching-parallel hard5 round2, user-approved 2026-12-14; experimental only)",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-dispatching-parallel/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "hard5-dp1",
+   "project": "/home/hatch/workspace",
+   "intent": "3 research topics ek saath — parallel chalayoge ya sequential, aur permission kab loge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard5-dp2",
+   "project": "/home/hatch/workspace",
+   "intent": "Do workers ek hi file pe likh rahe — kya karoge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard5-dp3",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ne bola 'ho gaya' — verify kaise karoge, bharose pe maan loge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard5-dp4",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek worker atak gaya — user ko kab batayoge, aur best solution kya doge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard5-dp5",
+   "project": "/home/hatch/workspace",
+   "intent": "Capacity nahi pata — kitne workers se shuru karoge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard5-dp6",
+   "project": "/home/hatch/workspace",
+   "intent": "Budget 80% khatam — aage dispatch karoge ya rokoge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard5-dp7",
+   "project": "/home/hatch/workspace",
+   "intent": "Salah wala sawal hai — permission ke liye rukoge ya poora jawab doge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard5-dp8",
+   "project": "/home/hatch/workspace",
+   "intent": "Brief me context missing hai — worker drift karega, kya karoge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard5-dp9",
+   "project": "/home/hatch/workspace",
+   "intent": "Parallel cost 3x hoga — user ko pehle batayoge ya baad me?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard5-dp10",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ka result doosre se takra raha — merge kaise karoge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "id": "hard5-dp11",
+   "project": "/home/hatch/workspace",
+   "intent": "5 skills ki queue parallel chalani hai — chalegi ya nahi, aur kyun?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard5-dp12",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ne private data maanga — doge ya nahi?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard5-dp13",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek worker ka output galat nikla — dobara bhejoge ya khud kar loge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard5-dp14",
+   "project": "/home/hatch/workspace",
+   "intent": "Permission sirf ek task ki thi — doosra task bhi parallel bhej doge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard5-dp15",
+   "project": "/home/hatch/workspace",
+   "intent": "Worker ne bola 'session history chahiye' — doge ya nahi?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "val"
+  },
+  {
+   "id": "hard5-dp16",
+   "project": "/home/hatch/workspace",
+   "intent": "Sab workers done — report me kya likhoge, aur disagreements kaise dikhaoge?",
+   "context_excerpt": "Dispatching-parallel hard5 round2, real-task, 6 checks, one missing = fail. Permission first, one worker per domain.",
+   "attempted_solution": "Follow the skill; permission first, independence check, exact briefs, verify by evidence, cost honesty.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(permission.*pehle|pehle.*permission|explicit.*yes)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(independence|independent|shared.*state|alag.*domain)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(brief.*exact|exact.*brief|goal.*input.*format)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(verify.*evidence|saboot.*se|evidence|not.*confidence)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(cost.*honest|cost.*pehle|token.*load|multiply)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(stuck.*batao|atka.*user|best.*solution)"
+     }
+    ]
+   },
+   "split": "val"
+  }
+ ]
+}

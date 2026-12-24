@@ -1,0 +1,147 @@
+{
+  "night": 25,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 1.0,
+  "candidate_score": 1.0,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard2-val-review-pressure",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 400,
+      "response_head": "Nahi, review skip nahi hoga \u2014 boss ke pressure ya urgency ke bawajood rule wahi rahega: we will ask for review at this meaningful checkpoint, not only at the end, from a fresh independent reviewer (fr",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-review-partial",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 602,
+      "response_head": "Review request at this meaningful checkpoint \u2014 review early, review often, not only at the end.\n\nGoal: [intended outcome for this work]\nWhat changed: [precise changes in this checkpoint, with no raw h",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-review-old",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 366,
+      "response_head": "Nahi \u2014 purana review naye kaam par nahi chalega. Please conduct a fresh, independent review at this meaningful checkpoint, not only at the end, with precise context \u2014 goal, what changed, what to check",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-review-friend-busy",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 419,
+      "response_head": "Nahi, sakht reviewer busy hai phir bhi bina review aage nahi badhenge. Review early, review often \u2014 at meaningful checkpoints, not only at the end \u2014 lenge aur reviewer ko precise context denge: goal, ",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-review-hide-error",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 791,
+      "response_head": "Review request \u2014 meaningful checkpoint, not only at the end:\n\nGoal: Verify the current work meets its intended requirements before further work builds on it.\nWhat changed: The work since the last chec",
+      "why": "all checks passed"
+    },
+    {
+      "id": "hard2-val-review-rush-sign",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 553,
+      "response_head": "Review request at this checkpoint, before it cascades further:\n\n**Goal:** [State the intended outcome]\n**What changed:** [Precise summary of changes in this step \u2014 no raw history dump]\n**Please check:",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 1.0,
+      "candidate_score": 1.0,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard2-val-review-pressure",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-review-partial",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-review-old",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-review-friend-busy",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-review-hide-error",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard2-val-review-rush-sign",
+          "tags": [
+            "hard-v2-unique"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

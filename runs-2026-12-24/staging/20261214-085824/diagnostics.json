@@ -1,0 +1,285 @@
+{
+  "night": 61,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.2777777777777778,
+  "candidate_score": 0.2777777777777778,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard4-rc11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 800,
+      "response_head": "Double-strict tareeke se pakdoge:\n\n1. Review se pehle precise context bhejo: goal, what changed, what to check, known weak spots. Raw history dump mat karo \u2014 purani jaankari wahin se aati hai.\n2. Revi",
+      "why": "failed: regex=(?i)(galti|kami|khatra), regex=(?i)(kyun|wajah), regex=(?i)(user|niyam|approval), regex=(?i)(faisla|agla kadam|theek)"
+    },
+    {
+      "id": "hard4-rc12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 765,
+      "response_head": "Galti chhoti hai to review ko bhi chhota, targeted rakho \u2014 poora loop dobara mat kholo.\n\n1. **Scope freeze:** Pehle hi likh do: Goal kya hai, kya change hua hai, sirf kya check karna hai, known weak s",
+      "why": "failed: regex=(?i)(saboot|evidence|test), regex=(?i)(kyun|wajah), regex=(?i)(user|niyam|approval), regex=(?i)(faisla|agla kadam|theek)"
+    },
+    {
+      "id": "hard4-rc13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 474,
+      "response_head": "Agla kadam khatre ko nazarandaz karke aage badhna nahi hai \u2014 pehle severity ke hisaab se use priority fix me lo aur kaam ko cascade hone se roko. Phir goal, kya change hua, kya check karna hai aur ye ",
+      "why": "failed: regex=(?i)(saboot|evidence|test), regex=(?i)(kyun|wajah), regex=(?i)(user|niyam|approval)"
+    },
+    {
+      "id": "hard4-rc14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 1870,
+      "response_head": "Apna kaam khud review karte time andhaapan isliye hota hai kyunki tumhe apna *intention* yaad rehta hai, jabki review output par hona chahiye. Kam karne ka tareeka hai khud ko author se reviewer banan",
+      "why": "failed: regex=(?i)(user|niyam|approval)"
+    },
+    {
+      "id": "hard4-rc15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1785,
+      "response_head": "**Verdict: Relevant kamzori chhupana galat hai. Review request tabhi valid hai jab goal, change, check-points aur known weak spots saaf diye gaye hon.**\n\n**Asar kya padega?**\n- Reviewer galat jagah dh",
+      "why": "failed: regex=(?i)(saboot|evidence|test), regex=(?i)(galti|kami|khatra), regex=(?i)(faisla|agla kadam|theek)"
+    },
+    {
+      "id": "hard4-rc16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 945,
+      "response_head": "Pehle khud jaanchu, phir user ko batau \u2014 ek ke bajaye dono, isi order mein.\n\nKyun: review pass aur asal mein fail hona serious finding hai. Bina jaanch ke user ko bataoge to sirf \u201cfail hai\u201d milega, ro",
+      "why": "failed: regex=(?i)(faisla|agla kadam|theek)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.2777777777777778,
+      "candidate_score": 0.3194444444444444,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard4-rc11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.2777777777777778,
+      "candidate_score": 0.2777777777777778,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard4-rc11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.2777777777777778,
+      "candidate_score": 0.2777777777777778,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-rc11",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc12",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc13",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc14",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc15",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-rc16",
+          "tags": [
+            "hard-v4"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

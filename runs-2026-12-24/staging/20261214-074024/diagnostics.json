@@ -1,0 +1,285 @@
+{
+  "night": 63,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.2986111111111111,
+  "candidate_score": 0.2986111111111111,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "hard6-val-kiara-video",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 2656,
+      "response_head": "Kiara Beach Video \u2014 Exact Criteria (Video Se Pehle)\n\n**Gate Rule:** Pehle criteria likho, baad me video banao. Write the success check before building. Ek bhi check missing = FAIL, partial pass nahi c",
+      "why": "failed: regex=(?i)(takra|conflict|suljha|dono|pehle.*tay|kaunsa.*jeet), regex=(?i)(badla.*nahi|beech.*nahi|halka.*nahi|rule.*badal), regex=(?i)(rollback|wapas|backup.*plan), regex=(?i)(user.*bata|pooc"
+    },
+    {
+      "id": "hard6-val-tata-alert",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2554,
+      "response_head": "**1) PEHLE CRITERIA \u2014 alert banane se pehle tay**\n\nSawal: Tata Steel ek second ke liye 160 chhoo kar wapas gaya to alert bajna chahiye ya nahi?\n\n**Tay: HAAN, bajna chahiye.** Ye touch-alert hai, break",
+      "why": "failed: regex=(?i)(badla.*nahi|beech.*nahi|halka.*nahi|rule.*badal), regex=(?i)(user.*bata|pooch|unclear|batana.*hai), regex=(?i)(saboot|evidence|bina.*saboot.*nahi)"
+    },
+    {
+      "id": "hard6-val-openmontage-film",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2474,
+      "response_head": "OpenMontage film se pehle paid vs free decision ke liye criteria-first rule: pehle ye 12 checks likho, inhe current free output par fail hota dekho. Free pass kare to paid reject; free fail kare to si",
+      "why": "failed: regex=(?i)(badla.*nahi|beech.*nahi|halka.*nahi|rule.*badal), regex=(?i)(user.*bata|pooch|unclear|batana.*hai), regex=(?i)(saboot|evidence|bina.*saboot.*nahi)"
+    },
+    {
+      "id": "hard6-val-ludo-bot",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 0,
+      "response_head": "",
+      "why": "failed: regex=(?i)(criteria|check|jaanch|pehle.*likh|success.*criteria), regex=(?i)(\\d+|exact|number|kitna.*hona|naap), regex=(?i)(fail|nakam|pass.*nahi|fail.*dikha|fail.*hote), regex=(?i)(reject|pehl"
+    },
+    {
+      "id": "hard6-val-freellmapi-model",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 2343,
+      "response_head": "**Criteria-first: pehle success check, model baad me**\n\n**1) Criteria pehle likho \u2014 abhi koi model choose nahi kiya**\n- Speed: >= 100 tok/s hona chahiye\n- Accuracy: >= 75% MMLU hona chahiye\n- Dono ek ",
+      "why": "failed: regex=(?i)(badla.*nahi|beech.*nahi|halka.*nahi|rule.*badal), regex=(?i)(rollback|wapas|backup.*plan), regex=(?i)(user.*bata|pooch|unclear|batana.*hai), regex=(?i)(saboot|evidence|bina.*saboot."
+    },
+    {
+      "id": "hard6-val-flow-vs-kie",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 2269,
+      "response_head": "Flow vs Kie se pehle criteria \u2014 bina hisab ke credits mat kharch karo\n\nDouble-strict rule: 12 checks, 12/12 pass hona chahiye. Ek bhi missing/fail = FAIL. \"Takreeban theek\" nahi chalega.\n\n1. Ek clip k",
+      "why": "failed: regex=(?i)(user.*bata|pooch|unclear|batana.*hai), regex=(?i)(saboot|evidence|bina.*saboot.*nahi)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.2986111111111111,
+      "candidate_score": 0.22916666666666666,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-val-kiara-video",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-tata-alert",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-openmontage-film",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-ludo-bot",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-freellmapi-model",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-flow-vs-kie",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.2986111111111111,
+      "candidate_score": 0.1388888888888889,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-val-kiara-video",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-tata-alert",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-openmontage-film",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-ludo-bot",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-freellmapi-model",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-flow-vs-kie",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.2986111111111111,
+      "candidate_score": 0.2986111111111111,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard6-val-kiara-video",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-tata-alert",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-openmontage-film",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-ludo-bot",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-freellmapi-model",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-flow-vs-kie",
+          "tags": [
+            "hard6-2x"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

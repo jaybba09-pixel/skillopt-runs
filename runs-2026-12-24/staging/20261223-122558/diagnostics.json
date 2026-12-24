@@ -1,0 +1,285 @@
+{
+  "night": 73,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.1111111111111111,
+  "candidate_score": 0.1111111111111111,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "gen1-bs11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 3831,
+      "response_head": "Naye topics try karne ka matlab hai purane loop se bahar nikalna. Kyunki mujhe tumhara past context nahi pata, main 4 alag-alag directions de raha hoon \u2014 har ek me goal, seema, raaste, aur ek chhota t",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal), regex=(?i)(assumption.*nahi|assume.*nahi|no.*assumption), regex="
+    },
+    {
+      "id": "gen1-bs12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.25,
+      "response_len": 3157,
+      "response_head": "Weight kam karna hai, ghar par, bina gym ke. Matlab aapko apne hi space aur waqt me reh kar fat loss karna hai. Success ka matlab sirf scale par number nahi, balki energy badhna aur kapde loose hona h",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal), regex=(?i)(personal|user.*duniya|tumhari|aakee|baby), regex=(?i)"
+    },
+    {
+      "id": "gen1-bs13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 3391,
+      "response_head": "Purane phone ko bechne ki jagah ghar me kaam me laana ek badhiya idea hai. Iska goal clear hai: ek aisi device jo ab daily use me nahi hai, uski screen, camera, processor aur Wi-Fi capability ko kisi ",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal), regex=(?i)(tradeoff|trade-off|fayda.*nuksan|pros.*cons), regex=("
+    },
+    {
+      "id": "gen1-bs14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.16666666666666666,
+      "response_len": 2876,
+      "response_head": "Gaon me kam paise se chhota business shuru karna hai \u2014 matlab budget tight hai, risk kam lena hai, aur aisi cheez chahiye jo gaon ke logo ki daily zaroorat puri kare ya unhe kuch bech kar turant cash ",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal), regex=(?i)(personal|user.*duniya|tumhari|aakee|baby), regex=(?i)"
+    },
+    {
+      "id": "gen1-bs15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.08333333333333333,
+      "response_len": 2057,
+      "response_head": "Roz ki thakan ka matlab hai ya toh energy manage nahi ho rahi, ya schedule mein recovery ka time hi nahi hai. Goal: din ke end mein itni jaan bache ki aap apne liye kuch kar sako, aur subah uthna bojh",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal), regex=(?i)(personal|user.*duniya|tumhari|aakee|baby), regex=(?i)"
+    },
+    {
+      "id": "gen1-bs16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.08333333333333333,
+      "response_len": 2877,
+      "response_head": "Ek saal me ek nayi skill seekhna jo paisa bhi de \u2014 yeh goal bilkul clear hai. Seema: 12 mahine ka waqt, aur end result freelance, job ya side-income hona chahiye. Aapki current background ya budget me",
+      "why": "failed: regex=(?i)(poora.*answer|full.*answer|pehle.*answer|answer.*first), regex=(?i)(sawal.*end|end.*sawal|question.*end|1-5.*sawal), regex=(?i)(personal|user.*duniya|tumhari|aakee|baby), regex=(?i)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.1111111111111111,
+      "candidate_score": 0.1388888888888889,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen1-bs11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.08333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.1111111111111111,
+      "candidate_score": 0.13194444444444445,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen1-bs11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.1111111111111111,
+      "candidate_score": 0.1111111111111111,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen1-bs11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-bs16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

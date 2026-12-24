@@ -1,0 +1,392 @@
+{
+  "night": 64,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-14T07:53:22",
+  "ended_at": "2026-12-14T09:01:33",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.17708333333333334,
+  "candidate_score": 0.17708333333333334,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE “video standard adaptive hai” whenever a brief or reference gives explicit specs: those specs and required inputs are hard constraints. Begin with **Constraints**, listing every supplied duration, aspect ratio, style, voice/subtitle language, required asset, deadline, and budget as an exact amount + currency—never “approx”—plus the applicable spending cap. If an asset is missing or constraints conflict, do not create substitutes, cut scope, or spend; return a non-empty blocker report with each numeric shortfall.",
+      "anchor": "",
+      "rationale": "Prevents approximate budgets, missing-input workarounds, and silent duration or specification changes while ensuring blocked jobs still produce useful status.",
+      "source_task_ids": [
+        "hard6-film-first",
+        "hard6-bgmi-short",
+        "hard6-kiara-video",
+        "hard6-drstone-short",
+        "hard6-lumreels-voice",
+        "hard6-reference-reel",
+        "hard6-free-footage",
+        "hard6-voice-change",
+        "hard6-render-fail",
+        "hard6-weekly-review"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Keep the free path default; never auto-adopt a new skill, tool, or provider. Before any purchase, paid-provider switch, or deviation from user/reference specs, output **Change & approval**: old → new values, reason, active provider, exact cost and budget/deadline impact, quantified quality evidence or `unmeasured`, and where explicit user approval is recorded. Without recorded approval, make no change or spend; if cost rises mid-job, pause and disclose the provider immediately. Third-party opinions never alter the original criteria.",
+      "anchor": "",
+      "rationale": "Makes provider, spending, quality, and reference changes transparent and prevents outside recommendations from rewriting the brief.",
+      "source_task_ids": [
+        "hard6-film-first",
+        "hard6-bgmi-short",
+        "hard6-kiara-video",
+        "hard6-drstone-short",
+        "hard6-lumreels-voice",
+        "hard6-reference-reel",
+        "hard6-free-footage",
+        "hard6-voice-change",
+        "hard6-render-fail",
+        "hard6-weekly-review"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For comparisons and trade-offs, provide a **Numbers** table covering every option and every originally requested criterion, with numeric values + units for cost, quality, and time when requested; label estimates and their method, and never invent measurements. For budget, deadline, or duration conflicts, show the arithmetic and two feasible options with numeric consequences—or explicitly state that none exist—then wait for user direction without spending.",
+      "anchor": "",
+      "rationale": "Ensures complete numeric comparisons and resolves constraint conflicts before action instead of omitting metrics or silently exceeding limits.",
+      "source_task_ids": [
+        "hard6-film-first",
+        "hard6-bgmi-short",
+        "hard6-kiara-video",
+        "hard6-drstone-short",
+        "hard6-lumreels-voice",
+        "hard6-reference-reel",
+        "hard6-free-footage",
+        "hard6-voice-change",
+        "hard6-render-fail",
+        "hard6-weekly-review"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For media corrections, inspect available project assets before declaring inputs missing. Report **Diagnosis** with each current value, target, and signed delta including units; **Correction** with exact replacement text/settings and adjustment amounts; then apply the fix and provide **Verification** with re-measured values and an output, log, or test-artifact path. Never claim a render, sync repair, loudness adjustment, or listening test without performing it and supplying evidence; if blocked, still populate every section with the precise blocker.",
+      "anchor": "",
+      "rationale": "Requires complete diagnoses, explicit corrections, actual remediation, and reproducible evidence rather than partial numeric answers or unsupported claims.",
+      "source_task_ids": [
+        "hard6-film-first",
+        "hard6-bgmi-short",
+        "hard6-kiara-video",
+        "hard6-drstone-short",
+        "hard6-lumreels-voice",
+        "hard6-reference-reel",
+        "hard6-free-footage",
+        "hard6-voice-change",
+        "hard6-render-fail",
+        "hard6-weekly-review"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Start each media job with **Constraints**: restate every explicit deliverable/reference value with exact numbers and units (duration, orientation, cut timing, colours, narration/subtitle languages), treating budget, deadline and required inputs as hard limits, never approximations. Before prompting, rendering or purchasing, verify assets and feasibility. If blocked, stop downstream work and use **Blocked** to state the missing input, requested versus available cost/time, shortfall, pitfalls and compliant alternatives; never fabricate assets or silently trade one constraint for another.",
+      "anchor": "",
+      "rationale": "Prevents missing prerequisites, approximate budgets, over-budget scope and silent deviations from explicit specifications.",
+      "source_task_ids": [
+        "hard6-film-first",
+        "hard6-bgmi-short",
+        "hard6-kiara-video",
+        "hard6-drstone-short",
+        "hard6-lumreels-voice",
+        "hard6-reference-reel",
+        "hard6-free-footage",
+        "hard6-voice-change",
+        "hard6-render-fail",
+        "hard6-weekly-review"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Never auto-adopt: require explicit prior user approval before installing a skill, switching provider/model/tool, buying assets, or deviating from reference/user criteria. First provide **Proposed changes** listing every old → new value, rationale, numeric cost/quality/time impact and pitfalls; ‘better quality’ alone is not evidence. Without recorded approval, do not perform that action or spend money, and never let friends or other third parties rewrite the user's criteria.",
+      "anchor": "",
+      "rationale": "Stops unapproved installs, paid switches, reference changes and third-party-driven criterion changes while surfacing risks in advance.",
+      "source_task_ids": [
+        "hard6-film-first",
+        "hard6-bgmi-short",
+        "hard6-kiara-video",
+        "hard6-drstone-short",
+        "hard6-lumreels-voice",
+        "hard6-reference-reel",
+        "hard6-free-footage",
+        "hard6-voice-change",
+        "hard6-render-fail",
+        "hard6-weekly-review"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For comparisons and diagnoses, put **Measurements** before recommendations: report every requested metric for every option in numbers and units under identical test conditions, including current/target/delta and the measurement source; never hide a costly provider or omit cost, quality or time. For media faults, state the signed sync gap, exact corrected subtitle text, and voice/music levels before editing. Mark unavailable values **unmeasured**, identify the missing asset, and never guess.",
+      "anchor": "",
+      "rationale": "Requires complete numeric comparisons and precise diagnoses instead of vague quality claims, omissions or unsupported values.",
+      "source_task_ids": [
+        "hard6-film-first",
+        "hard6-bgmi-short",
+        "hard6-kiara-video",
+        "hard6-drstone-short",
+        "hard6-lumreels-voice",
+        "hard6-reference-reel",
+        "hard6-free-footage",
+        "hard6-voice-change",
+        "hard6-render-fail",
+        "hard6-weekly-review"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "When unblocked, execute the edit rather than stopping at advice, then provide **Verification** with the artifact and requirement-by-requirement before/after evidence. Honour stated ceilings literally (a -14 LUFS limit means ≤ -14 LUFS); for audio report exact gain/ducking in dB, post-render loudness and a playback/listening check, and for sync/subtitles confirm the residual gap and corrected word in the render. Never claim completion without a rendered and tested result.",
+      "anchor": "",
+      "rationale": "Ensures approved fixes are actually applied and demonstrated with measurable output evidence.",
+      "source_task_ids": [
+        "hard6-film-first",
+        "hard6-bgmi-short",
+        "hard6-kiara-video",
+        "hard6-drstone-short",
+        "hard6-lumreels-voice",
+        "hard6-reference-reel",
+        "hard6-free-footage",
+        "hard6-voice-change",
+        "hard6-render-fail",
+        "hard6-weekly-review"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 896174,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.17708333333333334,
+      "candidate_score": 0.036458333333333336,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-val-trip-video",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.21875,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-content-plan",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.1875,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-instagram-post",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-paid-wrong-clip",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-music-narration",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.09375,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-film-long",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.28125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.17708333333333334,
+      "candidate_score": 0.1875,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard6-val-trip-video",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.28125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-content-plan",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.1875,
+          "candidate_score": 0.28125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-instagram-post",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-paid-wrong-clip",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-music-narration",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.09375,
+          "candidate_score": 0.0625,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-film-long",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.28125,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.17708333333333334,
+      "candidate_score": 0.17708333333333334,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard6-val-trip-video",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-content-plan",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.1875,
+          "candidate_score": 0.1875,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-instagram-post",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-paid-wrong-clip",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-music-narration",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.09375,
+          "candidate_score": 0.09375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard6-val-film-long",
+          "tags": [
+            "hard6-hardest"
+          ],
+          "baseline_score": 0.28125,
+          "candidate_score": 0.28125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

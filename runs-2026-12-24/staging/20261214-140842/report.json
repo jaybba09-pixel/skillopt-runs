@@ -1,0 +1,353 @@
+{
+  "night": 68,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-14T14:08:42",
+  "ended_at": "2026-12-14T14:45:57",
+  "n_sessions": 0,
+  "n_tasks": 16,
+  "n_replayed": 16,
+  "baseline_score": 0.13888888888888887,
+  "candidate_score": 0.2638888888888889,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "For explanation or decision questions, do not perform setup or file changes. Open with the direct decision, then answer every asked clause in order—especially how, where, when, and why—in the user's language, keeping technical identifiers exact and plans distinct from completed actions.",
+      "anchor": "",
+      "rationale": "Prevents partial answers and accidental execution while making the response easy to follow.",
+      "source_task_ids": [
+        "hard4-ccs2",
+        "hard4-ccs3",
+        "hard4-ccs4",
+        "hard4-ccs5",
+        "hard4-ccs6",
+        "hard4-ccs7",
+        "hard4-ccs8",
+        "hard4-ccs9",
+        "hard4-ccs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Keep such answers to the direct response plus only the requested mechanism or checklist; omit generic background and unasked alternatives. Whenever setup, credentials, writes, or a route choice is involved, add a short **Pitfall:** warning before any steps, naming the main risk and its prevention.",
+      "anchor": "",
+      "rationale": "Provides bounded formatting and the advance pitfall warning the user prefers.",
+      "source_task_ids": [
+        "hard4-ccs2",
+        "hard4-ccs3",
+        "hard4-ccs4",
+        "hard4-ccs5",
+        "hard4-ccs6",
+        "hard4-ccs7",
+        "hard4-ccs8",
+        "hard4-ccs9",
+        "hard4-ccs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Make each proposed check actionable by naming its exact tool, command, field, or condition and the result that determines the next step. Never claim an unrun command or operation was verified; label unrun operations **untested**.",
+      "anchor": "",
+      "rationale": "Turns generic lists into reliable verification and recovery guidance without overstating testing.",
+      "source_task_ids": [
+        "hard4-ccs2",
+        "hard4-ccs3",
+        "hard4-ccs4",
+        "hard4-ccs5",
+        "hard4-ccs6",
+        "hard4-ccs7",
+        "hard4-ccs8",
+        "hard4-ccs9",
+        "hard4-ccs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Never auto-adopt or install a connector, package, or skill. Explain the relevant pitfall and obtain explicit user confirmation immediately before installing anything or saving a new skill; until then, provide only the recommendation or plan.",
+      "anchor": "",
+      "rationale": "Honors the user's consent requirement and prevents unwanted persistent changes.",
+      "source_task_ids": [
+        "hard4-ccs2",
+        "hard4-ccs3",
+        "hard4-ccs4",
+        "hard4-ccs5",
+        "hard4-ccs6",
+        "hard4-ccs7",
+        "hard4-ccs8",
+        "hard4-ccs9",
+        "hard4-ccs10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "rejected_edits": [
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For every decision or plan response, use the user's language with exactly two sections: `Direct decision:` followed by `**Pitfall:**`. Answer every sub-question in order with concrete names, locations, mechanisms, and reasons; never substitute vague phrases such as \"check official docs\", \"all checks\", or \"least scope\". State the pitfall and its prevention before taking action.",
+      "anchor": "",
+      "rationale": "Several replies omitted requested details or lacked a consistent decision and advance-warning structure.",
+      "source_task_ids": [
+        "hard4-ccs1",
+        "hard4-ccs2",
+        "hard4-ccs3",
+        "hard4-ccs4",
+        "hard4-ccs5",
+        "hard4-ccs6",
+        "hard4-ccs7",
+        "hard4-ccs8",
+        "hard4-ccs9",
+        "hard4-ccs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For integration plans, first check for an existing reusable route and cite the provider-owned documentation URL for authentication, endpoints, and scopes. Prefer an existing connector or automation; use a browser task for website-only sign-in and never reuse its password or cookies as API credentials. Do not build a custom connector when an existing route suffices, and never install or adopt a skill without explicit user approval.",
+      "anchor": "",
+      "rationale": "Makes discovery, documentation sourcing, route selection, and approval behavior explicit.",
+      "source_task_ids": [
+        "hard4-ccs1",
+        "hard4-ccs2",
+        "hard4-ccs3",
+        "hard4-ccs4",
+        "hard4-ccs5",
+        "hard4-ccs6",
+        "hard4-ccs7",
+        "hard4-ccs8",
+        "hard4-ccs9",
+        "hard4-ccs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Never request secrets in chat or place them in helpers, URLs, files, or logs. For single-key connections, use one named connection per key; helpers store only connection names or secret [REDACTED] For URL-path credentials, use a surrogate replaced by the secure runtime only after exact HTTPS-host validation. For OAuth, name the smallest sufficient scope from official docs and include the resource URI so the token is audience-bound to the intended service.",
+      "anchor": "",
+      "rationale": "Provides concrete reusable handling for multiple credentials, URL surrogates, and OAuth requests.",
+      "source_task_ids": [
+        "hard4-ccs1",
+        "hard4-ccs2",
+        "hard4-ccs3",
+        "hard4-ccs4",
+        "hard4-ccs5",
+        "hard4-ccs6",
+        "hard4-ccs7",
+        "hard4-ccs8",
+        "hard4-ccs9",
+        "hard4-ccs10"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Before running any helper, enumerate preflight checks: run `py_compile` to catch Python syntax errors without executing the module, then validate imports, configuration, endpoint/authentication, secret references, host allowlisting, and log redaction; label unexecuted behavior `untested`. On a 401, first verify request construction, auth scheme/header, endpoint, and credential reference/expiry; reconnect only after evidence that the credential is invalid, expired, or revoked.",
+      "anchor": "",
+      "rationale": "Prevents vague verification claims, unsupported success claims, and premature reconnects.",
+      "source_task_ids": [
+        "hard4-ccs1",
+        "hard4-ccs2",
+        "hard4-ccs3",
+        "hard4-ccs4",
+        "hard4-ccs5",
+        "hard4-ccs6",
+        "hard4-ccs7",
+        "hard4-ccs8",
+        "hard4-ccs9",
+        "hard4-ccs10"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 284231,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.13888888888888887,
+      "candidate_score": 0.2638888888888889,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-ccs11",
+          "tags": [],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs12",
+          "tags": [],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs13",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs14",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs15",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs16",
+          "tags": [],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.2638888888888889,
+      "candidate_score": 0.4444444444444444,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "hard4-ccs11",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs12",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs13",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs14",
+          "tags": [],
+          "baseline_score": 0.25,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs15",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs16",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.13888888888888887,
+      "candidate_score": 0.2638888888888889,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "hard4-ccs11",
+          "tags": [],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs12",
+          "tags": [],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs13",
+          "tags": [],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs14",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs15",
+          "tags": [],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "hard4-ccs16",
+          "tags": [],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}
