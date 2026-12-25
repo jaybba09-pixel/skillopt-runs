@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 120: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-writing-plans/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 120: 0 sessions -> 24 tasks
+[sleep] held-out 0.778 -> 0.778 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: When the user asks a conceptual, decision-making, or hypothetical planning question (such as whether to clarify a vague goal, split a broad step, handle an uncertain deadline, or triage a mid-task idea), answer the question directly in plain prose or concise bullets first—do NOT emit a one-line announcement or a full plan template unless the user explicitly asks to write a plan.
+   - [skill/add] When a prompt is vague or lacks a decided outcome (e.g., 'make a nice plan'), state clearly that brainstorming or clarifying the goal comes before planning, and list the missing decision dimensions (outcome, scope, deadline, budget, success criteria) instead of drafting a speculative plan.
+   - [skill/add] When evaluating whether a plan step is properly sized, explicitly state whether to split it and explain the checkable deliverable test: a step must be one concrete action with an independently verifiable output, whereas broad actions like 'make a video' must be broken into scripted, timed, generated, and synced subtasks.
+   - [skill/add] When time or cost is uncertain and the user asks for a fixed date, explicitly label it as an estimate with its assumptions, state why a guaranteed completion date cannot be promised (e.g., external queues or dependencies), and propose a bounded schedule or milestone window.
+   - [memory/add] Answer the user's decision or diagnostic question directly in the first sentence instead of starting with a plan draft or preamble.
+   - [memory/add] When goals, scope, deadlines, or success criteria are unclear, clarify the goal and required parameters before writing a plan, and state concrete assumptions or trade-offs.
+   - [memory/add] Decompose coarse, multi-stage tasks (such as producing a video) into smaller verifiable steps, and explicitly separate tentative time estimates from confirmed deadlines.
+   - [memory/add] Triage mid-task ideas into a backlog or deferred list rather than derailing the active plan, and warn in advance about scope, schedule, or skill-installation pitfalls without auto-adopting.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261225-091138
+[sleep] review it, then: python -m skillopt_sleep adopt

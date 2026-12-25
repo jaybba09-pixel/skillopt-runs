@@ -1,0 +1,9 @@
+=== abl-wp234678 queue start 2026-12-25 09:54:30 UTC ===
+=== ablation wp234678 start 2026-12-25 09:54:30 UTC ===
+already running pid=2137
+probe neon_echo=3 helium_echo=0
+proxy log lines before wp234678: 11980
+ablation wp234678 rc=0 duration_s=209 end 2026-12-25 09:58:10 UTC 
+kimi cache restored lines: 32
+proxy log lines after wp234678: 11993
+DONE 2026-12-25 09:58:10 UTC

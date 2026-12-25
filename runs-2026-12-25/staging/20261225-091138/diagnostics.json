@@ -1,0 +1,519 @@
+{
+  "night": 120,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 24,
+  "baseline_score": 0.7777777777777777,
+  "candidate_score": 0.7777777777777777,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "gen-wp13",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 6216,
+      "response_head": "Main aapka plan likh raha hoon.\n\n# Naye 10-Niyam (General Writing Plans) Ka Plan\n\n## Goal\nEk aisi step-by-step guide taiyar karna jisse koi bhi vyakti, jiske paas bilkul purana tajurba nahi hai aur ra",
+      "why": "all checks passed"
+    },
+    {
+      "id": "gen-wp14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 0,
+      "response_head": "",
+      "why": "failed: regex=(?i)(plan|lakshya|goal), regex=(?i)(kadam|kram|step|order), regex=(?i)(jaanch|naap|check|dikhega), regex=(?i)(seema|budget|samay|kharcha), regex=(?i)(andaza|pakka|estimate|tareekh), rege"
+    },
+    {
+      "id": "gen-wp15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.9166666666666666,
+      "response_len": 5990,
+      "response_head": "Main plan likh raha hoon.\n\n**Goal:** Ek aisi checklist banana jo saabit kare ki koi bhi general-writing-plan pura hai ya adhoora, aur \"naam, daam, kram sirf dimag me\" wali galti ko pakad kar bahar nik",
+      "why": "failed: regex=(?i)(faisla|report|batao|kasauti)"
+    },
+    {
+      "id": "gen-wp16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 7535,
+      "response_head": "Main yeh plan likh raha hoon.\n\n# Plan: 10 Naye Niym (Rules) aur 12 Checks ke saath \"General Writing Plans\" Skill Update\n\n**Goal:** \"general-writing-plans\" skill mein 10 naye, pakke niym (rules) add ka",
+      "why": "failed: regex=(?i)(seema|budget|samay|kharcha), regex=(?i)(faisla|report|batao|kasauti)"
+    },
+    {
+      "id": "gen-wp17",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 5162,
+      "response_head": "Main yojana likh raha hoon.\n\n**Lakshya:** User ki pasand aur nakaare gaye hisse ke aadhar par tay karna ki poori yojana dobara likhi jayegi ya sirf nakaara gaya hissa badla jayega, aur is nirnay ko la",
+      "why": "all checks passed"
+    },
+    {
+      "id": "gen-wp18",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 6348,
+      "response_head": "Main aapke liye plan likh raha hoon.\n\n# Plan: Kharcha Andaze Par Budget Bachaav (Buffer) Strategy\n\n## Goal\nJab kharcha andaze par ho aur andaza galat nikalne ka khatra ho, to budget ke andar ek struct",
+      "why": "all checks passed"
+    },
+    {
+      "id": "gen-wp19",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 7195,
+      "response_head": "Main aapke liye plan likh raha hoon.\n\n# Plan: Seema Samay Par Kaam Chhaantna (Time-Constraint Task Triage)\n\n## Goal\nJab samay seemit ho aur kaam usse zyada ho, toh har kaam ko ek pakki kasauti par naa",
+      "why": "all checks passed"
+    },
+    {
+      "id": "gen-wp20",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 6781,
+      "response_head": "Main aapke liye yeh plan likh raha hoon.\n\n# Plan: Beech me haal badalne par sahi faisla lena \u2014 Plan badalna kab zaroori hai aur kab bhatkaav hai\n\n## Goal\nEk clear, step-by-step decision framework bana",
+      "why": "all checks passed"
+    },
+    {
+      "id": "gen-wp21",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 8831,
+      "response_head": "Main aapke liye plan likh raha hoon.\n\n# Plan: \"Ek kadam fail ho jaye to dusra raasta plan me hai hi nahi\" \u2014 Is kami ko pakadne aur dur karne ka system\n\n## Goal (Ideal State)\nHar task ke har step me ek",
+      "why": "all checks passed"
+    },
+    {
+      "id": "gen-wp22",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.9166666666666666,
+      "response_len": 4368,
+      "response_head": "Main plan likh raha hoon.\n\n**Goal:** \"Zarurat par dekh lena\" jaisi line ko plan se hatakar uski jagah ek pakka, naapne layak kadam banana.\n\n**Definition of Done:** Plan mein koi bhi step aisi vague la",
+      "why": "failed: regex=(?i)(seema|budget|samay|kharcha)"
+    },
+    {
+      "id": "gen-wp23",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 3774,
+      "response_head": "Main plan likh raha hoon.\n\n**Goal:** Tay karna ki purane bandobast ko bina bataye badalna sahi hai ya nahi, aur general-writing-plans ke 10 niyam (approved 2026-12-25) ke mutabiq iska faisla record ka",
+      "why": "all checks passed"
+    },
+    {
+      "id": "gen-wp24",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 6049,
+      "response_head": "Main plan likh raha hoon.\n\nAapne ek zaroori kami pakdi hai \u2014 agar \"ho gaya\" (Definition of Done) clear nahi hai, toh kaam kabhi khatam nahi maana jayega aur executor bhatakte rahega. Kyunki aapne koi ",
+      "why": "all checks passed"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.7777777777777777,
+      "candidate_score": 0.4895833333333333,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen-wp13",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp14",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp15",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp16",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp17",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp18",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp19",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.4166666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp20",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp21",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp22",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp23",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp24",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.7777777777777777,
+      "candidate_score": 0.6631944444444444,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen-wp13",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp14",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp15",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp16",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp17",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp18",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp19",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp20",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp21",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp22",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp23",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp24",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.4583333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.7777777777777777,
+      "candidate_score": 0.7777777777777777,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen-wp13",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp14",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp15",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp16",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp17",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp18",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp19",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp20",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp21",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp22",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp23",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-wp24",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

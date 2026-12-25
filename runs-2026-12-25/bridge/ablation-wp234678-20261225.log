@@ -1,0 +1,41 @@
+gemini-web2api: already up on 8081
+=== wp234678 general-writing-plans picks=[2, 3, 4, 6, 7, 8] ===
+edit 2 [skill]: When a prompt is vague or lacks a decided outcome (e.g., 'make a nice plan'), state clearly that brainstorming or clarifying the goal comes before planning, and list the missing decision dimensions (outcome, scope, deadline, budget, success criteria) instead of drafting a speculative plan.
+edit 3 [skill]: When evaluating whether a plan step is properly sized, explicitly state whether to split it and explain the checkable deliverable test: a step must be one concrete action with an independently verifiable output, whereas broad actions like 'make a video' must be broken into scripted, timed, generated, and synced subtasks.
+edit 4 [skill]: When time or cost is uncertain and the user asks for a fixed date, explicitly label it as an estimate with its assumptions, state why a guaranteed completion date cannot be promised (e.g., external queues or dependencies), and propose a bounded schedule or milestone window.
+edit 6 [memory]: When goals, scope, deadlines, or success criteria are unclear, clarify the goal and required parameters before writing a plan, and state concrete assumptions or trade-offs.
+edit 7 [memory]: Decompose coarse, multi-stage tasks (such as producing a video) into smaller verifiable steps, and explicitly separate tentative time estimates from confirmed deadlines.
+edit 8 [memory]: Triage mid-task ideas into a backlog or deferred list rather than derailing the active plan, and warn in advance about scope, schedule, or skill-installation pitfalls without auto-adopting.
+gen-wp13 baseline=1.000 candidate=0.750
+gen-wp14 baseline=0.000 candidate=0.667
+gen-wp15 baseline=0.458 candidate=0.750
+gen-wp16 baseline=0.417 candidate=0.833
+gen-wp17 baseline=1.000 candidate=0.833
+gen-wp18 baseline=1.000 candidate=0.000
+gen-wp19 baseline=1.000 candidate=0.833
+gen-wp20 baseline=1.000 candidate=0.750
+gen-wp21 baseline=1.000 candidate=0.917
+gen-wp22 baseline=0.458 candidate=0.750
+gen-wp23 baseline=1.000 candidate=0.333
+gen-wp24 baseline=1.000 candidate=0.667
+{
+  "tag": "wp234678",
+  "skill": "general-writing-plans",
+  "picks": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+  ],
+  "baseline_avg": 0.778,
+  "candidate_avg": 0.674,
+  "gain": -0.104,
+  "improved": 4,
+  "same": 0,
+  "regressed": 8,
+  "gate": "REJECT",
+  "tokens": 25796,
+  "empty_responses": 1
+}

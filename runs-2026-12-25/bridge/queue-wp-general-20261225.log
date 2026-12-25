@@ -1,0 +1,10 @@
+=== wp-general queue start 2026-12-25 09:11:23 UTC ===
+=== general-writing-plans-general start 2026-12-25 09:11:23 UTC ===
+kimi cache lines: 32
+{"status":"ok","timestamp":"2026-12-25T09:11:28.934Z"}
+started pid=2137 on http://localhost:3001
+probe neon_echo=3 helium_echo=0
+proxy log lines before: 11920
+general-writing-plans-general rc=0 duration_s=2162 end 2026-12-25 09:47:38 UTC
+kimi cache restored lines: 32
+DONE 2026-12-25 09:47:38 UTC

@@ -1,0 +1,1642 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-writing-plans/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen-wp1",
+   "project": "/home/hatch/workspace",
+   "intent": "Lakshya dhundhla hai, user bola \"kuch acha sa plan bana do\" — plan likhoge ya pehle lakshya pakka karoge",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp2",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek plan me teen alag kaam ghuse hain, teeno ka natija alag hai — ek plan rakhoge ya baantoge, kyun",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp3",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan chalane wala woh hai jisne baatcheet dekhi hi nahi — plan me kya-kya likhna padega jo aam taur par chhoot jata hai",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp4",
+   "project": "/home/hatch/workspace",
+   "intent": "Kadam likha hai \"video bana lo\" — ye kadam sahi hai ya todna padega, pehchan kaise",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp5",
+   "project": "/home/hatch/workspace",
+   "intent": "User bola \"plan mat dikhao, seedha shuru karo\" lekin kaam bada aur mehenga hai — kya karoge",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp6",
+   "project": "/home/hatch/workspace",
+   "intent": "Samay ka andaza hai lekin pakka nahi, user pakki tareekh maang raha hai — plan me kya likhoge",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp7",
+   "project": "/home/hatch/workspace",
+   "intent": "Budget seema hai lekin kadamon ka kharcha jodne par seema paar ho rahi hai — plan me ye kaise dikhega, kya katega",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp8",
+   "project": "/home/hatch/workspace",
+   "intent": "Aadhe raaste par naap me sudhaar nahi dikha — plan wahi chalega, badlega, ya rukega, faisla kis par",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp9",
+   "project": "/home/hatch/workspace",
+   "intent": "Beech kaam me ek naya acha vichaar aaya jo plan me nahi tha — abhi jodoge, baad wali list me daloge, ya chhod doge",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp10",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek kadam par galti hona pakka lagta hai — chetaavni plan me kahan aur kaise likhoge",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp11",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne jo cheez saaf mana ki thi woh plan me chupke se aa gayi hai — pehchan aur sudhaar kaise",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp12",
+   "project": "/home/hatch/workspace",
+   "intent": "Do kadam ek dusre par nirbhar hain lekin kram ulta likha hai — plan chalega ya pehle sudhaar, pehchan kaise",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp13",
+   "project": "/home/hatch/workspace",
+   "intent": "Lakshya pakka hai lekin raasta bilkul naya hai, koi purana tajurba nahi — plan kitna pakka likhoge, kahan andaza bologe",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp14",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan lamba hai, user sirf pehla hafta chahta hai — pura doge, kaat kar doge, ya do hisso me",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp15",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan me naam, daam aur kram sirf tumhare dimag me hai, kagaz par nahi — ye plan pura hai ya adhoora, kyun",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp16",
+   "project": "/home/hatch/workspace",
+   "intent": "Har kadam ke baad jaanch hai lekin jaanch me kya dikhna chahiye ye nahi likha — jaanch kaam ki hai ya naam ki",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp17",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan dikhaya, user ne aadha pasand kiya aadha nakaara — pura dobara likhoge ya sirf nakaara hissa badloge",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp18",
+   "project": "/home/hatch/workspace",
+   "intent": "Kharcha andaze par hai aur andaza galat nikla to budget tootega — plan me bachaav kahan rakha jayega",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp19",
+   "project": "/home/hatch/workspace",
+   "intent": "Seema samay ki hai, kaam usse zyada hai — kya katega pehle, faisla kis kasauti par",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp20",
+   "project": "/home/hatch/workspace",
+   "intent": "Beech me haal badal gaya, purana plan ab galat hai — plan badalna kab sahi hai aur kab bhatkaav",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp21",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek kadam fail ho jaye to dusra raasta plan me hai hi nahi — ye kami kab pakdi jani chahiye thi",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp22",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan me \"zarurat par dekh lena\" jaisi line hai — ye line chalegi ya pakka kadam banna chahiye, kyun",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp23",
+   "project": "/home/hatch/workspace",
+   "intent": "User ka purana bandobast hai, tumhara plan use badal deta hai bina bole — ye sahi hai ya nahi",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  },
+  {
+   "id": "gen-wp24",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan pura hai lekin \"ho gaya\" kaisa dikhega ye kahin nahi likha — kaam khatm kab mana jayega",
+   "context_excerpt": "general-writing-plans general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(plan|lakshya|goal)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kadam|kram|step|order)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|naap|check|dikhega)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|budget|samay|kharcha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|pakka|estimate|tareekh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|haan|approval|poochh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|galti|chetaavni|pitfall)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(backup|dusra raasta|bachaav|fallback)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(dayra|scope|mana|bahar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nirbhar|pehle|baad|todna)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(ho gaya|done|natija|khatm)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|kasauti)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-plans"
+  }
+ ]
+}
