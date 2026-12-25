@@ -28,13 +28,13 @@ That repository ships the skills. **This one shows the work**: every question se
 | general-executing-plans | 0.326 → 0.646 selected edits | 12 / 0 / 0 | Adopted, gate accept |
 | general-diagnosing | 0.233 → 0.580 | 12 / 0 / 0 | Adopted, gate accept |
 | general-brainstorming | 0.385 → 0.469 | 7 / 5 / 0 | Adopted, gate accept |
-| general-verification | 0.205 → 0.149 candidate | 3 / 1 / 8 | Rejected |
-| general-finishing-work | 0.267 → 0.233 candidate | 8 / 0 / 4 | Rejected |
+| general-verification | 0.233 → 0.375 selected edits (full bundle 0.233 → 0.229) | 10 / 2 / 0 | Adopted 2026-12-25, gate accept |
+| general-finishing-work | 0.205 → 0.479 selected edits (full bundle 0.205 → 0.240) | 11 / 1 / 0 | Adopted 2026-12-25, gate accept |
 | general-using-superpowers | 0.201 → 0.264 candidate | 9 / 0 / 3 | Rejected |
 | general-writing-skills | 0.306 → 0.267 candidate | 4 / 2 / 6 | Rejected |
 | general-custom-connector-setup | 0.264 → 0.146 candidate | 0 / 2 / 10 | Rejected |
 
-Eleven skills are adopted in the main repository. Selected-edit rows are ablation tests: only the named edits from a rejected full bundle were applied and measured on the same held-out questions. Full-bundle rejects, ablation results, and every cycle log are in `runs-2026-12-24/` — including the 2026-12-24 afternoon/evening cycles and the three night runs of 2026-12-25 (systematic-debugging reject, brainstorming accept, diagnosing accept).
+Thirteen skills are adopted in the main repository. Selected-edit rows are ablation tests: only the named edits from a rejected full bundle were applied and measured on the same held-out questions. Full-bundle rejects, ablation results, and every cycle log are in `runs-2026-12-24/` — including the 2026-12-24 afternoon/evening cycles and the three night runs of 2026-12-25 (systematic-debugging reject, brainstorming accept, diagnosing accept).
 
 Full history, including every earlier cycle, is in the main repository's [evidence file](https://github.com/jaybba09-pixel/muse-optimized-skills/blob/main/evidence/RESULTS.md).
 
@@ -42,7 +42,7 @@ Full history, including every earlier cycle, is in the main repository's [eviden
 
 - `runs-2026-12-24/bridge/` — question sets (`tasks-*.json`), cycle logs, the skills as they stood during the runs, and the queue scripts that ran them.
 - `runs-2026-12-24/staging/` — one folder per cycle: `report.md` (the gate verdict), `evidence.jsonl` (per-question scores), `proposed_SKILL.md` (what the teacher proposed), and diagnostics.
-- `runs-2026-12-25/` — same layout for 2026-12-25: five morning cycles on maintainer-task questions, three selected-edit tests (verification and finishing-work gate accept, writing-skills reject on empty answers), then three cycles on new general questions written for any Muse user (dispatching-parallel, subagent-driven gate accept, agent-reach) and their selected-edit tests.
+- `runs-2026-12-25/` — same layout for 2026-12-25: five morning cycles on maintainer-task questions, three selected-edit tests (verification and finishing-work gate accept, adopted 2026-12-25; writing-skills reject on empty answers), then three cycles on new general questions written for any Muse user (dispatching-parallel, subagent-driven gate accept, agent-reach) and their selected-edit tests.
 
 Start with any `report.md` — it tells you the verdict and the numbers behind it in one page.
 
