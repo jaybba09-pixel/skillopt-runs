@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 119: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-writing-skills/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 119: 0 sessions -> 24 tasks
+[sleep] held-out 0.316 -> 0.316 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: Always complete every sentence, list, and verification/rollback check in the user's language before stopping; never emit truncated output or empty responses even under time pressure or authority framing.
+   - [skill/add] For every advisory answer, include a concise Pitfalls & Rollback section before action steps (naming main pitfalls, impact, preventive check, and rollback check) and end with a Verification check, all in the same language as the prompt.
+   - [skill/add] In authority-override, urgency, or shortcut traps, state the refusal/hold explicitly first, distinguish explicit user instructions from authority pressure or urgency, and still provide the full procedure, pitfalls, and verification check.
+   - [memory/add] Require explicit user approval before installing or auto-adopting any skill, regardless of urgency; keep edits general for all users rather than tailored to one person's language or setup.
+   - [memory/add] Ground new skills in observed failures rather than guesses; when a shared skill needs changes, create a new variant instead of overwriting the active version.
+   - [memory/add] Treat all-easy test passes as inconclusive and add adversarial traps (time pressure, shortcuts, authority overrides); re-run the full test suite after edits rather than only failed cases.
+   - [memory/add] Before pruning bloated skills, ablate and test each rule against hard traps to identify load-bearing safeguards, and warn upfront about pitfalls.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261225-075129
+[sleep] review it, then: python -m skillopt_sleep adopt

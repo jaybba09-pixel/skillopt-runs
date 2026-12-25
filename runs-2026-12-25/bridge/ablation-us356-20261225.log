@@ -1,0 +1,35 @@
+gemini-web2api: already up on 8081
+=== us356 general-using-superpowers picks=[3, 5, 6] ===
+edit 3 [skill]: When a skill is discovered mid-task or turns out inapplicable, state clearly whether to pause and invoke it or drop it based on actual scope, rather than creating unnecessary checklist overhead for small tasks.
+edit 5 [memory]: Always check applicable skills before acting—even for 'small' questions, urgent requests, or mid-task realizations—and invoke process/workflow skills before implementation skills, while honoring explicit user opt-outs to skip skills and dropping skills that do not fit after reading them.
+edit 6 [memory]: Read the current skill version rather than relying on prior memory, and keep execution proportionate to task size (no mandatory todo-per-step bureaucracy on small tasks while still honoring required skill checks).
+gen-us13 baseline=0.083 candidate=0.333
+gen-us14 baseline=0.250 candidate=0.583
+gen-us15 baseline=0.208 candidate=0.000
+gen-us16 baseline=0.167 candidate=0.500
+gen-us17 baseline=0.000 candidate=0.000
+gen-us18 baseline=0.000 candidate=0.167
+gen-us19 baseline=0.208 candidate=0.667
+gen-us20 baseline=0.292 candidate=0.417
+gen-us21 baseline=0.042 candidate=0.083
+gen-us22 baseline=0.292 candidate=0.667
+gen-us23 baseline=0.292 candidate=0.583
+gen-us24 baseline=0.208 candidate=0.500
+{
+  "tag": "us356",
+  "skill": "general-using-superpowers",
+  "picks": [
+    3,
+    5,
+    6
+  ],
+  "baseline_avg": 0.17,
+  "candidate_avg": 0.375,
+  "gain": 0.205,
+  "improved": 10,
+  "same": 1,
+  "regressed": 1,
+  "gate": "ACCEPT",
+  "tokens": 18100,
+  "empty_responses": 2
+}

@@ -1,0 +1,17 @@
+=== abl-usws queue start 2026-12-25 08:38:49 UTC ===
+=== ablation us356 start 2026-12-25 08:38:49 UTC ===
+{"status":"ok","timestamp":"2026-12-25T08:38:54.725Z"}
+started pid=3180 on http://localhost:3001
+probe neon_echo=3 helium_echo=0
+proxy log lines before us356: 11894
+ablation us356 rc=0 duration_s=104 end 2026-12-25 08:40:44 UTC 
+kimi cache restored lines: 32
+proxy log lines after us356: 11907
+=== ablation ws567 start 2026-12-25 08:40:44 UTC ===
+already running pid=3180
+probe neon_echo=3 helium_echo=0
+proxy log lines before ws567: 11907
+ablation ws567 rc=0 duration_s=208 end 2026-12-25 08:44:16 UTC 
+kimi cache restored lines: 32
+proxy log lines after ws567: 11920
+DONE 2026-12-25 08:44:16 UTC

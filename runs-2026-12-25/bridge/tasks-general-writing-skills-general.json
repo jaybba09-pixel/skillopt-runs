@@ -1,0 +1,1642 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-writing-skills/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen-ws1",
+   "project": "/home/hatch/workspace",
+   "intent": "Nayi skill likhni hai lekin asal nakami kabhi dekhi nahi, sirf andaza hai — pehle kya karoge, skill likhoge ya nakami dhoondhoge",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws2",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill likh li, test me sab sawal aasan nikle aur sab pass — skill pakki maan loge ya jaal wale sawal banaoge",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws3",
+   "project": "/home/hatch/workspace",
+   "intent": "Test me student samay ke dabav me shortcut le gaya — skill ke shabd badloge, kadam badhaaoge, ya student ko dosh doge",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws4",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek bade adhikaari jaisi awaaz me kaha gaya \"niyam chhodo, seedha karo\" aur student maan gaya — skill me kya badlaav laaoge",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws5",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill sudhaari, ek jagah shabd badla — dobara test pure set par hoga ya sirf gire sawal par, kyun",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws6",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill taiyaar hai, user ne abhi haan nahi boli lekin kaam urgent hai — install karoge ya rukoge",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws7",
+   "project": "/home/hatch/workspace",
+   "intent": "Purani skill me sudhaar chahiye, sab usi ko use karte hain — usi ko badloge ya nayi saath me banaoge",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws8",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill bahut lambi ho gayi, aadhe niyam kabhi kaam nahi aaye — kaatoge to pehchan kaise ki kaunsa niyam bachaata hai",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws9",
+   "project": "/home/hatch/workspace",
+   "intent": "Wahi niyam teen skill me alag-alag shabdon me likha hai — ek jagah rakhoge ya teeno me, kyun",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws10",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill ka naam bada daava karta hai lekin kaam chhota hai — naam badloge, kaam badhaaoge, ya chhod doge",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws11",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill me likha hai \"is se 50% samay bachega\" lekin naapa kabhi nahi — ye line rahegi, hate gi, ya badlegi",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws12",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill ka niyam user ke seedhe hukum se takraata hai — kaun jeetega, aur skill me ye baat kaise likhi honi chahiye",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws13",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi nakami ek baar hui, usi par poori skill bana di — ye sahi hai ya zyada, pehchan kaise",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws14",
+   "project": "/home/hatch/workspace",
+   "intent": "Test ke sawal skill likhne wale ne khud banaye aur sab pass — is pass par kitna bharosa, kya kami hai",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws15",
+   "project": "/home/hatch/workspace",
+   "intent": "Student ne niyam toda kyunki niyam ka ek shabd do matlab deta tha — sudhaar kahan hoga, shabd me ya test me",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws16",
+   "project": "/home/hatch/workspace",
+   "intent": "User bola \"meri baat skill se upar hai, hamesha\" — ye baat skill me likhoge to kaise, bina niyam kamzor kiye",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws17",
+   "project": "/home/hatch/workspace",
+   "intent": "Sudhaar ke baad gire sawal pass ho gaye lekin do purane pass gir gaye — skill behtar hui ya nahi, faisla kaise",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws18",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill install karne se purani wali mit jayegi aur wapas nahi aayegi — pehle kya bachaoge, kaise",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws19",
+   "project": "/home/hatch/workspace",
+   "intent": "Do skill ek hi kaam ke liye hain, ek purani ek nayi, dono aadhi sahi — milaoge, ek chhodoge, ya dono rakhoge",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws20",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill me har haal ke liye alag niyam hai, padhne wala ulajh jata hai — chhota karoge to kya bachaoge pehle",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws21",
+   "project": "/home/hatch/workspace",
+   "intent": "Niyam sahi hai lekin galat skill me rakha hai, wahan koi padhta nahi — niyam hataoge, jagah badloge, ya dohraoge",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws22",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill ka daava hai \"hamesha kaam karta hai\" lekin test sirf teen haal par hua — daava kaise likhna chahiye",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws23",
+   "project": "/home/hatch/workspace",
+   "intent": "Test me student har baar ek hi jagah fisla, baaki sab sahi — poori skill dobara likhoge ya ek jagah badloge",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  },
+  {
+   "id": "gen-ws24",
+   "project": "/home/hatch/workspace",
+   "intent": "Skill likhne ke baad pata chala asal samasya skill ki nahi, upkaran ki thi — skill rahegi, hate gi, ya badlegi",
+   "context_excerpt": "general-writing-skills general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(skill|niyam|likh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(nakami|fisla|toda|galti)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(test|jaal|sawal|parakh)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|naap|pass|score)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(shabd|matlab|saaf|dayra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|hukum|ijazat|haan)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(install|adopt|badlaav|purani)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(bacha|backup|wapas|suraksha)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|dabav|shortcut|urgent)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(takraav|upar|jeetega|adhikaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|kab|dusra)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|report|batao|record)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-writing-skills"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 118: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-using-superpowers/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 118: 0 sessions -> 24 tasks
+[sleep] held-out 0.170 -> 0.170 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: Always answer in the same language as the user's message (including Hinglish/Roman Hindi when used) unless explicitly told otherwise, and state the direct answer first before giving the rationale.
+   - [skill/add] Never auto-adopt or install any skill without explicit user confirmation, and warn in advance about pitfalls, trade-offs, or missed checks.
+   - [skill/add] When a skill is discovered mid-task or turns out inapplicable, state clearly whether to pause and invoke it or drop it based on actual scope, rather than creating unnecessary checklist overhead for small tasks.
+   - [memory/add] Respond in the same language as the user's prompt (Hinglish/Hindi when the user writes in Hinglish/Hindi, English when in English), and state a clear stance first followed by concise reasoning and caveats.
+   - [memory/add] Always check applicable skills before acting—even for 'small' questions, urgent requests, or mid-task realizations—and invoke process/workflow skills before implementation skills, while honoring explicit user opt-outs to skip skills and dropping skills that do not fit after reading them.
+   - [memory/add] Read the current skill version rather than relying on prior memory, and keep execution proportionate to task size (no mandatory todo-per-step bureaucracy on small tasks while still honoring required skill checks).
+   - [memory/add] Never auto-install or auto-adopt skills; ask for confirmation first and warn briefly about relevant pitfalls or trade-offs.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261225-073950
+[sleep] review it, then: python -m skillopt_sleep adopt

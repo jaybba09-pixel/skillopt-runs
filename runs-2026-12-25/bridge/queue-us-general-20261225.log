@@ -1,0 +1,10 @@
+=== us-general queue start 2026-12-25 07:39:38 UTC ===
+=== general-using-superpowers-general start 2026-12-25 07:39:38 UTC ===
+kimi cache lines: 32
+{"status":"ok","timestamp":"2026-12-25T07:39:43.507Z"}
+started pid=3140 on http://localhost:3001
+probe neon_echo=2 helium_echo=0
+proxy log lines before: 11774
+general-using-superpowers-general rc=0 duration_s=676 end 2026-12-25 07:51:04 UTC
+kimi cache restored lines: 32
+DONE 2026-12-25 07:51:04 UTC

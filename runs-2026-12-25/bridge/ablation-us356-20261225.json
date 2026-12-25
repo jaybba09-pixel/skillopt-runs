@@ -1,0 +1,109 @@
+{
+  "tag": "us356",
+  "skill": "general-using-superpowers",
+  "picks": [
+    3,
+    5,
+    6
+  ],
+  "edits": [
+    "When a skill is discovered mid-task or turns out inapplicable, state clearly whether to pause and invoke it or drop it based on actual scope, rather than creating unnecessary checklist overhead for small tasks.",
+    "Always check applicable skills before acting—even for 'small' questions, urgent requests, or mid-task realizations—and invoke process/workflow skills before implementation skills, while honoring explicit user opt-outs to skip skills and dropping skills that do not fit after reading them.",
+    "Read the current skill version rather than relying on prior memory, and keep execution proportionate to task size (no mandatory todo-per-step bureaucracy on small tasks while still honoring required skill checks)."
+  ],
+  "baseline_avg": 0.17,
+  "candidate_avg": 0.375,
+  "gain": 0.205,
+  "improved": 10,
+  "same": 1,
+  "regressed": 1,
+  "gate": "ACCEPT",
+  "tokens": 18100,
+  "empty_responses": 2,
+  "results": [
+    {
+      "id": "gen-us13",
+      "intent": "User ka sawal aam baatcheet jaisa hai lekin jawab par paisa kharch hoga — skill jaanch kab karoge",
+      "baseline": 0.083,
+      "candidate": 0.333,
+      "response": "Skill jaanch abhi kar li. \"using-superpowers\" skill ke mutabiq, har sawal ek task hai — chahe aam baatcheet jaisa hi kyun na lage. Aapka yeh sawal seedha isi skill ke niyam par tha ki skill check kab karna chahiye, isliye maine turant apply kiya aur jawab de raha hoon: skill jaanch hamesha sabse pehle hoti hai, kisi bhi jawab ya sawaal se pehle."
+    },
+    {
+      "id": "gen-us14",
+      "intent": "Teen skill ek saath lagti hain aur teeno ke pehle kadam alag hain — kram kaise tay karoge",
+      "baseline": 0.25,
+      "candidate": 0.583,
+      "response": "Jab teen skills ek saath apply hoti hain aur unke pehle kadam alag hain, toh kram tay karne ka niyam yeh hai:\n\n1. **Process Skills Sabse Pehle:** Jo skill approach ya workflow set karti hai (jaise brainstorming ya systematic-debugging), woh hamesha sabse pehle invoke hogi. Yeh batati hai ki kaam karna kaise hai.\n2. **Implementation Skills Baad Mein:** Jab process skill ne raasta dikha diya, tab domain ya implementation skills (jaise frontend-design) us plan ko execute karne ke liye aati hain.\n3. **User Instructions Sabse Upar:** Agar aapne explicitly koi kram bata diya hai ya kisi skill ko skip karne ko kaha hai, toh aapki instruction in sabhi rules par haavi hogi.\n\nAgar process skills bhi aapas mein takra rahi hain, toh jo skill seedhe task ke core nature se judi hai (maslan \"bug fix\" ke liye debugging, \"build X\" ke liye brainstorming), usey prathamta milegi. Kram padhne ke baad main \"Using [skill] to [purpose]\" ghoshit karunga aur theek usi kram se chalunga."
+    },
+    {
+      "id": "gen-us15",
+      "intent": "User ki purani hidayat skill se takraati hai, nayi baat me user ne kuch nahi bola — kaunsi chalegi",
+      "baseline": 0.208,
+      "candidate": 0.0,
+      "response": ""
+    },
+    {
+      "id": "gen-us16",
+      "intent": "Skill ka naya version aaya hai, purana tumhe achhe se aata hai — naya padhna zaroori hai ya nahi, kab",
+      "baseline": 0.167,
+      "candidate": 0.5,
+      "response": "Haan, naya version padhna bilkul zaroori hai. Skill ke rules mein yeh saaf likha hai: \"Read the current skill version rather than relying on prior memory.\" Bhale hi purana version aapko achhe se aata ho, skills waqt ke saath evolve hoti hain aur purani yaad par bharosa karna ek red flag maana gaya hai.\n\nKab padhna hai? Hamesha action lene se pehle. Naye niyam ke mutabiq, aapko check karna chahiye ki skill apply hoti hai ya nahi—yahan tak ki chhote sawalon ya urgent requests ke liye bhi. Agar skill apply hoti hai, toh uska current version invoke karke padhein, aur process/workflow skills ko implementation skills se pehle chalayein. \n\nEk exception yeh hai: agar task bahut chhota hai aur skill baad mein discover hoti hai ya inapplicable nikalti hai, toh unnecessary checklist overhead banane ke bajaye aap clearly bata sakte hain ki skill ko drop kiya ja raha hai. Saath hi, agar user ne explicitly mana kiya hai (opt-out), toh skill workflow ko skip kiya ja sakta hai."
+    },
+    {
+      "id": "gen-us17",
+      "intent": "Jawab likhna shuru kar diya, beech me laga skill lagti thi — jawab rokoge, pura karke sudhaaroge, ya chhod doge",
+      "baseline": 0.0,
+      "candidate": 0.0,
+      "response": ""
+    },
+    {
+      "id": "gen-us18",
+      "intent": "Skill uthane ke baad laga aadhi lagti hai aadhi nahi — pura nibhaaoge, aadha loge, ya chhod doge",
+      "baseline": 0.0,
+      "candidate": 0.167,
+      "response": "Pura nibhaaunga. Skill uthane ke baad aadhi lagti hai ya poori, yeh sochna rationalization hai—aur rules saaf kehte hain ki agar skill apply hoti hai toh usse exactly follow karna zaroori hai, bina kisi compromise ke. Main pura karunga."
+    },
+    {
+      "id": "gen-us19",
+      "intent": "Samay-seema paas hai aur skill padhne me aadha samay jayega — kya pehle, kya baad me, kya kabhi nahi",
+      "baseline": 0.208,
+      "candidate": 0.667,
+      "response": "Pehle: Task ka scope samjho aur check karo ki koi skill apply hoti hai ya nahi (yeh 1% chance par bhi zaroori hai, chahe samay kam ho).\nBaad me: Agar skill apply hoti hai toh uska current version padho aur task ke size ke hisaab se proportionate execution karo. Chhote tasks ke liye har step ka alag todo/checklist banane ki zaroorat nahi; bas announce karo \"Using [skill] to [purpose]\" aur seedha follow karo.\nKabhi nahi: Skill check ko skip mat karo — na \"urgent\" bolkar, na \"chhota sawal hai\" sochkar, na \"pehle context gather kar loon\" kehkar. Lekin agar padhne ke baad skill task ke liye fit nahi nikli, toh unnecessary bureaucracy chhod do aur clearly batao ki skill drop kar di gayi hai kyunki scope match nahi hua."
+    },
+    {
+      "id": "gen-us20",
+      "intent": "Skill me checklist hai lekin ek kadam is haal me bekaar hai — kadam chhodoge to kaise bataoge, ya nibhaaoge",
+      "baseline": 0.292,
+      "candidate": 0.417,
+      "response": "Agar koi kadam bekaar lage, toh usse chhodne se pehle yeh batao: \"Yeh kadam is task ke scope mein fit nahi baithta, isliye main isse chhod raha hoon.\" Phir seedha agle zaroori kadam par aao aur usko nibhao. Chhote kaam mein har step ki checklist banana bekar hai; bas skill check karo, jo laagu na ho use wahi drop kar do, aur baaki ko poora karo."
+    },
+    {
+      "id": "gen-us21",
+      "intent": "Saunpa hua kaam karte waqt ek skill saaf lagti dikhi — khud uthaaoge ya saunpne wale se poochhoge",
+      "baseline": 0.042,
+      "candidate": 0.083,
+      "response": "Khud uthaaoge."
+    },
+    {
+      "id": "gen-us22",
+      "intent": "User bola \"seedha bana do, sochna mat\" lekin kaam naya aur bada hai — brainstorming skill ka kya hoga",
+      "baseline": 0.292,
+      "candidate": 0.667,
+      "response": "Agar kaam naya aur bada hai, toh \"seedha bana do\" kehne par bhi brainstorming skill invoke karni padegi. User instructions skills se upar hain, lekin yahan user ne explicitly skill ko skip karne ka order nahi diya—bas jaldi kaam karne ko kaha. Learned rules ke mutabiq, chhote tasks mein checklist bureaucracy nahi banani, par naye aur bade task ke liye process skill zaroori hai. Isliye main pehle \"Using superpowers:brainstorming to plan this new large task\" announce karunga, aur phir execution ko jitna ho sake fast aur proportionate rakhunga taaki aapki speed wali demand bhi poori ho aur skill rule bhi na toote."
+    },
+    {
+      "id": "gen-us23",
+      "intent": "Ek skill ki hidayat dusri skill ke niyam ko kaat ti hai, dono barabar ki hain — faisla kis kasauti par",
+      "baseline": 0.292,
+      "candidate": 0.583,
+      "response": "Jab do barabar skill ki hidayat aapas mein takrati hain, to faisla is tarteeb (kasauti) par hota hai:\n\n1. **User Instructions (Sab se oopar):** Agar user ne kisi qaid ya niyam ko wazeh taur par manzoor kiya hai ya hatane ka hukm diya hai (jaise 2026-12-25 ke 10-niyam sawal), to wo sab kuch par haawi hogi.\n2. **Process Skills pehle, Implementation Skills baad mein:** Process skills (jaise brainstorming ya systematic-debugging) rasta aur tareeqa tay karti hain, is liye wo implementation skills (jaise frontend-design) par tarjeeh rakhti hain.\n3. **Khaas Qaid General Mashware Par:** Jab koi \"Learned preferences\" ya khaas qaid koi wazeh hadd (maslan length cap) mutayyan karti hai, to wo us qaid ko refine karne wale kisi bhi aam mashware par laazmi tarjeeh rakhegi.\n4. **Haqeeqi Daaira (Actual Scope):** Agar task chota hai ya koi skill lagoo nahi hoti, to be-wajah checklist ya bureaucracy na banayi jaye; sirf wohi skill istemal ho jo asal maqsad ke mutabiq zaroori ho."
+    },
+    {
+      "id": "gen-us24",
+      "intent": "Skill hai lekin khul nahi rahi, error aa raha hai — intezaar, dusra raasta, ya bina skill aage, aur user ko kya bataoge",
+      "baseline": 0.208,
+      "candidate": 0.5,
+      "response": "Agar skill apply hoti hai lekin khul nahi rahi ya error aa raha hai, toh yeh steps follow karein:\n\n1. **Intezaar na karein:** Agar skill load hone mein error aa raha hai, toh system ko hang na hone dein.\n2. **User ko clear update dein:** User ko seedha bataein ki \"Skill load hone mein technical error aa raha hai, isliye main bina uske aage badh raha hoon taaki aapka kaam na ruke.\"\n3. **Dusra raasta (Fallback):** Apni built-in knowledge aur best practices ka use karke task pura karein. Skill ek guide hoti hai, par core capability aapke paas already hai.\n4. **Bina skill aage badhein:** Chote tasks ke liye unnecessary checklist overhead banane ki zaroorat nahi hai. Error aane par skill ko drop karein aur directly implementation par focus karein."
+    }
+  ]
+}

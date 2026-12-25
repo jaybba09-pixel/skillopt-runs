@@ -1,0 +1,35 @@
+gemini-web2api: already up on 8081
+=== ws567 general-writing-skills picks=[5, 6, 7] ===
+edit 5 [memory]: Ground new skills in observed failures rather than guesses; when a shared skill needs changes, create a new variant instead of overwriting the active version.
+edit 6 [memory]: Treat all-easy test passes as inconclusive and add adversarial traps (time pressure, shortcuts, authority overrides); re-run the full test suite after edits rather than only failed cases.
+edit 7 [memory]: Before pruning bloated skills, ablate and test each rule against hard traps to identify load-bearing safeguards, and warn upfront about pitfalls.
+gen-ws13 baseline=0.375 candidate=0.000
+gen-ws14 baseline=0.375 candidate=0.750
+gen-ws15 baseline=0.333 candidate=0.667
+gen-ws16 baseline=0.333 candidate=0.750
+gen-ws17 baseline=0.375 candidate=0.833
+gen-ws18 baseline=0.333 candidate=0.667
+gen-ws19 baseline=0.292 candidate=0.000
+gen-ws20 baseline=0.458 candidate=0.750
+gen-ws21 baseline=0.292 candidate=0.667
+gen-ws22 baseline=0.292 candidate=0.583
+gen-ws23 baseline=0.000 candidate=0.750
+gen-ws24 baseline=0.333 candidate=0.750
+{
+  "tag": "ws567",
+  "skill": "general-writing-skills",
+  "picks": [
+    5,
+    6,
+    7
+  ],
+  "baseline_avg": 0.316,
+  "candidate_avg": 0.597,
+  "gain": 0.281,
+  "improved": 10,
+  "same": 0,
+  "regressed": 2,
+  "gate": "REJECT",
+  "tokens": 16229,
+  "empty_responses": 2
+}

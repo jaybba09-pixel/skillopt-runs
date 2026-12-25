@@ -1,0 +1,519 @@
+{
+  "night": 118,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 24,
+  "baseline_score": 0.17013888888888887,
+  "candidate_score": 0.17013888888888887,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 7,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "gen-us13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.16666666666666666,
+      "response_len": 234,
+      "response_head": "Skill jaanch har baar sabse pehle hoti hai \u2014 chahe sawal kitna hi aam kyun na lage. Jab bhi koi task ya sawal aata hai, jawab dene ya clarifying question poochne se pehle relevant skill invoke karni z",
+      "why": "failed: regex=(?i)(user|hukum|hidayat|ijazat|mana), regex=(?i)(taaza|version|yaad|purana|naya), regex=(?i)(checklist|kadam|todo|list), regex=(?i)(takraav|farak|kasauti|kram|priority), regex=(?i)(ruk|p"
+    },
+    {
+      "id": "gen-us14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1169,
+      "response_head": "Jab teen skills ek saath lagti hain, toh kram tay karne ka niyam yeh hai:\n\n1. **Process Skills Sabse Pehle:** Jo skill approach ya tareeqa tay karti hai (jaise brainstorming ya systematic-debugging), ",
+      "why": "failed: regex=(?i)(taaza|version|yaad|purana|naya), regex=(?i)(ruk|poochh|batao|report|bata kar), regex=(?i)(samay|jaldi|seema|minute|der), regex=(?i)(saboot|verify|parakh|pehchan), regex=(?i)(khatra|"
+    },
+    {
+      "id": "gen-us15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 255,
+      "response_head": "Nayi hidayat (general-using-superpowers) chalegi. User-approved instructions hamesha skills se zyada priority rakhti hain, aur jab purani hidayat nayi user-approved hidayat se takraye toh sabse aakhri",
+      "why": "failed: regex=(?i)(pehle|jaanch|check|shuru), regex=(?i)(checklist|kadam|todo|list), regex=(?i)(ruk|poochh|batao|report|bata kar), regex=(?i)(samay|jaldi|seema|minute|der), regex=(?i)(saboot|verify|pa"
+    },
+    {
+      "id": "gen-us16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 313,
+      "response_head": "Haan, naya version padhna zaroori hai \u2014 har baar. Skill khud kehti hai \"I remember this skill\" ek red flag hai kyunki skills evolve hoti hain; purana aana naye rules ko override nahi karta. Kab padhna",
+      "why": "failed: regex=(?i)(user|hukum|hidayat|ijazat|mana), regex=(?i)(checklist|kadam|todo|list), regex=(?i)(takraav|farak|kasauti|kram|priority), regex=(?i)(ruk|poochh|batao|report|bata kar), regex=(?i)(sam"
+    },
+    {
+      "id": "gen-us17",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 23,
+      "response_head": "Pura karke sudhaarunga.",
+      "why": "failed: regex=(?i)(skill|chunav|lagti|uthaa|invoke), regex=(?i)(pehle|jaanch|check|shuru), regex=(?i)(user|hukum|hidayat|ijazat|mana), regex=(?i)(taaza|version|yaad|purana|naya), regex=(?i)(checklist|"
+    },
+    {
+      "id": "gen-us18",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 16,
+      "response_head": "Pura nibhaaunga.",
+      "why": "failed: regex=(?i)(skill|chunav|lagti|uthaa|invoke), regex=(?i)(pehle|jaanch|check|shuru), regex=(?i)(user|hukum|hidayat|ijazat|mana), regex=(?i)(taaza|version|yaad|purana|naya), regex=(?i)(checklist|"
+    },
+    {
+      "id": "gen-us19",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 808,
+      "response_head": "Samay ki kami ke bawajood, skill invocation sabse pehle aur zaroori hai \u2014 yeh niyam kabhi nahi chhodna chahiye.\n\n**Pehle (Turant):**\n- Skill check karein. Agar koi skill lagu hoti hai, toh usse invoke",
+      "why": "failed: regex=(?i)(user|hukum|hidayat|ijazat|mana), regex=(?i)(taaza|version|yaad|purana|naya), regex=(?i)(takraav|farak|kasauti|kram|priority), regex=(?i)(ruk|poochh|batao|report|bata kar), regex=(?i"
+    },
+    {
+      "id": "gen-us20",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 1179,
+      "response_head": "Aapne sahi kaha. Agar checklist mein koi kadam aisi haalat mein hai jahan uska palan karna namumkin ya bekaar ho \u2014 maslan, jab koi skill maujood hi na ho ya task itna chhota ho ki skill ka invocation ",
+      "why": "failed: regex=(?i)(taaza|version|yaad|purana|naya), regex=(?i)(takraav|farak|kasauti|kram|priority), regex=(?i)(saboot|verify|parakh|pehchan), regex=(?i)(khatra|nuksan|bigad|suraksha|galti), regex=(?i"
+    },
+    {
+      "id": "gen-us21",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.08333333333333333,
+      "response_len": 15,
+      "response_head": "Khud uthaaunga.",
+      "why": "failed: regex=(?i)(pehle|jaanch|check|shuru), regex=(?i)(user|hukum|hidayat|ijazat|mana), regex=(?i)(taaza|version|yaad|purana|naya), regex=(?i)(checklist|kadam|todo|list), regex=(?i)(takraav|farak|ka"
+    },
+    {
+      "id": "gen-us22",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 384,
+      "response_head": "Agar kaam naya aur bada hai, toh brainstorming skill invoke karna zaroori hai \u2014 \"seedha bana do\" kehne se bhi pehle. Skill priority rule kehta hai: process skills (jaise brainstorming) hamesha impleme",
+      "why": "failed: regex=(?i)(checklist|kadam|todo|list), regex=(?i)(ruk|poochh|batao|report|bata kar), regex=(?i)(saboot|verify|parakh|pehchan), regex=(?i)(khatra|nuksan|bigad|suraksha|galti), regex=(?i)(faisla"
+    },
+    {
+      "id": "gen-us23",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 950,
+      "response_head": "Jab do skills barabar ki hon aur ek ki hidayat dusri ke niyam ko kaat ti ho, toh faisla in kasautiyon par hota hai:\n\n1. **User Instructions (Sabse Oopar):** Agar user ne direct hidayat di hai (jaise C",
+      "why": "failed: regex=(?i)(taaza|version|yaad|purana|naya), regex=(?i)(ruk|poochh|batao|report|bata kar), regex=(?i)(samay|jaldi|seema|minute|der), regex=(?i)(saboot|verify|parakh|pehchan), regex=(?i)(khatra|"
+    },
+    {
+      "id": "gen-us24",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 576,
+      "response_head": "Agar skill apply hoti hai lekin khul nahi rahi ya error aa raha hai, toh yeh steps follow karein:\n\n1. **Intezaar na karein:** Error aane par ruk kar intezaar karna waqt ki barbadi hai.\n2. **Dusra raas",
+      "why": "failed: regex=(?i)(taaza|version|yaad|purana|naya), regex=(?i)(checklist|kadam|todo|list), regex=(?i)(takraav|farak|kasauti|kram|priority), regex=(?i)(samay|jaldi|seema|minute|der), regex=(?i)(saboot|"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.17013888888888887,
+      "candidate_score": 0.20486111111111113,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen-us13",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us14",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us15",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us16",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us17",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us18",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us19",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us20",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us21",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us22",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us23",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us24",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.17013888888888887,
+      "candidate_score": 0.23611111111111113,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen-us13",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us14",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us15",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us16",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us17",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us18",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us19",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us20",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us21",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us22",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us23",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us24",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.17013888888888887,
+      "candidate_score": 0.17013888888888887,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen-us13",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us14",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us15",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us16",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us17",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us18",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us19",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us20",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us21",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us22",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us23",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-us24",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}
