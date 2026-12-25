@@ -1,0 +1,28 @@
+{
+  "schema": "skillopt-sleep-staging",
+  "schema_version": 2,
+  "project_root": "/home/hatch/workspace",
+  "live_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-subagent-driven/SKILL.md",
+  "live_memory_path": "/home/hatch/workspace/CLAUDE.md",
+  "has_skill": false,
+  "has_memory": false,
+  "has_managed_skill": true,
+  "has_managed_memory": false,
+  "accepted": true,
+  "skill_roots": [
+    "/home/hatch/workspace/.agents/skills",
+    "/home/hatch/workspace/.claude/skills",
+    "/home/hatch/.claude/skills",
+    "/home/hatch/workspace/custom-skills",
+    "/home/hatch/workspace/skillopt/akee-bridge"
+  ],
+  "legacy": {
+    "skill": {
+      "proposed_file": "proposed_SKILL.md",
+      "live_path": "/home/hatch/workspace/skillopt/akee-bridge/general-subagent-driven/SKILL.md",
+      "sha256": "eb914fd0ffc8f914a686b350c138de90a118f7cadac101f081b89f68dea0fe05",
+      "live_sha256": "296d3697f8f48d63156ca95dced406a4588f711dc83ad18bef04f5e2a485d5b6",
+      "live_realpath": "/home/hatch/workspace/skillopt/akee-bridge/general-subagent-driven/SKILL.md"
+    }
+  }
+}

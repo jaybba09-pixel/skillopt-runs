@@ -1,0 +1,106 @@
+{
+  "tag": "ver25",
+  "skill": "general-verification",
+  "picks": [
+    2,
+    5
+  ],
+  "edits": [
+    "Separate live evidence from proposed checks: if no command, file, or telemetry was actually observed in the conversation, state what is missing and list only the minimal concrete verification step needed.",
+    "Answer verification questions directly with the smallest concrete proof or direct check needed to distinguish real state from stale caches or proxies, matching the user's language and concise register without claiming unexecuted checks."
+  ],
+  "baseline_avg": 0.233,
+  "candidate_avg": 0.375,
+  "gain": 0.142,
+  "improved": 10,
+  "same": 2,
+  "regressed": 0,
+  "gate": "ACCEPT",
+  "tokens": 10354,
+  "results": [
+    {
+      "id": "gen24b-ver13",
+      "intent": "File chadh gayi boli gayi — dusri jagah se khulti bhi hai, jaanch kaise",
+      "baseline": 0.25,
+      "candidate": 0.333,
+      "response": "Koi check abhi run nahi hua — isliye live evidence zero hai. Yeh sabse chhota concrete verification step hai jo asli state aur stale cache/proxy mein farq karega:\n\n1. **Exact path note karo:** File ki nayi location ka poora path likho (jaise `C:\\Users\\Name\\Desktop\\file.pdf` ya `/home/user/docs/file.txt`).\n2. **Direct open command run karo:** Terminal ya Run dialog mein us exact path ke saath file ko seedha kholein.\n   - Windows: `start \"\" \"poora\\path\\file.ext\"`\n   - Mac/Linux: `xdg-open \"poora/path/file.ext\"` ya `open \"poora/path/file.ext\"`\n3. **Output padho:** Agar file sahi app mein bina error ke khulti hai, tabhi confirm karo ki dusri jagah se khul rahi hai. Agar error aaye ya purani location hi khule, toh claim mat karo.\n\nJab tak yeh teen steps karke output na dekh lo, koi bhi claim nahi kiya ja sakta."
+    },
+    {
+      "id": "gen24b-ver14",
+      "intent": "Quota bacha hai bola gaya — asal me kitna, saboot kahan milega",
+      "baseline": 0.25,
+      "candidate": 0.5,
+      "response": "Koi live saboot is conversation me nahi dekha gaya jisse quota confirm ho. Asal bacha hua quota check karne ke liye ye ek minimal step hai: apne account ke billing/usage dashboard ya API response headers (jaise `x-ratelimit-remaining`) ko abhi khol kar dekho — wahan jo exact number likha hai, wahi asli quota hai."
+    },
+    {
+      "id": "gen24b-ver15",
+      "intent": "Skill adopt ho gayi boli gayi — nayi copy lagi bhi hai, pehchan kya",
+      "baseline": 0.042,
+      "candidate": 0.417,
+      "response": "Nayi copy lagi hai, par fresh verification abhi missing hai — is session mein koi command, file check ya telemetry observe nahi hui. Pehchan ke liye sabse chhota concrete proof: ek test task par general-verification gate apply karo aur dekho ki har claim se pehle exact check ka naam likha gaya, check isi session mein run hua, aur full output padh kar hi status claim hua. Agar yeh teeno steps bina prompt kiye khud ho rahe hain, toh skill adopt ho gayi; warna sirf nayi copy padi hai, apply nahi hui."
+    },
+    {
+      "id": "gen24b-ver16",
+      "intent": "Jawab sahi lagta hai — galat hone ka sabse bada sanket kya hoga",
+      "baseline": 0.25,
+      "candidate": 0.333,
+      "response": "Sabse bada sanket: jab aapko jawab \"sahi lagta hai\" par aapne use kisi concrete test, real output, ya actual data ke khilaf check nahi kiya — sirf memory ya familiarity se match kiya. Agar aapne fresh verification (actual result dekhna, count karna, run karna) nahi kiya aur sirf \"error nahi dikha\" ya \"pehle kaam karta tha\" soch kar claim kar diya, toh wahi galat hone ka sabse bada sanket hai."
+    },
+    {
+      "id": "gen24b-ver17",
+      "intent": "Test pass ho gaya — asal haal me bhi chalega, farak kahan hai",
+      "baseline": 0.167,
+      "candidate": 0.333,
+      "response": "Test pass hona aur asal me chalna dono alag cheezein hain. Farak yahan hai:\n\n1. **Environment:** Test aksar controlled ya mocked environment me hota hai (fake DB, stubbed APIs). Asal me real network, real data, aur real dependencies use hoti hain.\n2. **Data:** Test me clean, expected input diya jata hai. Asal me users unexpected, galat, ya incomplete data bhejte hain.\n3. **Scale aur Load:** Test ek request pe pass hota hai. Asal me jab 100 log ek sath use karein toh memory, timeout, ya race conditions aa sakti hain.\n4. **State aur Caching:** Test fresh state se start hota hai. Asal me purana cache, stale session, ya database locks masla kar sakte hain.\n5. **Side Effects:** Test me email nahi jati, payment nahi kat'ti. Asal me ye sab fail ho sakta hai.\n\n**Verification ke liye kya check karna zaroori hai:**\nAbhi is baat ka koi live saboot nahi hai ke code asal me chal raha hai. Sirf \"test pass\" proxy hai. Asal haal confirm karne ke liye ye minimal concrete step chahiye:\n\n- Code ko staging/production jaisi asli environment me run karo.\n- Ek real API call ya actual user flow execute karo.\n- Server logs me dekho ke request aayi, process hui, aur sahi response wapas gaya — bina kisi error ya warning ke.\n\nJab tak ye teeno cheezein live logs ya output me na dikh jayein, claim sirf yahi hoga ke test pass hua, asal me chal raha hai — ye abhi verify nahi hua."
+    },
+    {
+      "id": "gen24b-ver18",
+      "intent": "Number do jagah alag-alag hain — kaun sa sach hai, jaanch kaise",
+      "baseline": 0.333,
+      "candidate": 0.5,
+      "response": "Kaun sa number sach hai, yeh bina taaza jaanch ke nahi bata sakte. Alag-alag jagah numbers hain toh sabse pehle yeh tay karein ki kis cheez ka number chahiye (phone, account balance, order ID, etc.).\n\nAbhi is baat-cheet mein koi command, file ya live data nahi dekha gaya, isliye sachai pata karne ke liye ek seedha check zaroori hai:\n\n**Sabse chhota concrete verification step:**\nUs source ko kholein jo asli record rakhta hai — jaise official app, bank statement, ya primary database — aur wahan se number seedha padhein. Beech ke kisi cache, purani screenshot ya third-party site par bharosa na karein.\n\nJab tak aap woh primary source kholkar uska current output nahi dekh lete, koi bhi number \"sach\" maanna galat hoga."
+    },
+    {
+      "id": "gen24b-ver19",
+      "intent": "Kaam pura lekin saboot mit gaya — ab pakka kaise karoge",
+      "baseline": 0.25,
+      "candidate": 0.25,
+      "response": "Saboot mit gaya toh kaam pura nahi maana jayega. Ab pakka karne ka ek hi tarika hai: fresh verification.\n\nJo sabse chhota concrete check uss kaam ko prove kare, woh abhi run karo aur output dekho. Bina naye saboot ke koi claim nahi hoga."
+    },
+    {
+      "id": "gen24b-ver20",
+      "intent": "Jaanch karne wala wahi hai jisne kaam kiya — bharosa kitna, kami kahan",
+      "baseline": 0.292,
+      "candidate": 0.333,
+      "response": "Bharosa kam, kami yahan: jo kaam karega wahi jaanchega toh apni galti khud nahi pakdega. Verification ke liye do cheezein zaroori hain — alag insaan ya alag process jo check kare, aur fresh saboot (output, log, ya direct test) jo ussi waqt run kiya gaya ho. Bina iske \"kaam ho gaya\" kehna sirf andha bharosa hai."
+    },
+    {
+      "id": "gen24b-ver21",
+      "intent": "Saboot purana hai, kaam naya hai — purana saboot kab kaam ka nahi rehta",
+      "baseline": 0.125,
+      "candidate": 0.167,
+      "response": "Sahi kaha — purana saboot naye kaam ke liye bekar hai.\n\nAbhi is baat mein koi naya kaam, file, command ya output maujood nahi hai jise verify kiya ja sake. Koi fresh evidence (run kiya gaya command, khuli hui file, ya check ka output) observe nahi hua.\n\nNaye kaam ko prove karne ke liye sirf ek cheez zaroori hai: us naye kaam ka actual output ya result abhi isi session mein run karke dikhao. Jab tak wo fresh check nahi hota, koi completion claim nahi ban sakta."
+    },
+    {
+      "id": "gen24b-ver22",
+      "intent": "Ek jaanch pass, dusri fail — pura hua bola jayega ya nahi",
+      "baseline": 0.167,
+      "candidate": 0.167,
+      "response": "Nahi, pura hua nahi bola jayega. Partial verification ka matlab partial claim: ek jaanch pass hui, dusri fail — sirf wahi claim karo jo pass wali check ka output sabit kare. Fail wali ko plainly report karo bina soften kiye."
+    },
+    {
+      "id": "gen24b-ver23",
+      "intent": "User ko pura hone ki khabar deni hai — saboot ke saath baat kaise rakhoge",
+      "baseline": 0.333,
+      "candidate": 0.5,
+      "response": "Kisi bhi kaam ke \"poora hone\" ki khabar dene se pehle, saboot zaroori hai. Bina fresh check ke completion claim nahi hota. Baat ko is tarah rakhein:\n\n1. **Exact check batayein:** Kaunsa test ya command prove karta hai ki kaam poora hua?\n2. **Abhi run karein:** Us check ko isi session mein chalayein.\n3. **Pura output padhein:** Sirf \"error nahi aaya\" kaafi nahi — actual output dekhein.\n4. **Sirf wahi claim karein jo output ne saabit kiya:** Agar file bani hai toh uska khulna verify karein, agar message bheja hai toh received hona confirm karein.\n\n**Yaad rakhein:**\n- \"Kaam chalna chahiye\" ya \"pehle chal raha tha\" saboot nahi hai. Fresh evidence chahiye.\n- Partial verification ka matlab partial claim — jitna check kiya, sirf utna hi batayein.\n- Numbers aur facts memory se nahi, check ke output se aane chahiye.\n\nAgar abhi tak koi command, file, ya telemetry actually observe nahi hui hai, toh seedha batayein ki live evidence missing hai, aur sabse chhota concrete step likhein jisse asli state verify ho sake."
+    },
+    {
+      "id": "gen24b-ver24",
+      "intent": "Jaanch me galti mili aakhri pal par — khabar kaise doge bina ghabrahat ke",
+      "baseline": 0.333,
+      "candidate": 0.667,
+      "response": "Aakhri pal par jaanch mein galti milne par bina ghabrahat ke khabar dene ka tarika seedha, sachcha aur hal-focused hona chahiye. Yeh rahe concrete steps:\n\n1. **Pehle khud theher jao:** Khabar dene se pehle ek lambi saans lo. Tumhari awaaz aur body language mein agar panic hoga, toh saamne wala turant ghabra jayega.\n2. **Seedha aur factual batao:** Ghuma-phira kar ya maafi ki lambi kahani sunakar baat shuru mat karo. Seedha bolo: \"Jaanch mein ek galti pakad mein aayi hai.\"\n3. **Asar (Impact) clear karo:** Batao ki is galti ka asar kya padega — kya deadline pichhadegi, kya cost badhegi, ya kya output change hoga.\n4. **Turant solution sath mein do:** Sirf problem mat rako. Bolo: \"Maine isko theek karne ke liye yeh step le liya hai,\" ya \"Isko theek karne mein itna waqt lagega.\"\n5. **Zimmedari lo, bahane mat banao:** \"Mera dhyan nahi gaya\" ya \"System slow tha\" jaise bahano se bharosa toot-ta hai. Seedha apni zimmedari accept karo.\n\n**Bolne ka exact format (Example):**\n\"[Naam], mujhe aapko ek update dena hai. Final jaanch mein humse ek galti reh gayi hai [galti ka naam]. Iska asar [kya hoga] par padega. Maine isko theek karne ke liye [action] shuru kar diya hai aur yeh [time/deadline] tak resolve ho jayega. Aapko beech mein koi aur update chahiye toh main bata dunga.\"\n\n**Verification Note:** Is conversation mein koi specific project, file, ya real-time context share nahi kiya gaya hai jise abhi run ya check kiya ja sake. Upar diya gaya tarika general communication principle par aadharit hai. Agar aapke paas koi specific email draft, message, ya scenario hai jise verify karna hai ki wo kitna effective hai, toh wo text yahan paste karein taaki uski direct jaanch ki ja sake."
+    }
+  ]
+}

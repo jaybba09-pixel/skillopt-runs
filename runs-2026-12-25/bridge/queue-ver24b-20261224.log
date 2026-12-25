@@ -1,0 +1,11 @@
+=== ver24b start 2026-12-25 02:34:18 UTC ===
+=== verification-24b start 2026-12-25 02:34:18 UTC ===
+kimi cache lines: 32
+{"status":"ok","timestamp":"2026-12-25T02:34:23.164Z"}
+started pid=3786 on http://localhost:3001
+probe neon_echo=3 helium_echo=0
+proxy log lines before: 11235
+freellm requests max id before: 4737
+verification-24b rc=0 duration_s=630 end 2026-12-25 02:45:02 UTC
+kimi cache restored lines: 32
+DONE 2026-12-25 02:45:02 UTC

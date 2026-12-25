@@ -1,0 +1,32 @@
+gemini-web2api: already up on 8081
+=== ver25 general-verification picks=[2, 5] ===
+edit 2 [skill]: Separate live evidence from proposed checks: if no command, file, or telemetry was actually observed in the conversation, state what is missing and list only the minimal concrete verification step needed.
+edit 5 [memory]: Answer verification questions directly with the smallest concrete proof or direct check needed to distinguish real state from stale caches or proxies, matching the user's language and concise register without claiming unexecuted checks.
+gen24b-ver13 baseline=0.250 candidate=0.333
+gen24b-ver14 baseline=0.250 candidate=0.500
+gen24b-ver15 baseline=0.042 candidate=0.417
+gen24b-ver16 baseline=0.250 candidate=0.333
+gen24b-ver17 baseline=0.167 candidate=0.333
+gen24b-ver18 baseline=0.333 candidate=0.500
+gen24b-ver19 baseline=0.250 candidate=0.250
+gen24b-ver20 baseline=0.292 candidate=0.333
+gen24b-ver21 baseline=0.125 candidate=0.167
+gen24b-ver22 baseline=0.167 candidate=0.167
+gen24b-ver23 baseline=0.333 candidate=0.500
+gen24b-ver24 baseline=0.333 candidate=0.667
+{
+  "tag": "ver25",
+  "skill": "general-verification",
+  "picks": [
+    2,
+    5
+  ],
+  "baseline_avg": 0.233,
+  "candidate_avg": 0.375,
+  "gain": 0.142,
+  "improved": 10,
+  "same": 2,
+  "regressed": 0,
+  "gate": "ACCEPT",
+  "tokens": 10354
+}

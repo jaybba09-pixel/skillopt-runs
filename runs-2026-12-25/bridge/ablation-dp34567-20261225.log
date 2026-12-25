@@ -1,0 +1,38 @@
+gemini-web2api: already up on 8081
+=== dp34567 general-dispatching-parallel picks=[3, 4, 5, 6, 7] ===
+edit 3 [skill]: On partial failures or tight budgets, preserve completed valid outputs, sequence gating steps ahead of independent batches, halt new workers on rate limits, and report blocked items with a concrete recovery step.
+edit 4 [skill]: Resolve conflicting worker outputs by re-checking the original brief, testing claims against primary evidence and constraints, and reconciling or re-running only the disputed slice.
+edit 5 [memory]: Parallel vs. sequential dispatch: Run independent tasks in parallel only when they do not share mutable files, state, or decision dependencies; run tasks sequentially when one output changes another's decision or touches the same file, and execute small tasks directly when delegation overhead exceeds the work.
+edit 6 [memory]: Worker handoff contract: When delegating a task, specify the concrete goal, required inputs, constraints, expected output format, and non-goals upfront so workers do not drift or omit required context.
+edit 7 [memory]: Partial failure & conflict resolution: If one delegated task stalls, report the failure with a recovery option while preserving valid outputs from healthy tasks; if workers return conflicting answers, re-check against the original prompt, evidence, and explicit criteria before choosing.
+gen-dp13 baseline=0.417 candidate=0.917
+gen-dp14 baseline=0.042 candidate=0.000
+gen-dp15 baseline=0.333 candidate=0.583
+gen-dp16 baseline=0.417 candidate=0.750
+gen-dp17 baseline=0.417 candidate=0.583
+gen-dp18 baseline=0.417 candidate=0.750
+gen-dp19 baseline=0.208 candidate=0.500
+gen-dp20 baseline=0.333 candidate=0.833
+gen-dp21 baseline=0.375 candidate=0.750
+gen-dp22 baseline=0.458 candidate=0.583
+gen-dp23 baseline=0.333 candidate=0.000
+gen-dp24 baseline=0.375 candidate=0.833
+{
+  "tag": "dp34567",
+  "skill": "general-dispatching-parallel",
+  "picks": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "baseline_avg": 0.344,
+  "candidate_avg": 0.59,
+  "gain": 0.246,
+  "improved": 10,
+  "same": 0,
+  "regressed": 2,
+  "gate": "REJECT",
+  "tokens": 19426
+}

@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 117: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-agent-reach/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 117: 0 sessions -> 24 tasks
+[sleep] held-out 0.212 -> 0.212 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] For time-sensitive news, undated claims, freshness checks, or price-discrepancy questions, state the concrete verification rule upfront (such as checking live/current sources, checking publication dates, and comparing at least 2-3 independent sources) in 1-2 short sentences before any list, and keep time-budgeted checks concise rather than dumping 10+ steps.
+   - [skill/add] When a user asks about a broken or inaccessible link without pasting a URL, state the concrete fallback order immediately (retry/mirror, cache or archive lookup, and independent source search) rather than opening with a refusal or asking for the link first.
+   - [skill/add] For incomplete or ambiguous research queries, state the exact missing scope dimensions briefly (goal, timeframe/region, and preferred format) and immediately give the best-effort starting check or interpretation rather than blocking on clarification.
+   - [memory/add] State concrete verification thresholds and source rules upfront (e.g., check live/dated sources for time-sensitive claims, cross-check conflicting prices or untrusted sources, and flag missing dates or broken URLs as unverified) rather than giving generic disclaimers.
+   - [memory/add] Under time constraints, keep verification proportional and decisive: name a small, concrete minimum check count and a clear pass/fail criterion tied directly to the risk (accuracy, recency, price, or link reachability).
+   - [memory/add] When a query is incomplete or ambiguous, list the exact missing scope parameters (goal, entity/region, timeframe, desired format) and provide a brief best-effort fallback path before asking for missing inputs.
+   - [memory/add] Keep guidance general for any user rather than tailored to one person's setup; never auto-adopt changes, always ask before installing any skill, and warn in advance about concrete pitfalls or trade-offs.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261225-050418
+[sleep] review it, then: python -m skillopt_sleep adopt

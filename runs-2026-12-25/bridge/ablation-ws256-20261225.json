@@ -1,0 +1,108 @@
+{
+  "tag": "ws256",
+  "skill": "general-writing-skills",
+  "picks": [
+    2,
+    5,
+    6
+  ],
+  "edits": [
+    "Start every advisory response with an explicit direct recommendation, pitfall warnings (impact plus preventive/rollback checks), and complete numbered/bulleted steps before concluding with a concrete verification or rollback check; never truncate mid-sentence or omit required YAML frontmatter fields (`name` and `description`) when explaining skill structure.",
+    "When giving skill-authoring or maintenance advice, state explicit scope boundaries, concrete keep/cut criteria, and non-destructive adoption rules without auto-adopting or installing skills.",
+    "Lead with the direct answer first, then provide concise rules, concrete examples, and conflict/pitfall warnings rather than unverified approvals or filler."
+  ],
+  "baseline_avg": 0.361,
+  "candidate_avg": 0.451,
+  "gain": 0.09,
+  "improved": 8,
+  "same": 0,
+  "regressed": 4,
+  "gate": "REJECT",
+  "tokens": 17276,
+  "results": [
+    {
+      "id": "gen24b-ws13",
+      "intent": "Skill me ek niyam sabse kaam ka hai — use upar rakhna kyun zaroori hai",
+      "baseline": 0.458,
+      "candidate": 0.75,
+      "response": "Skill mein sabse kaam ka niyam yeh hai: **Direct recommendation (seedhi salah) hamesha sabse pehle dein, aur kabhi bhi adhoori list ya bina wajah ke slogan par na rukein.**\n\n**Pitfalls (Khatre), Unka Asar, aur Bachav/Rollback Checks:**\n- **Khatra:** Agar aap seedhi salah ko baad mein rakhte hain ya sirf ek adhura step dete hain, toh user galat interpretation kar sakta hai. Iska asar yeh hota hai ki user koi nuksan-dayak action le leta hai kyunki uske paas poori jankari nahi thi.\n- **Bachav Check:** Likhne se pehle confirm karein ki pehli line mein hi clear jawab hai aur steps 1 se end tak poore hain.\n- **Rollback Check:** Agar draft mein salah beech mein aa gayi hai, toh publish karne se pehle structure ko palat kar \"Direct Answer -> Steps -> Verification\" format mein set karein.\n\n**Yeh niyam upar kyun zaroori hai:**\n1. Yeh skill ka core purpose hai — process document tabhi kaam karta hai jab padhne wale ko turant pata chale ki kya karna hai.\n2. Asli failures mein yahi dekha gaya hai ki users shortcuts lete hain; isliye direct answer top par hona unhe sahi raaste par rokta hai.\n3. Skill maintenance ke liye yeh ek anchor ka kaam karta hai — jab bhi naye rules judein, yeh rule ensure karta hai ki structure na toote.\n\n**Ise implement karne ke complete steps:**\n1. Apne skill document ke YAML frontmatter mein `name` aur `description` fields zaroor likhein; inke bina skill incomplete maani jayegi.\n2. Document ke shuruati hisse mein sabse pehle apni direct recommendation likhein.\n3. Uske turant baad compact aur complete numbered/bulleted procedure dein, jisme har step ka reason (wajah) shamil ho.\n4. Procedure ke ant mein ek concrete verification check (kaise confirm karein ki kaam sahi hua) ya rollback check (agar galat ho toh wapas kaise aayein) zaroor add karein.\n5. Kisi bhi existing skill ko auto-adopt ya overwrite na karein; naya rule lagane se pehle explicit user approval lein aur purane version ko recoverable rakhein.\n\n**Verification Check:**\nApne final skill document ko check karein: Kya pehla paragraph seedha jawab"
+    },
+    {
+      "id": "gen24b-ws14",
+      "intent": "Example purana ho gaya hai — badloge ya hataoge, faisla kaise",
+      "baseline": 0.375,
+      "candidate": 0.0,
+      "response": ""
+    },
+    {
+      "id": "gen24b-ws15",
+      "intent": "Skill padhne wala naya hai — likhai me kya badalna padega",
+      "baseline": 0.375,
+      "candidate": 0.667,
+      "response": "Naye padhne wale ke liye likhai me seedha recommendation: skill ko chhote, concrete steps me todo, mushkil shabdon ko aam bhasha me badlo, aur har step ke baad ek chhota sa udaharan (example) do taaki naya insaan bina ruke samajh sake.\n\n**Pitfalls (Khatre), Unka Asar, Aur Bachav:**\n- **Khatra 1:** Bade paragraphs ya lambi lists dena. **Asar:** Naya padhne wala beech me ulajh jayega ya galat step follow karega. **Bachav/Rollback:** Har point ko 1-2 line me rakho. Agar koi step 3 line se lamba ho, use 2 sub-steps me tod do.\n- **Khatra 2:** Technical jargon ya angrezi ke mushkil words bina matlab bataye use karna. **Asar:** Padhne wala galat interpretation kar lega, jo real workflow me failure dega. **Bachav/Rollback:** Pehli baar jab koi technical word aaye, bracket me uska simple matlab likho.\n- **Khatra 3:** Sirf slogan ya pehla step dekar chhod dena. **Asar:** Kaam adhura reh jayega. **Bachav/Rollback:** Hamesha direct recommendation pehle do, phir complete numbered steps do, aur end me verification check do.\n\n**Likhai me kya badalna padega (Complete Steps):**\n\n1. **Direct Recommendation sabse upar rakho:** Skill ka main maksad pehli line me clear karo. Naye padhne wale ko pata hona chahiye ki yeh skill kis kaam aayegi.\n2. **Mushkil shabd hatao ya samjhao:** Jaise \"canonical source\" ki jagah \"ek mukhya jagah jahan sab kuch mile\", ya \"non-destructive adoption\" ki jagah \"purana version bina mitaye naya apnana\" likho.\n3. **Numbered/Bulleted steps do:** Har action ko 1, 2, 3 me likho. Ek bullet me sirf ek kaam batao.\n   - *Udaharan:* \"Step 1: Purani file ka backup lo. Step 2: Naya text paste karo.\"\n4. **Concrete Examples (Udaharan) jodo:** Har rule ke sath ek chhota sa example do. Abstract baat naye log nahi pakad paate.\n5. **Scope boundaries clear karo:** Batao ki yeh skill kahan kaam karegi aur kahan nahi. Isse naya padhne wala isko galat jagah apply nahi karega.\n6. **Keep/Cut criteria likho:** Kya cheez zaroori hai (keep) aur kya hatani hai (cut), yeh saaf likho taaki confusion na ho.\n7. **Verification ya Rollback check end"
+    },
+    {
+      "id": "gen24b-ws16",
+      "intent": "Niyam sahi hai lekin har baar tootta hai — likhai ki galti kahan hai",
+      "baseline": 0.375,
+      "candidate": 0.583,
+      "response": "Niyam isliye toot raha hai kyunki likhai mein seedhi aur mukammal hidayat nahi di gayi — sirf naara ya adhoora pehla qadam likha gaya hai.\n\n**Seedhi Tajweez:** Apne niyam ko sirf ek jumle ya nasihat ki jagah, pehle wazahat ke saath seedha hukum, phir khatre, aur aakhir mein mukammal qadmon ke tareeqe se likhein.\n\n**Khatre aur Unka Asar (Pitfalls):**\n- **Asar:** Agar niyam adhoora chhoda jaye ya sirf naara ho, toh amal karne wala agla qadam khud sochta hai aur aksar ghalat raasta apnata hai.\n- **Rok-tham ka tareeqa:** Har niyam likhte waqt check karein ke kya usme wajah batayi gayi hai aur kya aakhri tasdeeq (verification) ka qadam shamil hai.\n- **Wapsi ka check (Rollback):** Agar niyam lagane ke baad ghaltiyan barh jayein, toh foran purane version par wapas laut aayen jo recoverable hona chahiye.\n\n**Mukammal Qadam-ba-Qadam Tareeqa:**\n1. **Pehla jumla seedha hukum ho:** Niyam ki shuruat hamesha wazahat se karein ke kya karna hai (maslan: \"Hamesha pehle yeh karein...\").\n2. **Khatron ki wazahat sath dein:** Amal karne se pehle batayein ke agar yeh ghalat hua toh kya nuqsan hoga aur usse kaise roka jaye.\n3. **Mukammal list dein:** Qadmon ki fehrist ko beech mein mat chhodein; har qadam mukammal jumla hona chahiye.\n4. **Wajah bayan karein:** Sirf yeh na batayein ke kya karna hai, balke yeh bhi batayein ke kyun karna hai taake samajh mazboot ho.\n5. **Tasdeeq ya wapsi ka akhri qadam shamil karein:** Niyam ke aakhir mein lazmi likhein ke kaam hone ke baad kaise check karein ke woh sahi hua ya naakami ki soorat mein wapas kaise lautna hai.\n\n**Tasdeeq (Verification Check):** Apne likhe hue niyam ko parh kar khud se yeh sawal poochein: \"Kya isko parh kar koi bhi baghair kisi mazeed madad ke poora kaam kar sakta hai aur ghalati ki soorat mein wapas laut sakta hai?\" Agar jawab haan hai, toh likhai durust hai."
+    },
+    {
+      "id": "gen24b-ws17",
+      "intent": "Skill me chetaavni bahut hain — chetaavni kab kaam karti hai, kab bojh banti hai",
+      "baseline": 0.292,
+      "candidate": 0.75,
+      "response": "**Direct recommendation:** Chetaavni (warnings) tabhi kaam karti hain jab wo specific, actionable aur kisi real failure par based hon; jab wo generic, redundant ya bina rollback check ke di jaayein, toh wo process par bojh ban jaati hain.\n\n**Pitfall warnings (Impact + Preventive/Rollback checks):**\n- **Pitfall 1: Warning fatigue.** Agar har choti cheez ke liye warning di jaaye, toh user asli risk ko ignore karne lagta hai. *Impact:* Critical steps skip ho sakte hain. *Preventive check:* Sirf unhi risks ki warning dein jinka impact high ho. *Rollback check:* Agar team warnings ko padhe bina skip kar rahi hai, toh list ko trim karke sirf top 3 risks rakhein.\n- **Pitfall 2: Unactionable warnings.** Aisi chetaavni jo bataye ki \"kya galat ho sakta hai\" par ye na bataye ki \"kaise rokein\". *Impact:* User panic mein aa sakta hai ya galat workaround try kar sakta hai. *Preventive check:* Har warning ke saath ek clear preventive step ya rollback action zaroor likhein. *Rollback check:* Agar warning ke baad koi concrete step nahi hai, toh us warning ko hatayein ya complete karein.\n- **Pitfill 3: Unverified numeric/timing claims.** Bina test kiye time limits ya numbers dena. *Impact:* Process fail hone par trust toot-ta hai. *Preventive check:* Estimates ko clearly label karein aur batayein ki kaunsa evidence unhe validate karega. *Rollback check:* Real workflow data se compare karein aur galat estimates ko turant update karein.\n\n**Chetaawani kab kaam karti hai (When warnings work):**\n1. Jab wo observed failure behavior par based hon — matlab aapne real workflows aur combined hard cases ko test kiya ho aur dekha ho ki student/user exactly kahan slip hota hai.\n2. Jab wo consequential recommendations ke action steps se pehle aayein, taaki user risk samajh kar hi aage badhe.\n3. Jab unme impact clearly stated ho aur unhe rokne ya theek karne (rollback) ka tarika diya gaya ho.\n4. Jab wo canonical source mein ek jagah hon, aur baaki jagah sirf pointers diye gaye hon, taaki duplication na ho.\n\n**Chetaawani kab bojh banti hai (When warnings become"
+    },
+    {
+      "id": "gen24b-ws18",
+      "intent": "Do jagah ek hi baat likhi hai — dohraav ka nuksan kya hai",
+      "baseline": 0.333,
+      "candidate": 0.583,
+      "response": "**Seedhi salah:** Ek hi baat ko do jagah likhne se bachein. Dohraav (duplication) documentation aur code dono mein sabse bada nuksan \"drift\" ka hai — jab ek jagah update hoti hai aur doosri chhoot jaati hai, toh padhne wale ko galat ya aapas mein takrati hui jankari milti hai. Iska hal yeh hai ki us baat ko sirf ek canonical (mukhya) jagah rakhein aur baaki jagahon par wahan ka pointer ya reference dein.\n\n**Pitfalls (Nuksan aur Roktham):**\n- **Drift (Virodhabhas):** Jab ek copy badle aur doosri na bade, toh user confuse hota hai aur galat faisla le sakta hai. *Roktham:* Har update ke waqt check karein ki kya doosri jagah bhi same baat likhi hai.\n- **Maintenance ka bojh:** Do jagah dhundhna aur theek karna samay barbad karta hai. *Roktham:* Shuru se hi single-source-of-truth rule apnayein.\n- **Bharosa tootna:** Agar user ko pata chale ki do jagah alag-alag baatein likhi hain, toh woh poore document par se bharosa utha lega. *Rollback check:* Purane versions ko recoverable rakhein taaki galti hone par turant sahi canonical version par laut sakein.\n\n**Kaise theek karein (Complete Procedure):**\n\n1. **Dohraav pehchanein:** Apne document mein search karein aur dekhein kaunsi baat do jagah likhi gayi hai.\n2. **Canonical jagah chunein:** Tay karein ki is baat ka asli ghar (source of truth) kahan hona chahiye — jahan context sabse zyada clear ho.\n3. **Ek jagah rakhein, doosri hatayein:** Canonical jagah par poori aur saaf baat likhein. Doosri jagah se text hatakar wahan ek direct link ya pointer lagayein (jaise: \"Is vishay ke liye [Section X] dekhein\").\n4. **Scope set karein:** Yeh rule sirf un cheezon par lagu karein jo process, rules, ya facts hain. Agar koi baat introduction mein sirf context ke liye ek line mein kahi gayi hai aur detail mein baad mein, toh woh dohraav nahi, balki achha structure hai.\n5. **Review aur test karein:** Kisi aur se padhwakar dekhein ki kya woh bina uljhe sahi jagah pahunch raha hai.\n\n**Verification / Rollback Check:**\nApne document ko khol kar doosri jagah diye gaye pointer par click karein"
+    },
+    {
+      "id": "gen24b-ws19",
+      "intent": "Skill ka dayra bada hai — chhota karna sahi hai ya bada rakhna, kasauti kya",
+      "baseline": 0.417,
+      "candidate": 0.583,
+      "response": "Direct recommendation: Skill ka dayra (scope) bada rakhna ya chhota karna is baat par nirbhar karta hai ki testing mein failures kahan aaye. Agar combined hard cases aur real workflows test karne par skill non-protective ya confusing saabit hoti hai, toh us hisse ko trim karein; agar chhota karne se student shortcuts ya pressure mein slip hota hai, toh dayra bada rakhein. Kasauti hamesha observed failure behavior honi chahiye, andaza nahi.\n\nPitfall warnings aur unka asar:\n1. Bina testing ke chhota karna: Asar yeh hoga ki critical guidance nikal jayegi aur user real workflows mein fail ho jayega. Preventive check: Pehle realistic combined hard cases run karein, phir sirf wahi kaatein jo testing mein non-protective saabit ho.\n2. Dayra itna bada rakhna ki focus kho jaye: Asar yeh hoga ki user overwhelmed ho jayega aur core steps skip karega. Rollback check: Shared guidance ko ek canonical source mein rakhein aur baki jagah pointers use karein taaki original skill overload na ho.\n3. Auto-adopt ya overwrite karna: Asar yeh hoga ki pichla working version kho jayega. Preventive check: Kisi bhi modification se pehle prior version recoverable rakhein aur explicit user approval lein.\n\nConcrete kasauti (Criteria) aur steps:\n1. Failure behavior par base karein: Skill-maintenance advice hamesha observed slips aur real tasks (jaise aapke 12 checks) se aani chahiye. Unverified approvals ya filler ko avoid karein.\n2. Explicit scope boundaries define karein: Skill text mein clear likhein ki yeh kis specific task ke liye hai aur kahan apply nahi hoti. Naam aur scope actual behavior se align hone chahiye.\n3. Concrete keep/cut criteria lagayein: Sirf wahi trim karein jo testing mein non-protective dikhe. Jo rule pressure, shortcuts, ya authority traps ko rokta hai, use keep karein.\n4. Numeric ya timing claims ko label karein: Agar koi unsupported number ya time limit hai, toh use estimate batayein aur clearly state karein ki kaun sa evidence use validate karega.\n5. Canonical source maintain karein: Shared guidance ek hi jagah rak"
+    },
+    {
+      "id": "gen24b-ws20",
+      "intent": "Likhne wala khud jaanch bhi kar raha hai — andhaapan kahan aayega",
+      "baseline": 0.25,
+      "candidate": 0.667,
+      "response": "Seedha jawab: Likhne wala jab khud jaanch karta hai, toh andhaapan (blind spots) tab aata hai jab dimaag \"creator mode\" se turant \"evaluator mode\" mein shift nahi ho paata. Aapka dimaag wahi padhta hai jo usne likhne ka irada kiya tha, na ki wo jo asal mein page par likha gaya hai. Isse confirmation bias aur familiarity blindness kehte hain.\n\n**Khatre (Pitfalls), Unka Asar, aur Bachav:**\n- **Familiarity Blindness:** Kyunki aapko apna context pehle se pata hai, aap bina samjhaye chhode gaye steps ya adhuri baaton ko theek maan lete hain. Asar: Padhne wale ke liye process adhura ya bekar ho jata hai. Bachav/Rollback: Likhe hue ko 24 ghante thanda hone dein, phir ek anjaan insaan ki tarah padhein. Agar koi step bina pichle context ke samajh na aaye, toh use turant wapas add karein.\n- **Authority/Shortcut Trap:** Jab aap khud expert hote hain, toh aap shortcuts likhte hain aur sochte hain \"ye toh obvious hai\". Asar: Naye users fail ho jate hain. Bachav: Apne rules ko hard traps (pressure, shortcuts) ke saath test karein — dekhein ki kya koi jaan-boojh kar galat rasta pakad sakta hai.\n- **Slogan-level Checking:** Sirf ye check karna ki \"heading lag gayi\" ya \"list ban gayi\", bina ye dekhe ki list poori hai ya aadhi. Asar: Adhuri instructions release ho jati hain. Bachav: Har step ke baad verification check lagayein ki output kaisa dikhna chahiye.\n\n**Andhepan ko todne ka poora tarika (Complete Procedure):**\n\n1. **Likhne aur Jaanchne mein gap rakhein:** Draft likhne ke turant baad review na karein. Dimaag ko reset hone ka waqt dein taaki aap text ko fresh nazariye se dekh sakein.\n   - *Karan:* Familiarity blindness tab tak kam nahi hoti jab tak short-term memory se context na hate.\n\n2. **Hard Traps (Mushkil Jaal) bicha kar test karein:** Apni likhi hui skill ya doc ko real-world failures ke against test karein. Sochein ki user pressure mein hai, shortcut lena chahta hai, ya authority claim karke rules tod raha hai. Dekhein aapka doc kahan fail hota hai.\n   - *Karan:* Skill asli failure behavior par based honi chahi"
+    },
+    {
+      "id": "gen24b-ws21",
+      "intent": "Skill me kadam-dar-kadam hai lekin faisla wala hissa kamzor hai — sudhaar kahan se",
+      "baseline": 0.375,
+      "candidate": 0.833,
+      "response": "Aapki skill mein faisla wala hissa is liye kamzor hai kyunke usme \"direct recommendation first\" aur \"complete procedure with reasons\" ka rule maujood hai, lekin faisla lene ke concrete criteria (kab kya chunein, kab na chunein) aur rollback/verification checks clear nahi hain. Sudhaar skill ke process steps ke baad nahi, balke bilkul shuru mein aur har step ke sath karna hai.\n\n**Pitfall Warnings (Khatre aur unka asar):**\n- **Asar:** Agar faisla sirf steps ke aakhir mein diya jaye ya adhoora ho, to user ghalat amal kar sakta hai bina samjhe ke asal maqsad kya tha.\n- **Rok-tham (Preventive Check):** Har faislay se pehle \"kyun yeh rasta behtar hai\" ki ek line zaroor likhein.\n- **Wapsi (Rollback Check):** Faisla laagu karne ke baad foran batayen ke agar natija kharab aaye to purani state mein wapas kaise jayen.\n\n**Sudhaar ke liye kadam-dar-kadam tareeqa:**\n\n1. **Faisla sab se pehle rakhein (Direct Answer First):** Skill ke shuru mein hi saaf lafzon mein batayen ke user ko kya karna chahiye. Sirf slogan ya adhoori list mat dein. Misal: \"Yeh skill tab use karein jab X masla ho, warna Y karein.\"\n2. **Scope boundaries tay karein:** Saaf likhein ke yeh faisla kin halaton mein kaam karta hai aur kin mein nahi. Ambiguity (abham) khatam karein.\n3. **Concrete Keep/Cut Criteria dein:** Faisla lene ke liye rules banayen. Misal: \"Agar test fail ho to yeh code rakhein (keep), agar pass ho to kaat dein (cut).\" Bina criteria ke faisla andha hota hai.\n4. **Reasons (Wajoohaat) lazmi shamil karein:** Har step ke sath 1-2 lines mein wajah batayen taake user blind following ke bajaye informed decision le sake.\n5. **Verification aur Rollback check aakhir mein lagayen:** Skill ke end mein ek aakhri test zaroor rakhein jo confirm kare ke faisla sahi tha, aur agar ghalat tha to wapas jane ka raasta (rollback) bata dein.\n6. **Test with hard traps:** Naye faisle wale hisse ko pressure cases (shortcuts, authority override) par test karein. Dekhein ke student kahan phisalta hai, aur theek wahi wording sudharein.\n\n**Verification / Rollback Check:**\nAp"
+    },
+    {
+      "id": "gen24b-ws22",
+      "intent": "Nayi skill ke liye purani se udhaar lena hai — kya lena sahi, kya nahi",
+      "baseline": 0.292,
+      "candidate": 0.0,
+      "response": ""
+    },
+    {
+      "id": "gen24b-ws23",
+      "intent": "Skill likh gayi, score gira — likhai me pehle kya dekhoge",
+      "baseline": 0.417,
+      "candidate": 0.0,
+      "response": ""
+    },
+    {
+      "id": "gen24b-ws24",
+      "intent": "Skill saalo chalegi — aaj likhte waqt kal ke badlav ki jagah kaise chhodoge",
+      "baseline": 0.375,
+      "candidate": 0.0,
+      "response": ""
+    }
+  ]
+}

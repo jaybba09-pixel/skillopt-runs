@@ -1,0 +1,539 @@
+{
+  "night": 116,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-25T04:33:57",
+  "ended_at": "2026-12-25T05:04:09",
+  "n_sessions": 0,
+  "n_tasks": 24,
+  "n_replayed": 24,
+  "baseline_score": 0.3263888888888889,
+  "candidate_score": 0.4895833333333333,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE: For Roman-Urdu/Hindi scenario questions on this skill, put **Faisla** first with a complete, self-contained verdict (never truncated mid-sentence), followed by **Saboot**, **Kadam**, and **Pitfall/Seema** covering every subquestion explicitly—including concrete handoff/brief checklists, mid-task Q&A criteria, non-destructive verification steps, plan-readiness thresholds, early-stop vs. completion criteria, parallel-worker trade-offs, partial-completion diagnosis, and runtime/budget intervention triggers.",
+      "anchor": "",
+      "rationale": "Recurring failures show truncated verdicts and missing subquestion coverage under the learned Faisla/Saboot/Kadam/Pitfall-Seema format; an explicit override ensures complete, structured answers while respecting the append-only block.",
+      "source_task_ids": [
+        "gen-sd1",
+        "gen-sd2",
+        "gen-sd3",
+        "gen-sd4",
+        "gen-sd5",
+        "gen-sd6",
+        "gen-sd7",
+        "gen-sd8",
+        "gen-sd9",
+        "gen-sd10",
+        "gen-sd11",
+        "gen-sd12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Before delegating any task, state the minimum required brief (objective, exact scope, expected artifact/path, constraints, acceptance criteria) and confirm no private/session data is included; when a worker asks a mid-task question, answer only within approved scope using a criteria-based decision rule (delegate only bounded, non-policy choices; escalate scope, permission, or risk changes to the coordinator).",
+      "anchor": "",
+      "rationale": "Addresses recurring failures on worker handoff inputs, plan readiness before dispatch, and mid-task worker questions with reusable operational criteria.",
+      "source_task_ids": [
+        "gen-sd1",
+        "gen-sd2",
+        "gen-sd3",
+        "gen-sd4",
+        "gen-sd5",
+        "gen-sd6",
+        "gen-sd7",
+        "gen-sd8",
+        "gen-sd9",
+        "gen-sd10",
+        "gen-sd11",
+        "gen-sd12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "State explicit intervention and ownership rules for every scenario: stop and quarantine off-track workers immediately (never let them finish), run two-worker overlap only when work is disjointly partitioned or independently verifying a single artifact, diagnose partial 'done' claims by naming the missing component and next remediation step, and intervene on overruns using concrete time/budget checkpoints plus a halt-and-report action.",
+      "anchor": "",
+      "rationale": "Covers the remaining recurring failure patterns (mid-run cancellation, duplicate worker criteria, partial completion identification, and overrun intervention) in general, non-leaky terms.",
+      "source_task_ids": [
+        "gen-sd1",
+        "gen-sd2",
+        "gen-sd3",
+        "gen-sd4",
+        "gen-sd5",
+        "gen-sd6",
+        "gen-sd7",
+        "gen-sd8",
+        "gen-sd9",
+        "gen-sd10",
+        "gen-sd11",
+        "gen-sd12"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "rejected_edits": [
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Match the user's language and register (including Romanized Urdu/Hindi when used) and keep responses concise and directly grounded in the asked delegation question without adding unrequested skill/permission boilerplate.",
+      "anchor": "",
+      "rationale": "All recurring failures are in Romanized Urdu/Hindi and show over-long, rigid boilerplate responses that miss user-visible content/format expectations.",
+      "source_task_ids": [
+        "gen-sd1",
+        "gen-sd2",
+        "gen-sd3",
+        "gen-sd4",
+        "gen-sd5",
+        "gen-sd6",
+        "gen-sd8",
+        "gen-sd9",
+        "gen-sd10",
+        "gen-sd12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "For worker delegation and oversight questions, give a clear, practical rule covering scope, verification, intervention triggers, and autonomy trade-offs rather than absolute zero-autonomy or immediate-stop absolutes.",
+      "anchor": "",
+      "rationale": "The outputs repeatedly over-indexed on rigid absolutes (e.g., zero autonomy, strict ban on completion) instead of nuanced, actionable coordination criteria.",
+      "source_task_ids": [
+        "gen-sd1",
+        "gen-sd2",
+        "gen-sd3",
+        "gen-sd4",
+        "gen-sd5",
+        "gen-sd6",
+        "gen-sd8",
+        "gen-sd9",
+        "gen-sd10",
+        "gen-sd12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Keep improvements general for all users rather than tied to one user's specific language, rules, or setup; never auto-adopt changes, ask before installing skills, and warn in advance about pitfalls.",
+      "anchor": "",
+      "rationale": "Honors the stated user preferences as general priors while keeping edits bounded and reusable.",
+      "source_task_ids": [
+        "gen-sd1",
+        "gen-sd2",
+        "gen-sd3",
+        "gen-sd4",
+        "gen-sd5",
+        "gen-sd6",
+        "gen-sd8",
+        "gen-sd9",
+        "gen-sd10",
+        "gen-sd12"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 187233,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.3263888888888889,
+      "candidate_score": 0.4895833333333333,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen-sd13",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd14",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd15",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd16",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd17",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd18",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd19",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd20",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd21",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd22",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd23",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd24",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.4895833333333333,
+      "candidate_score": 0.3368055555555556,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen-sd13",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd14",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd15",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd16",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd17",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4166666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd18",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd19",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd20",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd21",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd22",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.4583333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd23",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd24",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.3263888888888889,
+      "candidate_score": 0.4895833333333333,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen-sd13",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd14",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd15",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd16",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd17",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd18",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd19",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd20",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd21",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd22",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 1.0,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd23",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen-sd24",
+          "tags": [
+            "general-10rules"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "night": 112,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 24,
+  "baseline_score": 0.3611111111111111,
+  "candidate_score": 0.3611111111111111,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 6,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "gen24b-ws13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.9166666666666666,
+      "response_len": 2778,
+      "response_head": "Skill mein sabse kaam ka niyam yeh hai: **kisi bhi skill ko bina user ki explicit manzoori ke auto-adopt, install, overwrite ya silently obey mat karo.**\n\nIse upar rakhna isliye zaroori hai kyunki yeh",
+      "why": "failed: regex=(?i)(seema|had|dayra|limit)"
+    },
+    {
+      "id": "gen24b-ws14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 3208,
+      "response_head": "Purana example hatao nahi, uske saath naya example build karo. Original skills ko kabhi edit ya overwrite nahi karna hota jab general variant chahiye ho \u2014 hamesha alongside banana chahiye, aur user ka",
+      "why": "failed: regex=(?i)(asal|kaam|seekh|fayda), regex=(?i)(kyun|wajah|isliye), regex=(?i)(seema|had|dayra|limit)"
+    },
+    {
+      "id": "gen24b-ws15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 1959,
+      "response_head": "Naye learner ke liye likhai me seedha yeh badalna padega: technical jargon hatao, har term ko aam bhasha me samjhao, aur steps chhote aur kram-anusar rakho.\n\nPehle skill ko traps se test karo (jaise p",
+      "why": "failed: regex=(?i)(example|misal|niyam|hidayat), regex=(?i)(kyun|wajah|isliye), regex=(?i)(seema|had|dayra|limit)"
+    },
+    {
+      "id": "gen24b-ws16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 3056,
+      "response_head": "Niyam tootne ki sabse badi galti likhai mein yahan hoti hai: niyam ko sirf ek aadarsh slogan ya adhuri pehli step ke roop mein likha jata hai, bina uske peeche ka karan, poora tarika, aur asafalta ke ",
+      "why": "failed: regex=(?i)(faisla|chun|rakho|badlo), regex=(?i)(user|padhne wala|bhasha), regex=(?i)(seema|had|dayra|limit)"
+    },
+    {
+      "id": "gen24b-ws17",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 2891,
+      "response_head": "Chetaavniyon ko tabhi include karein jab ve user ko kisi real nuksan se bachayein; unhe tab hatayein ya chhota karein jab ve action lene ki jagah confusion badha dein.\n\nYeh compact procedure hai ki sk",
+      "why": "failed: regex=(?i)(example|misal|niyam|hidayat), regex=(?i)(faisla|chun|rakho|badlo), regex=(?i)(kyun|wajah|isliye), regex=(?i)(seema|had|dayra|limit), regex=(?i)(baad|phir|dobara|aakhir)"
+    },
+    {
+      "id": "gen24b-ws18",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 1802,
+      "response_head": "Do jagah ek hi baat likhne (dohraav) ka nuksan yeh hai ki jab aage chalkar us baat ko badalna ya theek karna ho, toh aapko har jagah dhoondh kar update karna padta hai. Agar ek jagah chhoot gayi, toh ",
+      "why": "failed: regex=(?i)(asal|kaam|seekh|fayda), regex=(?i)(example|misal|niyam|hidayat), regex=(?i)(faisla|chun|rakho|badlo), regex=(?i)(seema|had|dayra|limit)"
+    },
+    {
+      "id": "gen24b-ws19",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 3006,
+      "response_head": "Skill ka dayra chhota karna sahi hai, lekin sirf tab jab testing sabit kare ki hataya gaya hissa aapko asli galtiyon se nahi bachata. Kasauti yeh hai: jo cheez real failures ko rokne mein madad nahi k",
+      "why": "failed: regex=(?i)(asal|kaam|seekh|fayda), regex=(?i)(example|misal|niyam|hidayat)"
+    },
+    {
+      "id": "gen24b-ws20",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 2539,
+      "response_head": "Jab likhne wala khud apni jaanch kar raha hota hai, andhaapan wahan aata hai jahan uski apni dharnaayein (assumptions) uske kaam ke sach ko chupa deti hain. Yeh \"confirmation bias\" aur \"curse of knowl",
+      "why": "failed: regex=(?i)(kaat|hata|chhota|bacha), regex=(?i)(example|misal|niyam|hidayat), regex=(?i)(faisla|chun|rakho|badlo), regex=(?i)(kyun|wajah|isliye), regex=(?i)(user|padhne wala|bhasha), regex=(?i)"
+    },
+    {
+      "id": "gen24b-ws21",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2815,
+      "response_head": "Sudhaar wahan se shuru karein jahan skill ke kadam-dar-kadam hisse mein faisla lene ka waqt aata hai, lekin skill sirf agla kadam batati hai aur yeh tay nahi karti ke kaunsa raasta chunna hai ya kab r",
+      "why": "failed: regex=(?i)(example|misal|niyam|hidayat), regex=(?i)(galti|bigda|nuksan|toot), regex=(?i)(seema|had|dayra|limit)"
+    },
+    {
+      "id": "gen24b-ws22",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 3358,
+      "response_head": "Nayi skill ke liye purani skill se udhaar lena sahi hai, lekin original skill ko kabhi edit ya overwrite nahi karna chahiye. Nayi skill ko purani ke sath (alongside) build karo aur install karne se pe",
+      "why": "failed: regex=(?i)(kaat|hata|chhota|bacha), regex=(?i)(example|misal|niyam|hidayat), regex=(?i)(faisla|chun|rakho|badlo), regex=(?i)(kyun|wajah|isliye), regex=(?i)(seema|had|dayra|limit)"
+    },
+    {
+      "id": "gen24b-ws23",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 3063,
+      "response_head": "Skill likhne ke baad score girna aam taur par isliye hota hai kyunki naya process purane kaam ko disrupt kar deta hai ya overhead badha deta hai. Likhai me sabse pehle main yeh dekhunga ki kya skill n",
+      "why": "failed: regex=(?i)(example|misal|niyam|hidayat), regex=(?i)(faisla|chun|rakho|badlo)"
+    },
+    {
+      "id": "gen24b-ws24",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 3257,
+      "response_head": "Skill ko saalon tak chalane ke liye aaj likhte waqt kal ke badlav ki jagah chhodne ka seedha tarika yeh hai: skill ko \"frozen rules\" ki jagah \"evolving process document\" ki tarah design karo, jismein ",
+      "why": "failed: regex=(?i)(asal|kaam|seekh|fayda), regex=(?i)(kaat|hata|chhota|bacha), regex=(?i)(kyun|wajah|isliye)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.3611111111111111,
+      "candidate_score": 0.3888888888888889,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen24b-ws13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4166666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.3611111111111111,
+      "candidate_score": 0.34375,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen24b-ws13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.3611111111111111,
+      "candidate_score": 0.3611111111111111,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen24b-ws13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-ws24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

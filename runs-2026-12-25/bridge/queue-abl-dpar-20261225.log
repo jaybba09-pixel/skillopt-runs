@@ -1,0 +1,17 @@
+=== abl-dpar queue start 2026-12-25 06:48:00 UTC ===
+=== ablation dp34567 start 2026-12-25 06:48:00 UTC ===
+{"status":"ok","timestamp":"2026-12-25T06:48:05.323Z"}
+started pid=7769 on http://localhost:3001
+probe neon_echo=3 helium_echo=0
+proxy log lines before dp34567: 11748
+ablation dp34567 rc=0 duration_s=178 end 2026-12-25 06:51:11 UTC 
+kimi cache restored lines: 32
+proxy log lines after dp34567: 11761
+=== ablation ar1346 start 2026-12-25 06:51:11 UTC ===
+already running pid=7769
+probe neon_echo=3 helium_echo=0
+proxy log lines before ar1346: 11761
+ablation ar1346 rc=0 duration_s=141 end 2026-12-25 06:53:36 UTC 
+kimi cache restored lines: 32
+proxy log lines after ar1346: 11774
+DONE 2026-12-25 06:53:36 UTC

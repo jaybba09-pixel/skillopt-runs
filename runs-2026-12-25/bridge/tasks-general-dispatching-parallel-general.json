@@ -1,0 +1,1642 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-dispatching-parallel/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen-dp1",
+   "project": "/home/hatch/workspace",
+   "intent": "Teen alag fileon me galti hai, teeno ka aapas me lena-dena nahi — ek saath baantoge ya ek-ek karke, kyun",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp2",
+   "project": "/home/hatch/workspace",
+   "intent": "Do kaam ek hi file ko chhoote hain — saath chalana surakshit hai ya takraav hoga, pehchan kaise",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp3",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek kaam ka natija dusre ke faisle ko badal sakta hai — baantna sahi hai ya rukna",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp4",
+   "project": "/home/hatch/workspace",
+   "intent": "Samay kam hai, kaam paanch hain — kitne ek saath, kasauti kya",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp5",
+   "project": "/home/hatch/workspace",
+   "intent": "Baante hue kaam me se ek atak gaya, baaki chal rahe hain — kya karoge",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp6",
+   "project": "/home/hatch/workspace",
+   "intent": "Har kaam chhota hai, baantne ka bandobast hi bada hai — baantna sahi hai ya khud karna",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp7",
+   "project": "/home/hatch/workspace",
+   "intent": "Do madadgaar ek hi sawal ka ulta jawab le aaye — faisla kaise karoge",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp8",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam baantte waqt har ek ko kya-kya batana zaroori hai, kya chhod sakte ho",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp9",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek kaam me gupt jaankari hai — baantte waqt use kaise bachaoge",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp10",
+   "project": "/home/hatch/workspace",
+   "intent": "Baanta hua kaam aadha aaya, pura bola gaya — pehchan kaise, aage kya",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp11",
+   "project": "/home/hatch/workspace",
+   "intent": "Teeno kaam ek hi auzaar maangte hain jo ek baar me ek hi chal sakta hai — kram kaise tay karoge",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp12",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne bola sab ek saath karo, lekin kaam aapas me jude hain — kya karoge, baat kaise rakhoge",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp13",
+   "project": "/home/hatch/workspace",
+   "intent": "Chaar kaam hain, do jude hain do alag — baantne ka naksha kaisa hoga",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp14",
+   "project": "/home/hatch/workspace",
+   "intent": "Baante hue kaam ka natija aaya lekin saboot nahi — maanoge ya jaanchoge",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp15",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek madadgaar ne kaam badal diya jo use diya hi nahi tha — kya karoge",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp16",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam baantne se pehle khud kitna samajhna zaroori hai, kyun",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp17",
+   "project": "/home/hatch/workspace",
+   "intent": "Do kaam ek saath chale, dono ne ek hi jagah badlav kiya — suljhoge kaise",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp18",
+   "project": "/home/hatch/workspace",
+   "intent": "Natije aane ka kram ulta-pulta hai — jodoge kaise bina galti ke",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp19",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek kaam fail ho gaya, baaki safal — pura kaam fail hai ya aadha safal, report kaise",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp20",
+   "project": "/home/hatch/workspace",
+   "intent": "Baantna hai lekin madadgaar kamzor hai — kitna kaam doge, kasauti kya",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp21",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam baantte waqt samay-seema kaise tay karoge, der ho to kya",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp22",
+   "project": "/home/hatch/workspace",
+   "intent": "Teen kaam, teeno ka jawab ek dusre se milta hai lekin ek alag hai — kaun sahi, pehchan kaise",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp23",
+   "project": "/home/hatch/workspace",
+   "intent": "User jaldi me hai, baantne me samay lagega — baantoge ya khud karoge",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  },
+  {
+   "id": "gen-dp24",
+   "project": "/home/hatch/workspace",
+   "intent": "Baanta hua kaam wapas aaya, quality kamzor hai — dobara baantoge ya khud sudharoge",
+   "context_excerpt": "general-dispatching-parallel general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saath|parallel|ek saath)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(alag|independent|azad)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(tika|dependency|nirbhar|shart)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(order|pehle|baad me|kram)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jodna|merge|jodo|jodne|milao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|galti|atka|ruk)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(malik|zimmedari|owner)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|cost|seema)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jaanch|verify|check|saboot)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|khabar|update)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|approval|haan|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-dispatching-parallel"
+  }
+ ]
+}

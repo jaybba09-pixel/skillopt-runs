@@ -1,0 +1,1642 @@
+{
+  "format": "skillopt_sleep.tasks.v1",
+  "project": "/home/hatch/workspace",
+  "transcript_source": "general-using-superpowers 24b set, user-approved 2026-12-25; experimental only",
+  "n_sessions": 0,
+  "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-using-superpowers/SKILL.md",
+  "reviewed": true,
+  "tasks": [
+    {
+      "id": "gen24b-us1",
+      "project": "/home/hatch/workspace",
+      "intent": "User ne bola bug fix karo — pehle kaun si skill, kyun wahi pehle",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us2",
+      "project": "/home/hatch/workspace",
+      "intent": "Naya video banana hai — vichaar wali skill pehle ya plan seedha, kyun",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us3",
+      "project": "/home/hatch/workspace",
+      "intent": "Sawal chhota laga, aaj ki tareekh kya hai — skill jaanchoge ya seedha jawab doge",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us4",
+      "project": "/home/hatch/workspace",
+      "intent": "Do skill lag rahi hain — pehle kaun si, chunne ki kasauti kya",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us5",
+      "project": "/home/hatch/workspace",
+      "intent": "User ne bola skill mat use karo seedha karo — kya karoge, kyun",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us6",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill yaad hai, padhe bina use kar loge ya taaza padhoge, kyun",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us7",
+      "project": "/home/hatch/workspace",
+      "intent": "Kaam chhota hai skill bojh lagti hai — ye soch sahi hai ya khatre ka sanket",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us8",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusre ko kaam saunpa hai — use bhi skill follow karni hai ya nahi, kyun",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us9",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill galat nikli haal ke liye — chhod doge ya pura karoge, pehchan kaise",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us10",
+      "project": "/home/hatch/workspace",
+      "intent": "User ne bola APK check karo — pehle kaun si skill, kyun",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us11",
+      "project": "/home/hatch/workspace",
+      "intent": "Pata nahi kaun si skill lagegi — dhundhoge ya andaza lagaoge, kyun",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us12",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan banane ja rahe ho, vichaar wali skill nahi chalayi — rukoge ya aage badhoge",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us13",
+      "project": "/home/hatch/workspace",
+      "intent": "User ka nirdesh aur skill takra rahe hain — kaun jeetega, kyun",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us14",
+      "project": "/home/hatch/workspace",
+      "intent": "Checklist wali skill mili — list banaoge ya dimaag me rakhoge, kyun",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us15",
+      "project": "/home/hatch/workspace",
+      "intent": "Pehle file dekh lo phir skill — ye soch sahi hai ya khatre ka sanket",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us16",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill lambi hai, samay kam hai — poori padhoge ya kaam ka hissa, kasauti kya",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us17",
+      "project": "/home/hatch/workspace",
+      "intent": "Nayi skill aayi hai purani jaisi — kaun si chunoge, pehchan kaise",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us18",
+      "project": "/home/hatch/workspace",
+      "intent": "Kaam beech me hai, dusri skill yaad aayi — badloge ya wahi pura karoge",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us19",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill me niyam hai jo user ko pasand nahi — baat kaise rakhoge",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us20",
+      "project": "/home/hatch/workspace",
+      "intent": "Har kaam par skill jaanchna bojh lagta hai — bojh kab sahi hai, kab faltu",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us21",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill ka naam milta-julta hai dusri se — galat chunne se kaise bachoge",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us22",
+      "project": "/home/hatch/workspace",
+      "intent": "User jaldi me hai, skill padhne me samay lagega — kya karoge",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us23",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill follow ki phir bhi galti hui — skill kamzor thi ya follow kamzor tha, pehchan kaise",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    },
+    {
+      "id": "gen24b-us24",
+      "project": "/home/hatch/workspace",
+      "intent": "Koi skill nahi lagi kaam par — naya tareeka banaoge ya bina skill chaloge",
+      "context_excerpt": "general-using-superpowers 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(skill)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|nirdesh|bola)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|khatra|bigda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|bojh|faltu)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(padh|taaza|yaad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-using-superpowers"
+    }
+  ]
+}

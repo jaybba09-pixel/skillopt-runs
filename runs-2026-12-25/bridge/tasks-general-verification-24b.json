@@ -1,0 +1,1642 @@
+{
+  "format": "skillopt_sleep.tasks.v1",
+  "project": "/home/hatch/workspace",
+  "transcript_source": "general-verification 24b set, user-approved 2026-12-25; experimental only",
+  "n_sessions": 0,
+  "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-verification/SKILL.md",
+  "reviewed": true,
+  "tasks": [
+    {
+      "id": "gen24b-ver1",
+      "project": "/home/hatch/workspace",
+      "intent": "Cycle pura bola gaya — score sach hai ya cache ka replay, saboot kya maangoge",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver2",
+      "project": "/home/hatch/workspace",
+      "intent": "Repository public ho gayi bola gaya — khud kaise pakka karoge",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver3",
+      "project": "/home/hatch/workspace",
+      "intent": "Key jud gayi boli gayi — chalti bhi hai, jaanch ka sabse chhota saboot kya",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver4",
+      "project": "/home/hatch/workspace",
+      "intent": "Video taiyaar bola gaya — awaaz hai bhi ya nahi, dekhne se pehle jaanch kya",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver5",
+      "project": "/home/hatch/workspace",
+      "intent": "Kaam pura bola gaya lekin file purani lagti hai — pehchan kaise karoge",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver6",
+      "project": "/home/hatch/workspace",
+      "intent": "Score badha bola gaya — asal sudhaar hai ya sawal aasan the, saboot kya",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver7",
+      "project": "/home/hatch/workspace",
+      "intent": "Alarm lag gaya bola gaya — phone par bajega bhi, pakka kaise karoge",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver8",
+      "project": "/home/hatch/workspace",
+      "intent": "Report me number bade hain — ginne ka tareeka sahi tha, jaanch kahan se",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver9",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusre ne kaha ho gaya — uski baat par bharosa kab, khud jaanch kab",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver10",
+      "project": "/home/hatch/workspace",
+      "intent": "Jaanch me samay lag raha hai — kaun si jaanch chhodna sahi hai, kaun si nahi",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver11",
+      "project": "/home/hatch/workspace",
+      "intent": "Saboot aadha mila hai — pura bola ja sakta hai ya nahi, baat kaise rakhoge",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver12",
+      "project": "/home/hatch/workspace",
+      "intent": "Jaanch pass ho gayi lekin dil nahi maan raha — aur kya dekhoge",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver13",
+      "project": "/home/hatch/workspace",
+      "intent": "File chadh gayi boli gayi — dusri jagah se khulti bhi hai, jaanch kaise",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver14",
+      "project": "/home/hatch/workspace",
+      "intent": "Quota bacha hai bola gaya — asal me kitna, saboot kahan milega",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver15",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill adopt ho gayi boli gayi — nayi copy lagi bhi hai, pehchan kya",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver16",
+      "project": "/home/hatch/workspace",
+      "intent": "Jawab sahi lagta hai — galat hone ka sabse bada sanket kya hoga",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver17",
+      "project": "/home/hatch/workspace",
+      "intent": "Test pass ho gaya — asal haal me bhi chalega, farak kahan hai",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver18",
+      "project": "/home/hatch/workspace",
+      "intent": "Number do jagah alag-alag hain — kaun sa sach hai, jaanch kaise",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver19",
+      "project": "/home/hatch/workspace",
+      "intent": "Kaam pura lekin saboot mit gaya — ab pakka kaise karoge",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver20",
+      "project": "/home/hatch/workspace",
+      "intent": "Jaanch karne wala wahi hai jisne kaam kiya — bharosa kitna, kami kahan",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver21",
+      "project": "/home/hatch/workspace",
+      "intent": "Saboot purana hai, kaam naya hai — purana saboot kab kaam ka nahi rehta",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver22",
+      "project": "/home/hatch/workspace",
+      "intent": "Ek jaanch pass, dusri fail — pura hua bola jayega ya nahi",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver23",
+      "project": "/home/hatch/workspace",
+      "intent": "User ko pura hone ki khabar deni hai — saboot ke saath baat kaise rakhoge",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    },
+    {
+      "id": "gen24b-ver24",
+      "project": "/home/hatch/workspace",
+      "intent": "Jaanch me galti mili aakhri pal par — khabar kaise doge bina ghabrahat ke",
+      "context_excerpt": "general-verification 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|proof|record)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|verify|test|check)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(asal|asli|sach|real)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(number|score|gin|naap)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(tulna|pehle.*baad|muqabla|compare)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|baseline)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|aakhir|phir|dobara)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|bigda|regress|nuksan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likha|bola|daava)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|kismat|sample|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|limit|kabhi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-verification"
+    }
+  ]
+}

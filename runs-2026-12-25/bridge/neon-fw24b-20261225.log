@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 111: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 111: 0 sessions -> 24 tasks
+[sleep] held-out 0.205 -> 0.205 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] Lead every completion report with an explicit, truthful outcome label (done, partial, or blocked/rejected) before any narrative, and never inflate progress or hide failures.
+   - [skill/add] Separate delivered results, unverified items, and remaining work explicitly in every report, naming what was not checked instead of assuming ideal-state verification.
+   - [skill/add] When a gate rejects work despite strong edits or metrics lack clear meaning, state the rejection and metric caveats plainly alongside their scope before offering options.
+   - [skill/add] For time-pressed readers, put a concise one-line conclusion and 3-5 key findings first, keep blockers/risks/next-step ownership intact without omitting them, and match the user's language.
+   - [memory/add] Match the user's language and script register (including Romanized Hindi/Hinglish when used) and answer the core question directly on the first line before adding context.
+   - [memory/add] Report status honestly by separating completed work, remaining or unverified items, and blockers or rejections without inflating wins or hiding failures.
+   - [memory/add] When summarizing long reports under time pressure, keep a compact summary that preserves critical caveats, failures, and open risks rather than omitting them.
+   - [memory/add] State metric definitions, baselines, and remaining user decisions clearly at the end without meta-commentary or asking for confirmation before acting.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261225-024516
+[sleep] review it, then: python -m skillopt_sleep adopt

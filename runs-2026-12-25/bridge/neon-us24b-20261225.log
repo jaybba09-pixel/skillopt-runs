@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 113: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-using-superpowers/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 113: 0 sessions -> 24 tasks
+[sleep] held-out 0.201 -> 0.201 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] Match the user's language and register across the entire response, including skill announcements and reasoning, without switching into English-only phrasing.
+   - [skill/add] OVERRIDE: For trivial facts or direct opt-outs (such as current date queries or explicit 'do not use a skill' instructions), state the direct answer or opt-out decision first instead of forcing a skill invocation.
+   - [skill/add] When multiple skills apply, name the process skill first and briefly state the selection criterion (approach-setting before implementation), while respecting explicit skill-installation or auto-adoption boundaries.
+   - [skill/add] Keep explanations concise and grounded in the skill's actual rules (including subagent scope and fresh-read checks) without inventing unstated checklists or counts.
+   - [memory/add] Match the user's language and register (including Hinglish/Roman Hindi) consistently across every response, and keep answers concise, direct, and grounded in what the user actually asked without leaking internal checklists or meta-counts.
+   - [memory/add] State the skill-selection order explicitly before answering: check applicable skills even for short or seemingly simple requests, run process/discovery skills (such as brainstorming before new creative/video work, systematic-debugging before fixes) before implementation skills, and note that delegated subagents must also follow applicable skills.
+   - [memory/add] Honor explicit user overrides to skip skills, while still briefly noting any trade-offs or pitfalls in advance without auto-adopting or installing skills without asking.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261225-032507
+[sleep] review it, then: python -m skillopt_sleep adopt

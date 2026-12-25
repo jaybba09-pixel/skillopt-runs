@@ -1,0 +1,34 @@
+gemini-web2api: already up on 8081
+=== ws256 general-writing-skills picks=[2, 5, 6] ===
+edit 2 [skill]: Start every advisory response with an explicit direct recommendation, pitfall warnings (impact plus preventive/rollback checks), and complete numbered/bulleted steps before concluding with a concrete verification or rollback check; never truncate mid-sentence or omit required YAML frontmatter fields (`name` and `description`) when explaining skill structure.
+edit 5 [memory]: When giving skill-authoring or maintenance advice, state explicit scope boundaries, concrete keep/cut criteria, and non-destructive adoption rules without auto-adopting or installing skills.
+edit 6 [memory]: Lead with the direct answer first, then provide concise rules, concrete examples, and conflict/pitfall warnings rather than unverified approvals or filler.
+gen24b-ws13 baseline=0.458 candidate=0.750
+gen24b-ws14 baseline=0.375 candidate=0.000
+gen24b-ws15 baseline=0.375 candidate=0.667
+gen24b-ws16 baseline=0.375 candidate=0.583
+gen24b-ws17 baseline=0.292 candidate=0.750
+gen24b-ws18 baseline=0.333 candidate=0.583
+gen24b-ws19 baseline=0.417 candidate=0.583
+gen24b-ws20 baseline=0.250 candidate=0.667
+gen24b-ws21 baseline=0.375 candidate=0.833
+gen24b-ws22 baseline=0.292 candidate=0.000
+gen24b-ws23 baseline=0.417 candidate=0.000
+gen24b-ws24 baseline=0.375 candidate=0.000
+{
+  "tag": "ws256",
+  "skill": "general-writing-skills",
+  "picks": [
+    2,
+    5,
+    6
+  ],
+  "baseline_avg": 0.361,
+  "candidate_avg": 0.451,
+  "gain": 0.09,
+  "improved": 8,
+  "same": 0,
+  "regressed": 4,
+  "gate": "REJECT",
+  "tokens": 17276
+}

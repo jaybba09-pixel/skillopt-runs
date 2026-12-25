@@ -1,0 +1,37 @@
+=== abl3 queue wait start 2026-12-25 03:46:39 UTC ===
+ccs terminal: DONE 2026-12-25 03:49:45 UTC at 2026-12-25 03:49:49 UTC
+=== ablation ver25 start 2026-12-25 03:49:54 UTC ===
+already running pid=3786
+probe neon_echo=3 helium_echo=0
+proxy log lines before ver25: 11494
+ablation ver25 rc=127 duration_s=2 end 2026-12-25 03:50:02 UTC
+kimi cache restored lines: 32
+ver25 rc=127, one resume attempt
+=== ablation ver25 start 2026-12-25 03:50:02 UTC ===
+already running pid=3786
+probe neon_echo=3 helium_echo=0
+proxy log lines before ver25: 11495
+ablation ver25 rc=127 duration_s=2 end 2026-12-25 03:50:08 UTC
+kimi cache restored lines: 32
+STOPPED ver25 failed twice rc=127
+=== abl3 queue wait start 2026-12-25 03:50:23 UTC ===
+ccs terminal: DONE 2026-12-25 03:49:45 UTC at 2026-12-25 03:50:23 UTC
+=== ablation ver25 start 2026-12-25 03:50:28 UTC ===
+already running pid=3786
+probe neon_echo=3 helium_echo=0
+proxy log lines before ver25: 11496
+ablation ver25 rc=0 duration_s=121 end 2026-12-25 03:52:34 UTC
+kimi cache restored lines: 32
+=== ablation fw1247 start 2026-12-25 03:52:34 UTC ===
+already running pid=3786
+probe neon_echo=3 helium_echo=0
+proxy log lines before fw1247: 11509
+ablation fw1247 rc=0 duration_s=195 end 2026-12-25 03:55:54 UTC
+kimi cache restored lines: 32
+=== ablation ws256 start 2026-12-25 03:55:54 UTC ===
+already running pid=3786
+probe neon_echo=3 helium_echo=0
+proxy log lines before ws256: 11522
+ablation ws256 rc=0 duration_s=191 end 2026-12-25 03:59:10 UTC
+kimi cache restored lines: 32
+DONE 2026-12-25 03:59:10 UTC

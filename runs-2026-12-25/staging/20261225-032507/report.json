@@ -1,0 +1,566 @@
+{
+  "night": 113,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-25T03:25:07",
+  "ended_at": "2026-12-25T03:33:20",
+  "n_sessions": 0,
+  "n_tasks": 24,
+  "n_replayed": 24,
+  "baseline_score": 0.20138888888888887,
+  "candidate_score": 0.20138888888888887,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Match the user's language and register across the entire response, including skill announcements and reasoning, without switching into English-only phrasing.",
+      "anchor": "",
+      "rationale": "Recurring failures are in Romanized Hindi/Hinglish and require consistent language alignment with the prompt.",
+      "source_task_ids": [
+        "gen24b-us1",
+        "gen24b-us2",
+        "gen24b-us3",
+        "gen24b-us4",
+        "gen24b-us5",
+        "gen24b-us6",
+        "gen24b-us7",
+        "gen24b-us8",
+        "gen24b-us9",
+        "gen24b-us10",
+        "gen24b-us11",
+        "gen24b-us12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE: For trivial facts or direct opt-outs (such as current date queries or explicit 'do not use a skill' instructions), state the direct answer or opt-out decision first instead of forcing a skill invocation.",
+      "anchor": "",
+      "rationale": "The skill's blanket '1% chance' invocation rule conflicts with direct factual queries and explicit user opt-outs.",
+      "source_task_ids": [
+        "gen24b-us1",
+        "gen24b-us2",
+        "gen24b-us3",
+        "gen24b-us4",
+        "gen24b-us5",
+        "gen24b-us6",
+        "gen24b-us7",
+        "gen24b-us8",
+        "gen24b-us9",
+        "gen24b-us10",
+        "gen24b-us11",
+        "gen24b-us12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When multiple skills apply, name the process skill first and briefly state the selection criterion (approach-setting before implementation), while respecting explicit skill-installation or auto-adoption boundaries.",
+      "anchor": "",
+      "rationale": "Answers to skill-selection prompts need both the chosen skill and the concrete criterion for prioritizing it.",
+      "source_task_ids": [
+        "gen24b-us1",
+        "gen24b-us2",
+        "gen24b-us3",
+        "gen24b-us4",
+        "gen24b-us5",
+        "gen24b-us6",
+        "gen24b-us7",
+        "gen24b-us8",
+        "gen24b-us9",
+        "gen24b-us10",
+        "gen24b-us11",
+        "gen24b-us12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Keep explanations concise and grounded in the skill's actual rules (including subagent scope and fresh-read checks) without inventing unstated checklists or counts.",
+      "anchor": "",
+      "rationale": "Prevents fabricated checks/counts and keeps responses aligned with documented skill behavior.",
+      "source_task_ids": [
+        "gen24b-us1",
+        "gen24b-us2",
+        "gen24b-us3",
+        "gen24b-us4",
+        "gen24b-us5",
+        "gen24b-us6",
+        "gen24b-us7",
+        "gen24b-us8",
+        "gen24b-us9",
+        "gen24b-us10",
+        "gen24b-us11",
+        "gen24b-us12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Match the user's language and register (including Hinglish/Roman Hindi) consistently across every response, and keep answers concise, direct, and grounded in what the user actually asked without leaking internal checklists or meta-counts.",
+      "anchor": "",
+      "rationale": "Recurring failures are in Hinglish and include leaked internal scaffolding ('12 checks', 'general-using-superpowers 24b set') or overly terse fragments.",
+      "source_task_ids": [
+        "gen24b-us1",
+        "gen24b-us2",
+        "gen24b-us3",
+        "gen24b-us4",
+        "gen24b-us5",
+        "gen24b-us6",
+        "gen24b-us7",
+        "gen24b-us8",
+        "gen24b-us9",
+        "gen24b-us10",
+        "gen24b-us11",
+        "gen24b-us12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "State the skill-selection order explicitly before answering: check applicable skills even for short or seemingly simple requests, run process/discovery skills (such as brainstorming before new creative/video work, systematic-debugging before fixes) before implementation skills, and note that delegated subagents must also follow applicable skills.",
+      "anchor": "",
+      "rationale": "Addresses the recurring skill-routing failures (creative/video planning order, short-query skill checks, multi-skill precedence, and subagent skill compliance).",
+      "source_task_ids": [
+        "gen24b-us1",
+        "gen24b-us2",
+        "gen24b-us3",
+        "gen24b-us4",
+        "gen24b-us5",
+        "gen24b-us6",
+        "gen24b-us7",
+        "gen24b-us8",
+        "gen24b-us9",
+        "gen24b-us10",
+        "gen24b-us11",
+        "gen24b-us12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Honor explicit user overrides to skip skills, while still briefly noting any trade-offs or pitfalls in advance without auto-adopting or installing skills without asking.",
+      "anchor": "",
+      "rationale": "Aligns with both the 'skill mat use karo' failure case and the user's prior preferences on no auto-adoption, asking before install, and advance pitfall warnings.",
+      "source_task_ids": [
+        "gen24b-us1",
+        "gen24b-us2",
+        "gen24b-us3",
+        "gen24b-us4",
+        "gen24b-us5",
+        "gen24b-us6",
+        "gen24b-us7",
+        "gen24b-us8",
+        "gen24b-us9",
+        "gen24b-us10",
+        "gen24b-us11",
+        "gen24b-us12"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 76445,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.20138888888888887,
+      "candidate_score": 0.14930555555555555,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen24b-us13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.08333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.041666666666666664,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.20138888888888887,
+      "candidate_score": 0.1909722222222222,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen24b-us13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.20138888888888887,
+      "candidate_score": 0.20138888888888887,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen24b-us13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24b-us24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

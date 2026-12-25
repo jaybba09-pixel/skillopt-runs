@@ -1,0 +1,10 @@
+=== fw24b queue wait start 2026-12-25 02:34:33 UTC ===
+verification terminal: DONE 2026-12-25 02:45:02 UTC at 2026-12-25 02:45:03 UTC
+=== finishing-work-24b start 2026-12-25 02:45:08 UTC ===
+kimi cache lines: 32
+already running pid=3786
+probe neon_echo=3 helium_echo=0
+proxy log lines before: 11286
+finishing-work-24b rc=0 duration_s=940 end 2026-12-25 03:00:54 UTC
+kimi cache restored lines: 32
+DONE 2026-12-25 03:00:54 UTC

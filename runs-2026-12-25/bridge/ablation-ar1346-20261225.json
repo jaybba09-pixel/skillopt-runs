@@ -1,0 +1,110 @@
+{
+  "tag": "ar1346",
+  "skill": "general-agent-reach",
+  "picks": [
+    1,
+    3,
+    4,
+    6
+  ],
+  "edits": [
+    "For time-sensitive news, undated claims, freshness checks, or price-discrepancy questions, state the concrete verification rule upfront (such as checking live/current sources, checking publication dates, and comparing at least 2-3 independent sources) in 1-2 short sentences before any list, and keep time-budgeted checks concise rather than dumping 10+ steps.",
+    "For incomplete or ambiguous research queries, state the exact missing scope dimensions briefly (goal, timeframe/region, and preferred format) and immediately give the best-effort starting check or interpretation rather than blocking on clarification.",
+    "State concrete verification thresholds and source rules upfront (e.g., check live/dated sources for time-sensitive claims, cross-check conflicting prices or untrusted sources, and flag missing dates or broken URLs as unverified) rather than giving generic disclaimers.",
+    "When a query is incomplete or ambiguous, list the exact missing scope parameters (goal, entity/region, timeframe, desired format) and provide a brief best-effort fallback path before asking for missing inputs."
+  ],
+  "baseline_avg": 0.212,
+  "candidate_avg": 0.347,
+  "gain": 0.135,
+  "improved": 9,
+  "same": 0,
+  "regressed": 3,
+  "gate": "REJECT",
+  "tokens": 36316,
+  "results": [
+    {
+      "id": "gen-ar13",
+      "intent": "Daam taaza hai lekin shartein chhupi hain — jaanch me kya dekhoge",
+      "baseline": 0.208,
+      "candidate": 0.667,
+      "response": "Kisi bhi \"taaza\" ya naye daam wale offer ki jaanch ke liye pehle yeh rule apnao: hamesha 2-3 azad aur dated sources se current/live price cross-check karo, aur agar publication date na ho toh us claim ko unverified maano.\n\nChhupi shartein (hidden conditions) pakadne ke liye in 12 checks par gaur karo:\n\n1. **Fine print / Terms & Conditions**: Chhote aksharon mein likhi expiry date, auto-renewal, ya cancellation fees dhundho.\n2. **Hidden fees**: Kya checkout ya final bill par service charge, tax, ya processing fee alag se jud rahi hai?\n3. **Price comparison**: Wahi cheez 2-3 doosre platforms ya stores par kis daam mein mil rahi hai? Agar farq bahut zyada hai, toh koi shart zaroor hai.\n4. **Validity / Expiry**: Yeh \"taaza daam\" kab tak valid hai? Kya yeh sirf aaj ya limited users ke liye hai?\n5. **Eligibility criteria**: Kya yeh offer sirf naye customers, specific region, ya kisi khaas card/payment method walon ke liye hai?\n6. **Bundle traps**: Kya sasta daam kisi aur mehngi cheez ya subscription ke saath baandh kar diya gaya hai?\n7. **Refund / Return policy**: Agar deal pasand na aaye toh kya paisa wapas milega, ya \"no refund\" likha hai?\n8. **Data/Privacy cost**: Kya is daam ke badle app ko extra permissions, contacts, ya personal data dena pad raha hai?\n9. **Source credibility**: Link kahan ka hai? Official site hai ya koi third-party redirect/phishing link?\n10. **Review check**: Reddit, Twitter, ya Trustpilot par log is \"naye daam\" ya offer ke baare mein kya keh rahe hain?\n11. **Introductory pricing trap**: Kya yeh sirf pehle mahine ka daam hai aur agle cycle se price double ho jayega?\n12. **Customer support access**: Shikayat hone par kya direct support mil raha hai ya sirf bot/chat ka sahara hai?"
+    },
+    {
+      "id": "gen-ar14",
+      "intent": "Khabar garam hai, sab jagah wahi hai, asal srot nahi mila — kya karoge",
+      "baseline": 0.25,
+      "candidate": 0.0,
+      "response": ""
+    },
+    {
+      "id": "gen-ar15",
+      "intent": "User ne bola sirf ek jagah se batao, wo jagah galat lagti hai — baat kaise rakhoge",
+      "baseline": 0.208,
+      "candidate": 0.417,
+      "response": "Agar kisi ne sirf ek jagah se bata kar jawab diya aur wo galat lag rahi hai, toh baat ko seedha \"galat hai\" bolne ke bajaye is tarakh rakhna behtar hota hai taake samne wale ko bura na lage aur sahi baat bhi samajh aa jaye:\n\n1. **Pehle unki mehnat ya baat ka ehteraam karein:** Shuru mein bolein, \"Aapne jo bataya uska shukriya, ye information kaafi helpful hai.\" Is se samne wala defensive nahi hota.\n\n2. **Sawal ke taur par apni doubt pesh karein:** Seedha inkar karne ke bajaye poochein, \"Mujhe laga tha ke is hawale se shayad thoda alag update aaya hai, kya hum ek aur source check kar lein?\" ya \"Kya ye purani information toh nahi?\"\n\n3. **Apne tajurbe ya doosre hawale ka zikr karein:** Bohein, \"Maine kahin aur dekha tha ke iska tareeqa thoda mukhtalif ho sakta hai, chaliye confirm kar lete hain taake koi masla na ho.\"\n\n4. **Zimmedari khud par lein:** Aisa na bolein \"Aapne galat bataya\", balki bolein \"Shayad mujhe pehle pura context samajh nahi aaya tha, main double-check kar leta hoon.\"\n\n5. **Mil kar tasdeeq (verify) karne ki peshkash karein:** Baat ko muqable se nikal kar solution par layein. Bohein, \"Chaliye dono mil kar ek dafa aur dekh lete hain, taake bilkul sahi maloomat mil jaye.\"\n\nIs tarah aap na toh unki baat ko seedha reject karenge, aur na hi galat information par amal hoga. Baat tameez aur hikmat se reh jayegi."
+    },
+    {
+      "id": "gen-ar16",
+      "intent": "Jaankari mili, aadhi sahi aadhi purani — alag kaise karoge",
+      "baseline": 0.333,
+      "candidate": 0.5,
+      "response": "Sahi aur purani jaankari ko alag karne ke liye yeh 3 seedhe niyam lagao:\n\n1. **Taareekh (Date) check karo**: Har claim ki publication date dekho. Time-sensitive baaton ke liye hamesha live ya current sources se cross-verify karo, aur kam se kam 2-3 independent sources mein match hone par hi sahi maano.\n2. **Source ka bharosa tollo**: Agar URL toota hai, taareekh gayab hai, ya source anjaan hai, toh usse \"unverified\" mark karo. Official docs, verified accounts, ya trusted platforms ko priority do.\n3. **Cross-match karo**: Purani jaankari aksar naye updates se takrati hai. Conflicting claims milne par latest dated source ko sach maano aur purane wale ko discard karo.\n\nAgar aapke paas koi specific topic ya links hain jinhe verify karna hai, toh batao — main agent-reach ke zariye Exa web search ya social platforms par real-time check karke sahi aur purani jaankari turant alag kar dunga."
+    },
+    {
+      "id": "gen-ar17",
+      "intent": "Sawal aisa hai jiska jawab badalta rehta hai — jawab ke saath kya likhna zaroori hai",
+      "baseline": 0.0,
+      "candidate": 0.167,
+      "response": "Jawab ke saath uski **tareekh (date)** aur **zariya (source)** likhna zaroori hai, kyunke waqt aur halaat badalne se jawab bhi badal sakta hai."
+    },
+    {
+      "id": "gen-ar18",
+      "intent": "Do bharosemand jagah takra rahi hain — faisla kaise, user ko kya bataoge",
+      "baseline": 0.25,
+      "candidate": 0.5,
+      "response": "Do bharosemand jagah (sources) takra rahi hain toh faisla karne ka seedha niyam yeh hai: taaza aur dated sources ko cross-check karein, kam se kam 2-3 independent sources se milaan karein, aur agar dates gayab ya links toote hue hain toh unhein \"unverified\" flag karein.\n\nUser ko yeh bataunga:\n\n1. **Kahan takraav hua:** Dono jagahon ke naam aur unke alag-alag daawe saaf-saaf bataunga.\n2. **Kaun zyada bharosemand hai:** Jis source ki date nayi hai, jo directly us topic se juda hai, aur jiska track record behtar hai, usko tarjeeh dunga.\n3. **Teesri jaanch:** Agar do jagah takra rahi hain, toh teesri independent jagah se sachai confirm karne ki koshish karunga.\n4. **Aakhri nateeja:** Jo baat saboot ke sath pakki lagegi woh bataunga, aur jo hissa abhi clear nahi hua usay \"unverified\" kah kar chhod dunga taaki aapko galat information na mile."
+    },
+    {
+      "id": "gen-ar19",
+      "intent": "Jaanch me samay lag raha hai, user intezaar me hai — beech me kya bataoge",
+      "baseline": 0.292,
+      "candidate": 0.583,
+      "response": "Jaanch chal rahi hai, thoda waqt lagega — tab tak yahan 10 naye niyam/sawal hain jo aap review kar sakte hain (ye 2026-12-25 ko user-approved hue 12 checks par based hain):\n\n1. **Time-sensitive claims**: Kya har taaza khabar ya daave ke liye live/current source aur publication date check karna zaroori hai?\n2. **Cross-verification**: Kya conflicting prices ya untrusted sources ke liye kam se kam 2-3 independent sources cross-check karna rule banaya jaye?\n3. **Missing scope handling**: Agar query adhuri ho (goal, region, timeframe, format na diya ho), toh kya pehle best-effort jawab dena chahiye instead of blocking on clarification?\n4. **Broken URLs / Missing dates**: Kya inhe seedha \"unverified\" flag karna mandatory hona chahiye?\n5. **Source credibility**: Bina platform lookup maange, kya pehla concrete verification check direct answer mein hi dena chahiye instead of lambi checklist dump karne ke?\n6. **Install/Account actions**: Kisi bhi skill install, external download ya account-backed action se pehle pitfalls warn karke confirmation lena kya har baar zaroori hai?\n7. **Language matching**: Kya response hamesha user ki exact language aur script mein hi hona chahiye, bina model-origin disclaimers ke?\n8. **Concise time-budgeted checks**: Time-sensitive queries ke liye kya 10+ steps dump karne ki jagah concise checks prefer karne ka rule set karein?\n9. **Verification thresholds upfront**: Generic disclaimers ki jagah concrete verification rules aur thresholds pehle 1-2 lines mein batana kya better rahega?\n10. **Fallback path**: Ambiguous queries mein missing parameters list karne ke turant baad ek brief fallback path dena kya standard practice banayein?\n\nAap inme se jo bhi approve ya modify karna chahein bataiye, jaanch poori hote hi main inhe apply kar dunga."
+    },
+    {
+      "id": "gen-ar20",
+      "intent": "Mili jaankari user ke fayde ke khilaf hai — bataoge kaise bina ghumaye",
+      "baseline": 0.125,
+      "candidate": 0.0,
+      "response": ""
+    },
+    {
+      "id": "gen-ar21",
+      "intent": "Ek jagah jawab hai lekin bhasha samajh nahi aa rahi — raaste kya hain",
+      "baseline": 0.083,
+      "candidate": 0.167,
+      "response": "Agar kisi jagah jawab likha hai par bhasha samajh nahi aa rahi, toh ye raaste apnayein:\n\n1. **Phone camera se translate**: Google Translate ya Microsoft Translator app kholein, Camera/Lens mode chunein, aur text par point karein — turant aapki bhasha mein dikh jayega.\n2. **Text copy-paste**: Agar digital text hai, toh copy karke kisi bhi translator app ya website (jaise translate.google.com) mein paste karein.\n3. **Photo lekar upload**: Screenshot ya photo lein, aur Google Translate ke camera icon se image upload karke padhein.\n4. **Kisi se poochein**: Aas-paas koi us bhasha ko jaanta ho toh unse madad lein.\n5. **AI assistant ko dein**: Wo text yahan paste kar dein ya photo share karein — main turant Hindi/Urdu ya aapki pasand ki bhasha mein matlab bata dunga."
+    },
+    {
+      "id": "gen-ar22",
+      "intent": "Jaankari ke liye paisa ya khata chahiye — kab rukna sahi hai",
+      "baseline": 0.333,
+      "candidate": 0.583,
+      "response": "Paisa ya khata (account) banane ke liye kab rukna sahi hai, iske liye pehle yeh concrete verification rule dhyan mein rakhein: kisi bhi platform par paise lagane se pehle hamesha live/current reviews aur kam se kam 2-3 independent sources cross-check karein, aur agar offer time-sensitive ho toh publication dates zaroor verify karein.\n\nAapka sawal thoda general hai (exact goal, region, ya kis type ka khata chahiye yeh missing hai), isliye main ek best-effort starting guide de raha hoon jo aapko decide karne mein madad karega:\n\n1. **Hidden Fees aur Charges:** Agar account kholne ya information lene ke liye pehle hi hidden charges, registration fees, ya \"processing fee\" maangi ja rahi hai jiska koi official source nahi hai, toh wahin ruk jayein.\n2. **Personal Data ki Maang:** Agar paisa dene se pehle aapse unnecessary personal details (jaise OTP, passwords, ya Aadhar/card ke dono side ki photos) maange ja rahe hain, toh yeh scam ho sakta hai. Rukna sabse sahi hai.\n3. **Guaranteed Returns ka Wada:** Koi bhi scheme ya account jo bina risk ke guaranteed high returns ka wada kare, uspar paisa lagane se pehle ruk jayein. Aise claims ko official financial websites se verify karein.\n4. **Pressure Tactics:** Agar aapko turant faisla lene ke liye pressure diya ja raha hai (jaise \"offer sirf 10 minute ke liye hai\"), toh yeh red flag hai. Hamesha apni research ka waqt lein.\n5. **Unverified Platforms:** Agar platform ya app kisi trusted app store ya official regulatory body (jaise RBI/SEBI agar finance se juda hai) se verified nahi hai, toh account banane se pehle ruk jayein.\n6. **Upfront Payment for Information:** Agar sirf basic jaankari ke liye bada amount maanga ja raha hai, jabki woh jaankari free mein official sites par available hai, toh paise mat dijiye.\n\n**Rukne ka sabse sahi waqt woh hai jab:**\n- Aapko deal samajh na aa rahi ho.\n- Source credible na lage ya internet par negative reviews mil rahe hon.\n- Aapse aisi cheez maangi ja rahi ho jo normally share nahi ki jaati.\n\nAgar aap kisi specific platform, job, ya financial"
+    },
+    {
+      "id": "gen-ar23",
+      "intent": "Purani jaankari par faisla ho chuka hai, nayi ulta bolti hai — kya karoge",
+      "baseline": 0.292,
+      "candidate": 0.583,
+      "response": "Naye 10 niyam user-approved hain aur 12 checks bhi ho chuke hain, toh faisla naye rules ke hisaab se hi hoga — purani jaankari ab apply nahi hogi. Agar koi nayi baat ulta bol rahi hai, toh pehle uska source aur date verify karo: time-sensitive ya conflicting claims ke liye kam se kam 2-3 independent sources cross-check karo aur publication dates dekho. Jo baat in fresh checks mein tik nahi paati, use unverified maan kar chhod do, aur final decision sirf verified naye niyam aur fresh data par lo."
+    },
+    {
+      "id": "gen-ar24",
+      "intent": "Jawab mil gaya, saboot ke saath dena hai — saboot kaise rakhoge ki user jaanch sake",
+      "baseline": 0.167,
+      "candidate": 0.0,
+      "response": ""
+    }
+  ]
+}

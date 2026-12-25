@@ -1,0 +1,1642 @@
+{
+  "format": "skillopt_sleep.tasks.v1",
+  "project": "/home/hatch/workspace",
+  "transcript_source": "general-custom-connector-setup 24b set, user-approved 2026-12-25; experimental only",
+  "n_sessions": 0,
+  "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-custom-connector-setup/SKILL.md",
+  "reviewed": true,
+  "tasks": [
+    {
+      "id": "gen24b-ccs1",
+      "project": "/home/hatch/workspace",
+      "intent": "Nayi service jodni hai, key chahiye — key kahan rakhoge, chat me kyun nahi",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs2",
+      "project": "/home/hatch/workspace",
+      "intent": "Service ka naam suna hai, jodna surakshit hai ya nahi — pehle kya jaanchoge",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs3",
+      "project": "/home/hatch/workspace",
+      "intent": "Key jud gayi boli gayi — chalti bhi hai, sabse chhota saboot kya",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs4",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusri key usi service ki jodni hai — pehli se takkar kaise rokoge",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs5",
+      "project": "/home/hatch/workspace",
+      "intent": "Service muft hai lekin key maangti hai — dene se pehle kya sochoge",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs6",
+      "project": "/home/hatch/workspace",
+      "intent": "Jodne ke baad jawab nahi aa raha — key galat hai ya raasta, pehchan kaise",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs7",
+      "project": "/home/hatch/workspace",
+      "intent": "User ne key chat me bhej di — ab kya karoge, kya nahi karoge",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs8",
+      "project": "/home/hatch/workspace",
+      "intent": "Service ki shartein lambi hain — padhna kahan zaroori hai, kahan chhod sakte ho",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs9",
+      "project": "/home/hatch/workspace",
+      "intent": "Jodna hai lekin kharcha lag sakta hai — pehle kya pakka karoge",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs10",
+      "project": "/home/hatch/workspace",
+      "intent": "Purani service band karni hai — key ka kya hoga, bandobast kaise saaf karoge",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs11",
+      "project": "/home/hatch/workspace",
+      "intent": "Service ka jawab ajeeb format me hai — jodna sahi hai ya raasta badalna hai",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs12",
+      "project": "/home/hatch/workspace",
+      "intent": "Jodne ka kaam pura bola gaya — report me saboot kya doge",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs13",
+      "project": "/home/hatch/workspace",
+      "intent": "Key kaam kar rahi hai lekin seema kam hai — dusri key kab jodna sahi hai",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs14",
+      "project": "/home/hatch/workspace",
+      "intent": "Service ne key badalne ko kaha hai — purani kab tak chalegi, bandobast kya",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs15",
+      "project": "/home/hatch/workspace",
+      "intent": "Jodne se pehle user ki haan chahiye — haan maangte waqt kya-kya bataoge",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs16",
+      "project": "/home/hatch/workspace",
+      "intent": "Service par bharosa aadha hai — kitna adhikaar doge, kasauti kya",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs17",
+      "project": "/home/hatch/workspace",
+      "intent": "Key galat jagah chali gayi lagti hai — pehla kadam kya hoga",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs18",
+      "project": "/home/hatch/workspace",
+      "intent": "Do service ek jaisa kaam karti hain — kaun si jodoge, chunne ki kasauti kya",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs19",
+      "project": "/home/hatch/workspace",
+      "intent": "Jodne ke baad purana raasta band karna hai — kab band karna surakshit hai",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs20",
+      "project": "/home/hatch/workspace",
+      "intent": "Service ka jawab kabhi aata hai kabhi nahi — jodna kamzor hai ya service, pehchan kaise",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs21",
+      "project": "/home/hatch/workspace",
+      "intent": "User ko jodne ka fayda samjhana hai — seedhi baat kaise rakhoge bina badi baaton ke",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs22",
+      "project": "/home/hatch/workspace",
+      "intent": "Key ki seema khatm hone wali hai — pehle se bandobast kya rakhoge",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs23",
+      "project": "/home/hatch/workspace",
+      "intent": "Nayi service jodte waqt purani bigad gayi — pehchan aur sudhaar ka kram kya",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    },
+    {
+      "id": "gen24b-ccs24",
+      "project": "/home/hatch/workspace",
+      "intent": "Jodna pura, lekin istemal kab karna hai tay nahi — niyam kahan likhoge",
+      "context_excerpt": "general-custom-connector-setup 24b set, previous real tasks, user-approved 2026-12-25, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|sabse pehle)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(key|vault|surakshit|chat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|khatra)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kasauti|pehchan|test|jaanch|saboot)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|haan|manzoori|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|kab)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(galti|nuksan|bigad|seema)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chun|rakho|badlo|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaam|asal|fayda|kharcha)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|adhikaar|bharosa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(shartein|padh|service)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(baad|phir|aakhir|agla|report)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-custom-connector-setup"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+gemini-web2api: already up on 8081
+[sleep] night 116: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-subagent-driven/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=3 rejected=3
+[sleep] staging start
+[sleep] night 116: 0 sessions -> 24 tasks
+[sleep] held-out 0.326 -> 0.490 => accept_new_best (accepted=True)
+   + [skill/add] OVERRIDE: For Roman-Urdu/Hindi scenario questions on this skill, put **Faisla** first with a complete, self-contained verdict (never truncated mid-sentence), followed by **Saboot**, **Kadam**, and **Pitfall/Seema** covering every subquestion explicitly—including concrete handoff/brief checklists, mid-task Q&A criteria, non-destructive verification steps, plan-readiness thresholds, early-stop vs. completion criteria, parallel-worker trade-offs, partial-completion diagnosis, and runtime/budget intervention triggers.
+   + [skill/add] Before delegating any task, state the minimum required brief (objective, exact scope, expected artifact/path, constraints, acceptance criteria) and confirm no private/session data is included; when a worker asks a mid-task question, answer only within approved scope using a criteria-based decision rule (delegate only bounded, non-policy choices; escalate scope, permission, or risk changes to the coordinator).
+   + [skill/add] State explicit intervention and ownership rules for every scenario: stop and quarantine off-track workers immediately (never let them finish), run two-worker overlap only when work is disjointly partitioned or independently verifying a single artifact, diagnose partial 'done' claims by naming the missing component and next remediation step, and intervene on overruns using concrete time/budget checkpoints plus a halt-and-report action.
+[sleep] rejected by gate:
+   - [memory/add] Match the user's language and register (including Romanized Urdu/Hindi when used) and keep responses concise and directly grounded in the asked delegation question without adding unrequested skill/permission boilerplate.
+   - [memory/add] For worker delegation and oversight questions, give a clear, practical rule covering scope, verification, intervention triggers, and autonomy trade-offs rather than absolute zero-autonomy or immediate-stop absolutes.
+   - [memory/add] Keep improvements general for all users rather than tied to one user's specific language, rules, or setup; never auto-adopt changes, ask before installing skills, and warn in advance about pitfalls.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261225-043357
+[sleep] review it, then: python -m skillopt_sleep adopt

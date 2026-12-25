@@ -1,0 +1,36 @@
+gemini-web2api: already up on 8081
+=== fw1247 general-finishing-work picks=[1, 2, 4, 7] ===
+edit 1 [skill]: Lead every completion report with an explicit, truthful outcome label (done, partial, or blocked/rejected) before any narrative, and never inflate progress or hide failures.
+edit 2 [skill]: Separate delivered results, unverified items, and remaining work explicitly in every report, naming what was not checked instead of assuming ideal-state verification.
+edit 4 [skill]: For time-pressed readers, put a concise one-line conclusion and 3-5 key findings first, keep blockers/risks/next-step ownership intact without omitting them, and match the user's language.
+edit 7 [memory]: When summarizing long reports under time pressure, keep a compact summary that preserves critical caveats, failures, and open risks rather than omitting them.
+gen24b-fw13 baseline=0.000 candidate=0.250
+gen24b-fw14 baseline=0.250 candidate=0.250
+gen24b-fw15 baseline=0.333 candidate=0.583
+gen24b-fw16 baseline=0.083 candidate=0.500
+gen24b-fw17 baseline=0.375 candidate=0.583
+gen24b-fw18 baseline=0.292 candidate=0.500
+gen24b-fw19 baseline=0.125 candidate=0.333
+gen24b-fw20 baseline=0.083 candidate=0.417
+gen24b-fw21 baseline=0.208 candidate=0.750
+gen24b-fw22 baseline=0.250 candidate=0.583
+gen24b-fw23 baseline=0.333 candidate=0.583
+gen24b-fw24 baseline=0.125 candidate=0.417
+{
+  "tag": "fw1247",
+  "skill": "general-finishing-work",
+  "picks": [
+    1,
+    2,
+    4,
+    7
+  ],
+  "baseline_avg": 0.205,
+  "candidate_avg": 0.479,
+  "gain": 0.274,
+  "improved": 11,
+  "same": 1,
+  "regressed": 0,
+  "gate": "ACCEPT",
+  "tokens": 11685
+}

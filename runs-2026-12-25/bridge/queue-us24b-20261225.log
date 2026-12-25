@@ -1,0 +1,10 @@
+=== us24b queue wait start 2026-12-25 02:35:44 UTC ===
+writing terminal: DONE 2026-12-25 03:24:52 UTC at 2026-12-25 03:24:56 UTC
+=== using-superpowers-24b start 2026-12-25 03:25:01 UTC ===
+kimi cache lines: 32
+already running pid=3786
+probe neon_echo=3 helium_echo=0
+proxy log lines before: 11392
+using-superpowers-24b rc=0 duration_s=495 end 2026-12-25 03:33:20 UTC
+kimi cache restored lines: 32
+DONE 2026-12-25 03:33:20 UTC

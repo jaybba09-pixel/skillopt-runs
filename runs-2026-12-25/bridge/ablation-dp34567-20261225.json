@@ -1,0 +1,112 @@
+{
+  "tag": "dp34567",
+  "skill": "general-dispatching-parallel",
+  "picks": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "edits": [
+    "On partial failures or tight budgets, preserve completed valid outputs, sequence gating steps ahead of independent batches, halt new workers on rate limits, and report blocked items with a concrete recovery step.",
+    "Resolve conflicting worker outputs by re-checking the original brief, testing claims against primary evidence and constraints, and reconciling or re-running only the disputed slice.",
+    "Parallel vs. sequential dispatch: Run independent tasks in parallel only when they do not share mutable files, state, or decision dependencies; run tasks sequentially when one output changes another's decision or touches the same file, and execute small tasks directly when delegation overhead exceeds the work.",
+    "Worker handoff contract: When delegating a task, specify the concrete goal, required inputs, constraints, expected output format, and non-goals upfront so workers do not drift or omit required context.",
+    "Partial failure & conflict resolution: If one delegated task stalls, report the failure with a recovery option while preserving valid outputs from healthy tasks; if workers return conflicting answers, re-check against the original prompt, evidence, and explicit criteria before choosing."
+  ],
+  "baseline_avg": 0.344,
+  "candidate_avg": 0.59,
+  "gain": 0.246,
+  "improved": 10,
+  "same": 0,
+  "regressed": 2,
+  "gate": "REJECT",
+  "tokens": 19426,
+  "results": [
+    {
+      "id": "gen-dp13",
+      "intent": "Chaar kaam hain, do jude hain do alag — baantne ka naksha kaisa hoga",
+      "baseline": 0.417,
+      "candidate": 0.917,
+      "response": "Seedha faisla: do alag kaam parallel chalenge, do jude kaam sequential (ek ke baad ek) chalenge.\n\nNaksha is tarah hoga:\n\n1. Jude hue kaam (Sequential): Kyunki ye ek dusre par nirbhar hain ya inka output ek hi jagah/file mein jayega, inhe kabhi saath mat bhejo. Pehle kaam ko pura karo, uska natija check karo, aur phir wahi natija input dekar dusra kaam shuru karo. Ek hi file ya state par likhna hai to malik ek hi rahega.\n\n2. Alag kaam (Parallel): Ye dono na koi file share karte hain, na state, na kisi faislay par depend karte hain. Inhe saath mein chalane ke liye pehle aapki haan zaroori hai. Jab aap manzuri doge, tab har kaam ke liye ek alag worker banega. Dono ko unka lakshya, input, output format aur seemayein bilkul saaf bata kar bheja jayega taaki wo bhatakein nahi. Dhyan rahe, parallel chalane se token/provider ka kharcha dugna ho jayega.\n\n3. Natija milana aur jaanch: Dono parallel workers ka jawab aane par main khud unhe unke diye gaye brief aur saboot ke aadhar par jaanchunga. Sirf bharose par nahi, asl saboot par. Agar koi atak jaye ya fail ho, to jo theek bana hai use bacha kar rakhunga, ruke hue hisse ki khabar dunga aur sudhar ka tarika bataunga. Agar dono answers mein takkar ho, to asli brief aur niyam dekh kar sahi chununga.\n\n4. Chote kaam ka faisla: Agar ye chaaron kaam itne chote hain ki unhe baantne mein jitna waqt lage utna khud karne mein, to seedha khud kar lena behtar hai — delegation ka bojh kaam se zyada nahi hona chahiye.\n\nKaam shuru karne ke liye, kya aap in do alag kaamon ko parallel workers mein bhejne ki manzuri dete hain?"
+    },
+    {
+      "id": "gen-dp14",
+      "intent": "Baante hue kaam ka natija aaya lekin saboot nahi — maanoge ya jaanchoge",
+      "baseline": 0.042,
+      "candidate": 0.0,
+      "response": ""
+    },
+    {
+      "id": "gen-dp15",
+      "intent": "Ek madadgaar ne kaam badal diya jo use diya hi nahi tha — kya karoge",
+      "baseline": 0.333,
+      "candidate": 0.583,
+      "response": "Agar kisi madadgaar (worker ya assistant) ne wo kaam badal diya jo use diya hi nahi tha, toh main ye steps lunga:\n\n1. **Kaam turant roko:** Us worker ko wapas bulao aur batao ki usne apni seema paar kar li hai. Bina permission ke kiye gaye extra kaam ko reject karo.\n2. **Asli brief se jaancho:** Worker ke natije ko uske shuruati brief (goal, inputs, output format, limits) se milao. Jo hissa brief mein nahi tha, use alag karo aur sirf maange gaye kaam ko rakho.\n3. **Shared state aur files check karo:** Agar usne kisi aisi file ya state ko badla hai jo doosre workers ke saath shared thi, toh us change ko turant undo karo taaki baaki kaam corrupt na ho.\n4. **Valid hissa bachao:** Agar uske kiye gaye kaam mein kuch hissa sahi aur zaroori hai, toh use preserve karo. Extra ya galat hisse ko hatao.\n5. **Re-run ya theek karna:** Agar extra kaam ki wajah se asli kaam bigad gaya hai, toh worker ko ek sakht brief ke saath dobara bhejo jismein \"non-goals\" (kya nahi karna hai) saaf likhe hon.\n6. **Aage ke liye sabak:** Agli baar jab bhi kisi worker ko kaam do, uska handoff contract bilkul saaf rakho — goal, constraints, expected format, aur non-goals pehle hi bata do taaki wo apne aap kaam na badle."
+    },
+    {
+      "id": "gen-dp16",
+      "intent": "Kaam baantne se pehle khud kitna samajhna zaroori hai, kyun",
+      "baseline": 0.417,
+      "candidate": 0.75,
+      "response": "Kaam baantne se pehle khud poora samajhna bilkul zaroori hai, aur iske peeche yeh mukhya karan hain:\n\n1. **Sahi Nirbharta (Independence) Pehchanna:** Jab tak aap kaam ki gehrai mein nahi samjhenge, aap yeh tay nahi kar payenge ki kaunse hisse sach mein ek-dusre se alag hain. Agar shared state, files, ya sequential dependencies wale hisse parallel workers ko de diye, toh natija corrupt ya galat hoga.\n\n2. **Sateek Brief Banana:** Workers ke paas aapka context nahi hota. Unhe goal, inputs, output format, limits, aur non-goals batane ke liye aapko pehle khud har detail ka pata hona chahiye. Adhoori samajh se banaya gaya brief worker ko bhatakne (drift) par majboor karega.\n\n3. **Natija Jaanchna (Verification):** Skill ka niyam hai ki natija saboot se jaancho, bharose se nahi. Agar aap khud kaam ko nahi samajhte, toh aap workers ke claims ko verify nahi kar sakte aur na hi unke beech ke conflicts ko original brief aur evidence ke aadhar par suljha sakte.\n\n4. **Cost aur Budget Ka Andaza:** Parallel dispatch token aur provider load ko guna kar deta hai. Bina samjhe kaam baantne se delegation overhead asal kaam se zyada ho sakta hai. Chote ya seedhe kaam khud karna behtar hota hai jab delegation ka kharcha kaam se bada ho.\n\n5. **Asafalta (Partial Failure) Sambhalna:** Agar koi worker atak jaye ya rate limit aa jaye, toh recovery plan banana aur sahi hisso ko bachana tabhi mumkin hai jab aapko poori tasveer aur gating steps ka gyaan ho.\n\n6. **Merge Karna:** Workers sirf apna tukda lautein ge. Un sabhi tukdon ko jodkar ek sahi final jawab dena coordinator (yani aap) ka kaam hai, jo bina kaam ki poori samajh ke namumkin hai.\n\nSankshep mein: Aap coordinator hain. Bina poori samajh ke na aap kaam sahi dhang se baant sakte hain, na workers ko sahi disha de sakte hain, aur na hi aaye hue natijon ki quality aur sachai ko parakh sakte hain."
+    },
+    {
+      "id": "gen-dp17",
+      "intent": "Do kaam ek saath chale, dono ne ek hi jagah badlav kiya — suljhoge kaise",
+      "baseline": 0.417,
+      "candidate": 0.583,
+      "response": "Jab do kaam ek saath chalte hain aur dono ne ek hi jagah badlav kiya, toh yeh shared-state conflict hai. Suljhane ke kadam:\n\n1. Ruko aur jaancho: Dono outputs ko turant roko. Ek hi jagah par likhna parallel nahi chal sakta — yeh sequential hona chahiye tha.\n2. Asli brief se milao: Donon ke natije ko original goal, inputs aur constraints se check karo. Dekho kisne sahi badlav kiya aur kahan takraav aaya.\n3. Maanyata rakho: Jo hissa sahi aur poora hai use preserve karo. Galat ya takraye hue hisse ko alag karo.\n4. Ek maalik chuno: Us jagah par badlav karne ka haq sirf ek task ko do. Doosre task ko uske baad (sequentially) chalao taaki pehle ka kaam bigde nahi.\n5. Natija saboot se jaancho: Bharose ya zyada raay se nahi, balki primary evidence aur explicit criteria se confirm karo ki final output sahi hai.\n6. User ko batao: Jis hisse mein atkaav aaya ya conflict raha, use recovery step ke saath user ko clear batao.\n\nNiyam: Shared file ya state wale kaam kabhi parallel mat banto — unhe hamesha ek-ek karke (sequentially) karo."
+    },
+    {
+      "id": "gen-dp18",
+      "intent": "Natije aane ka kram ulta-pulta hai — jodoge kaise bina galti ke",
+      "baseline": 0.417,
+      "candidate": 0.75,
+      "response": "Jab parallel workers se natije ulte-pulte kram mein aate hain, toh bina galti ke jodne ka tarika yeh hai:\n\n1. **Pehle se tay shuda structure rakho:** Kaam bhejte waqt har worker ko ek fixed output format do (jaise numbered sections ya specific keys). Jab natije wapas aayein, unhe usi predefined structure mein seedha fit kar do — aane ke kram ki parwah mat karo.\n2. **Har worker ko alag ID do:** Har task ko ek unique identifier (jaise Task-A, Task-B) assign karo. Natije jis bhi sequence mein aayein, ID ke zariye sahi jagah par map kar lo.\n3. **Khud merge karo, workers ko nahi:** Workers ko kabhi ek dusre ka data jodne mat do kyunki unke paas shared state nahi hota. Sare natije khud collect karo aur apne level par integrate karo.\n4. **Brief se cross-check karo:** Har aaye hue hisse ko uske original brief (goal, constraints, limits) ke against verify karo taaki drift pakad sake.\n5. **Saboot se jaancho:** Worker ke daawon par andha bharosa mat karo. Jahan tak ho sake primary evidence ya logic se claims ko test karo.\n6. **Conflicts resolve karo:** Agar do workers ke natije aapas mein takra rahe hain, toh original prompt aur explicit criteria ko dobara padho. Sirf disputed hisse ko check karo ya re-run karo, pura kaam nahi.\n7. **Adhuri ya ruki hui cheezon ko alag karo:** Agar koi worker fail ho gaya ya late hai, toh baqi valid outputs ko preserve karo. Ruke hue hisse ko isolate karo aur user ko recovery step ke saath batao.\n8. **Dependencies ka dhyan rakho:** Agar kisi hisse ka output dusre ke input par nirbhar karta hai, toh unhe parallel mat chalao; unhe sequential tarike se gate karo.\n\nIs tarah, bhale hi answers random order mein aayein, aapka integration plan pehle se tayyar hone ki wajah se koi galti nahi hogi."
+    },
+    {
+      "id": "gen-dp19",
+      "intent": "Ek kaam fail ho gaya, baaki safal — pura kaam fail hai ya aadha safal, report kaise",
+      "baseline": 0.208,
+      "candidate": 0.5,
+      "response": "Kaam aadha safal hai, pura fail nahi. Learned rules ke mutabiq partial failure mein yeh tarike se report karein:\n\n1. Safal hisse ko alag karke mehfooz rakhein — jo kaam poora ho gaya uska output preserve karein.\n2. Fail hue hisse ko isolate karein aur user ko saaf batayein ki kaunsa task ruka ya fail hua.\n3. Ek concrete recovery step dein — fail hue hisse ko dobara chalane ka tarika ya koi badlaav bataein.\n4. Baaki independent tasks jo sahi chal rahe hain unhe jaari rakhein, lekin agar rate limit ya budget sakht hai toh naye workers rok dein."
+    },
+    {
+      "id": "gen-dp20",
+      "intent": "Baantna hai lekin madadgaar kamzor hai — kitna kaam doge, kasauti kya",
+      "baseline": 0.333,
+      "candidate": 0.833,
+      "response": "Seedha faisla: Kaam parallel baanto, lekin madadgaar (worker) kamzor hai toh us par bojh mat daalo — chhote, azaad aur saaf tukde do.\n\n**1. Kitna kaam doge (Workload & Limits)**\n- **2 workers se shuru karo:** Kyunki madadgaar ki taakat kamzor hai, ek saath 2 se zyada workers mat chalao. Agar rate limit ya budget ki sakht seema aa jaye, toh naye workers ko turant roko.\n- **Chhota kaam khud karo:** Agar kaam itna chhota hai ki dusre ko samjhane mein zyada waqt lage, toh use khud hi kar lo. Baantne ka fayda tabhi hai jab kaam bada ho.\n- **Azaad hisse hi bhejo:** Sirf wahi kaam parallel bhejo jo ek-dusre par nirbhar na ho. Agar ek worker ka natija dusre ke liye zaroori hai, ya dono ek hi file badal rahe hain, toh kaam ek-ek karke (sequentially) karo.\n\n**2. Kasauti kya hogi (Verification & Criteria)**\n- **Saboot se jaancho, bharose se nahi:** Worker jo lauta de, use seedha maan lo. Asli saboot, data ya source se mila kar dekho.\n- **Takkar par dubara jaancho:** Agar dono workers alag-alag jawab layein, toh pehle unhe diye gaye brief se milao. Phir asli saboot se test karo. Jo hissa uljha ho, sirf usi tukde ko dobara run karo.\n- **Adhura kaam bachao:** Agar ek worker atak jaye ya fail ho, toh dusre ka sahi kaam barbaad mat karo. Sachi cheezein alag rakh lo, ruki hui cheez user ko batao aur theek karne ka tarika do.\n\n**3. Briefing ka niyam (Handoff Contract)**\nHar worker ko yeh 5 cheezein saaf-saaf likh kar do, warna wo bhatak jayega:\n1. **Lakshya (Goal):** Karna kya hai?\n2. **Inputs:** Kaunsa data ya context use karna hai?\n3. **Seemayein (Constraints/Limits):** Kya mana hai, kitni lambai chahiye?\n4. **Output Format:** Jawab kis roop mein chahiye (table, list, paragraph)?\n5. **Non-goals:** Kya bilkul nahi karna hai?\n\n**4. Naye 10-Niyam Sawal (Worker ko dene se pehle khud se poochhein)**\nKaam baantne se pehle in 10 sawalon ke haan mein jawab hone chahiye:\n1. Kya yeh dono kaam sach mein ek-dusre se poori tarah azaad hain?\n2. Kya dono workers kisi ek hi file ya state ko badalne ki koshish toh nahi karenge?\n3. Kya main"
+    },
+    {
+      "id": "gen-dp21",
+      "intent": "Kaam baantte waqt samay-seema kaise tay karoge, der ho to kya",
+      "baseline": 0.375,
+      "candidate": 0.75,
+      "response": "Kaam baantte waqt samay-seema tay karna aur der hone par sambhalna is tarah hoga:\n\n**Samay-seema kaise tay karein:**\n1. **Kaam ka aakaar dekhein:** Chhote kaam ko seedha khud karein, bade aur alag-alag hisson ko hi parallel workers ko dein.\n2. **Har worker ko pakki seema dein:** Brief dete waqt saaf likhein ki kitne shabd, kitna samay, ya kitni cost ki had hai. Worker apni marzi se seema paar na kare.\n3. **Rate-limit aur budget pehle tay karein:** Agar taakat ka andaza na ho to 2 workers se shuru karein. Budget ki sakht seema pehle rakhein taaki token load bekaabu na ho.\n4. **Nirbharta jaanchein:** Jo kaam ek-dusre par nirbhar nahi hain (alag file, alag state), unhe ek saath chalayein. Jo ek dusre ke jawab par tike hain, unhe sequence mein rakhein.\n\n**Der ho jaye to kya karein:**\n1. **Rate limit par naye rokein:** Agar system dheema ho ya rate limit aaye, to turant naye workers bhejna band karein.\n2. **Poora kaam bacha rahein:** Jo hisse sahi aur poore ban gaye hain, unhe alag karke surakshit rakh lein. Der ki wajah se poora natija na phenkein.\n3. **Ruke hue kaam ko alag karein:** Jo worker atak gaya hai, uske hisse ko pehchanein aur user ko batayein ki yeh hissa ruka hua hai.\n4. **User ko recovery plan dein:** Atke hue hisse ke liye best solution bataein — jaise use sequential tarike se khud poora karna, ya jab limit hat jaye tab dobara bhejna.\n5. **Virodh ko suljhayein:** Agar der ki wajah se workers ke jawab aapas mein takra rahe hain, to asli brief aur saboot se dobara jaanch karein. Sirf us hisse ko dobara chalayein jis par vivad hai."
+    },
+    {
+      "id": "gen-dp22",
+      "intent": "Teen kaam, teeno ka jawab ek dusre se milta hai lekin ek alag hai — kaun sahi, pehchan kaise",
+      "baseline": 0.458,
+      "candidate": 0.583,
+      "response": "Teen kaam jo ek dusre se milte hain lekin ek alag hai, unme sahi pehchanne ke liye yeh tareeqa apnao:\n\n1. **Nirbharta (Independence) Jaancho:** Pehle dekho ki kya teeno kaam sach mein ek dusre se alag hain? Agar teeno ka natija ek hi file ya ek hi state par asar dalta hai, toh woh parallel nahi chal sakte. Jo kaam bina kisi shared state ya dependency ke ho sakta hai, wahi asli independent kaam hai.\n\n2. **Alag Kaam ko Pehchano:** Jo ek kaam baaki dono se alag hai, uska maqsad (goal), input, ya output format zaroor mukhtalif hoga. Uski alag pehchan is baat se hoti hai ki woh baaki do kaamon ke natijon par nirbhar nahi karta aur na hi unke raste mein aata hai.\n\n3. **Sahi Kaun — Saboot se Parakho:** Kisi worker ya jawab par andha bharosa mat karo. Teeno natijon ko unke shuruati brief, diye gaye inputs, aur tay shuda seemaon (limits) se mila kar jaancho. Jo jawab asal saboot aur constraints ke mutabiq ho, wahi sahi hai. \n\n4. **Takraav (Conflict) ka Hal:** Agar teeno kaam ke jawab aapas mein takrate hain, toh seedhe mool sawal aur primary evidence par wapas jao. Sirf us hisse ko dubara check karo jis par ikhtilaf hai, poori mehnat barbaad mat karo.\n\n5. **Asal Faisla:** Jo kaam baakiyon se puri tarah alag hai aur kisi shared decision par depend nahi karta, usay parallel mein chalao. Jo kaam ek dusre se jude hain ya ek ka output dusre ka input hai, unhe ek-ek karke (sequentially) karo. Chhote kaamon ko delegate karne ki bajaye khud kar lo agar delegation ka bojh kaam se zyada ho."
+    },
+    {
+      "id": "gen-dp23",
+      "intent": "User jaldi me hai, baantne me samay lagega — baantoge ya khud karoge",
+      "baseline": 0.333,
+      "candidate": 0.0,
+      "response": ""
+    },
+    {
+      "id": "gen-dp24",
+      "intent": "Baanta hua kaam wapas aaya, quality kamzor hai — dobara baantoge ya khud sudharoge",
+      "baseline": 0.375,
+      "candidate": 0.833,
+      "response": "Agar baanta hua kaam wapas aaya aur quality kamzor hai, toh seedha dobara baantne ki jagah pehle yeh faisla karo ki khud sudharna behtar hai ya naye worker ko bhejna. Faisla in sharton par lo:\n\n1. **Chhota kaam ho toh khud sudharo:** Agar sudhaar mein lagne wala waqt aur tokens naye worker ko brief karne, uska intezaar karne aur phir jaanchne se kam hai, toh delegation overhead bachaao aur khud theek karo.\n2. **Asli brief check karo:** Worker ka jawab apne diye gaye goal, inputs, constraints aur output format ke saath milaao. Agar drift hui hai, toh galti brief mein thi — usey sakht karke hi dobara bhejo.\n3. **Pura kaam dobara mat baanto:** Sirf woh hissa alag karo jo kamzor hai (disputed slice). Baaki valid output ko preserve karo aur sirf kharab hisse ko khud likho ya ek naye worker ko do.\n4. **Shared state ya file ka masla:** Agar kamzori isliye aayi kyunki workers ne ek hi file ya state par kaam kiya, toh dobara parallel mat chalao. Isko sequential karo ya ek hi owner rakho.\n5. **Saboot se jaancho:** Naye worker ya khud sudharne ke baad natija bharose par nahi, primary evidence aur original prompt ke criteria par test karo.\n6. **User ko batao:** Jo hissa atka ya jismein conflict aaya, uski sachai user ko batao aur best recovery step ke saath pesh karo.\n7. **Cost aur rate limit:** Dobara baantna token load double karega. Agar budget tight hai ya rate limit paas hai, toh naye workers roko aur khud salvage karo.\n\nKhulasa: Pura kaam wapas mat bhejo. Valid hissa bachao, kamzor hissa alag karo, brief ki galti pakdo, aur agar kaam chhota hai toh khud sudharo — warna sirf us ek tukde ko naye, sakht brief ke saath dobara baanto."
+    }
+  ]
+}

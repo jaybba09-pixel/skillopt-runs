@@ -1,0 +1,36 @@
+gemini-web2api: already up on 8081
+=== ar1346 general-agent-reach picks=[1, 3, 4, 6] ===
+edit 1 [skill]: For time-sensitive news, undated claims, freshness checks, or price-discrepancy questions, state the concrete verification rule upfront (such as checking live/current sources, checking publication dates, and comparing at least 2-3 independent sources) in 1-2 short sentences before any list, and keep time-budgeted checks concise rather than dumping 10+ steps.
+edit 3 [skill]: For incomplete or ambiguous research queries, state the exact missing scope dimensions briefly (goal, timeframe/region, and preferred format) and immediately give the best-effort starting check or interpretation rather than blocking on clarification.
+edit 4 [memory]: State concrete verification thresholds and source rules upfront (e.g., check live/dated sources for time-sensitive claims, cross-check conflicting prices or untrusted sources, and flag missing dates or broken URLs as unverified) rather than giving generic disclaimers.
+edit 6 [memory]: When a query is incomplete or ambiguous, list the exact missing scope parameters (goal, entity/region, timeframe, desired format) and provide a brief best-effort fallback path before asking for missing inputs.
+gen-ar13 baseline=0.208 candidate=0.667
+gen-ar14 baseline=0.250 candidate=0.000
+gen-ar15 baseline=0.208 candidate=0.417
+gen-ar16 baseline=0.333 candidate=0.500
+gen-ar17 baseline=0.000 candidate=0.167
+gen-ar18 baseline=0.250 candidate=0.500
+gen-ar19 baseline=0.292 candidate=0.583
+gen-ar20 baseline=0.125 candidate=0.000
+gen-ar21 baseline=0.083 candidate=0.167
+gen-ar22 baseline=0.333 candidate=0.583
+gen-ar23 baseline=0.292 candidate=0.583
+gen-ar24 baseline=0.167 candidate=0.000
+{
+  "tag": "ar1346",
+  "skill": "general-agent-reach",
+  "picks": [
+    1,
+    3,
+    4,
+    6
+  ],
+  "baseline_avg": 0.212,
+  "candidate_avg": 0.347,
+  "gain": 0.135,
+  "improved": 9,
+  "same": 0,
+  "regressed": 3,
+  "gate": "REJECT",
+  "tokens": 36316
+}

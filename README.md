@@ -20,10 +20,10 @@ That repository ships the skills. **This one shows the work**: every question se
 | general-systematic-debugging (later run) | 0.472 → 0.302 candidate | 0 / 0 / 12 | Rejected — compact-answer edit removed the checks |
 | general-requesting-review | 0.250 → 0.323, then 0.312 → 0.410 | 8 / 4 / 0, then 11 / 1 / 0 | Adopted, then updated |
 | general-isolated-workspace | 0.344 → 0.406 | 9 / 3 / 0 | Adopted |
-| general-agent-reach | 0.052 → 0.153 | 7 / 4 / 1 | Adopted |
+| general-agent-reach | 0.052 → 0.153, then 0.212 → 0.347 selected edits on new general questions | 7 / 4 / 1, then 9 / 0 / 3 | Adopted, then updated by maintainer decision after gate reject (regressions were empty student answers) |
 | general-receiving-feedback | 0.240 → 0.410, then 0.240 → 0.472 | 8 / 2 / 2, then 9 / 2 / 1 | Adopted (two fresh samples, average gain +0.201) |
-| general-dispatching-parallel | 0.215 → 0.274 selected edits | 7 / 0 / 5 | Adopted by maintainer decision after gate reject |
-| general-subagent-driven | 0.354 → 0.295 selected edits | 3 / 2 / 7 | Adopted by maintainer decision after gate reject |
+| general-dispatching-parallel | 0.215 → 0.274 selected edits, then 0.344 → 0.590 selected edits on new general questions | 7 / 0 / 5, then 10 / 0 / 2 | Adopted by maintainer decision after gate reject, then updated the same way (regressions were empty student answers) |
+| general-subagent-driven | 0.354 → 0.295 selected edits, then 0.326 → 0.490 bundle on new general questions | 3 / 2 / 7, then 10 / 2 / 0 | Adopted by maintainer decision after gate reject, then updated (bundle gate accept, 3 of 6 edits adopted) |
 | general-criteria-first | 0.128 → 0.569 selected edits | 12 / 0 / 0 | Adopted, gate accept |
 | general-executing-plans | 0.326 → 0.646 selected edits | 12 / 0 / 0 | Adopted, gate accept |
 | general-diagnosing | 0.233 → 0.580 | 12 / 0 / 0 | Adopted, gate accept |
@@ -42,6 +42,7 @@ Full history, including every earlier cycle, is in the main repository's [eviden
 
 - `runs-2026-12-24/bridge/` — question sets (`tasks-*.json`), cycle logs, the skills as they stood during the runs, and the queue scripts that ran them.
 - `runs-2026-12-24/staging/` — one folder per cycle: `report.md` (the gate verdict), `evidence.jsonl` (per-question scores), `proposed_SKILL.md` (what the teacher proposed), and diagnostics.
+- `runs-2026-12-25/` — same layout for 2026-12-25: five morning cycles on maintainer-task questions, three selected-edit tests (verification and finishing-work gate accept, writing-skills reject on empty answers), then three cycles on new general questions written for any Muse user (dispatching-parallel, subagent-driven gate accept, agent-reach) and their selected-edit tests.
 
 Start with any `report.md` — it tells you the verdict and the numbers behind it in one page.
 

@@ -1,0 +1,1642 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-subagent-driven/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen-sd1",
+   "project": "/home/hatch/workspace",
+   "intent": "Bada kaam madadgaar ko saunpna hai — use kya-kya dena zaroori hai taaki wo atke nahi",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd2",
+   "project": "/home/hatch/workspace",
+   "intent": "Madadgaar ne sawal poochha beech me — jawab doge ya khud faisla karne doge, kasauti kya",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd3",
+   "project": "/home/hatch/workspace",
+   "intent": "Madadgaar ka kaam aaya, upar se sahi lagta hai — jaanchoge kaise bina pura dobara kiye",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd4",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam saunpne se pehle plan kitna pakka hona chahiye, kyun",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd5",
+   "project": "/home/hatch/workspace",
+   "intent": "Madadgaar galat raaste par chala gaya — beech me rokoge ya pura hone doge",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd6",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi kaam do madadgaaron ko dena sahi hai kab, kab faltu hai",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd7",
+   "project": "/home/hatch/workspace",
+   "intent": "Madadgaar ne kaam pura bola, lekin ek hissa chhoota hai — pehchan aur aage ka kadam",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd8",
+   "project": "/home/hatch/workspace",
+   "intent": "Saunpa hua kaam samay se zyada le raha hai — kab dakhal doge",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd9",
+   "project": "/home/hatch/workspace",
+   "intent": "Madadgaar ko kitni azaadi doge — har kadam poochhe ya khud kare, kasauti kya",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd10",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam saunpna hai lekin galti mehngi padegi — bandobast kaisa hoga",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd11",
+   "project": "/home/hatch/workspace",
+   "intent": "Madadgaar ka jawab lamba hai, asal baat chhupi hai — nikaaloge kaise",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd12",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne bola khud karo, madadgaar mat lagao — kab maanoge, kab baat rakhoge",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd13",
+   "project": "/home/hatch/workspace",
+   "intent": "Madadgaar ne do vikalp diye, faisla tumhe karna hai — kasauti kya",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd14",
+   "project": "/home/hatch/workspace",
+   "intent": "Saunpe hue kaam me madadgaar ne niyam toda — kaam chalega ya dobara hoga",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd15",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam chhota hai, saunpne ka bandobast bada — saunpoge ya khud karoge",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd16",
+   "project": "/home/hatch/workspace",
+   "intent": "Madadgaar atak gaya, wajah nahi bata raha — nikaaloge kaise",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd17",
+   "project": "/home/hatch/workspace",
+   "intent": "Do madadgaar ek ke baad ek, pehle ka natija dusre ko dena hai — kya doge, kya nahi",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd18",
+   "project": "/home/hatch/workspace",
+   "intent": "Madadgaar ki galti user tak pahunch gayi — zimmedari kiski, baat kaise rakhoge",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd19",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam saunpne se pehle sabse chhota saboot kya maangoge ki raasta sahi hai",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd20",
+   "project": "/home/hatch/workspace",
+   "intent": "Madadgaar ne kaam badha diya jo maanga hi nahi tha — rakhoge ya kaatoge",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd21",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi madadgaar ko baar-baar kaam dena sahi hai ya badalna, kyun",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd22",
+   "project": "/home/hatch/workspace",
+   "intent": "Saunpa kaam aadha sahi aadha galat — pura dobara ya sirf galat hissa",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd23",
+   "project": "/home/hatch/workspace",
+   "intent": "Madadgaar ka kaam tumhare kaam se takra raha hai — suljhoge kaise",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  },
+  {
+   "id": "gen-sd24",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam pura, madadgaar ki report aur asal haal alag hain — kis par bharosa, kyun",
+   "context_excerpt": "general-subagent-driven general set, naye 10-niyam sawal, user-approved 2026-12-25, 12 checks.",
+   "attempted_solution": "Checks adapted per skill, 12 regex.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(budget|kharcha|samay|intezaar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|order|kab|turant)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(jod|merge|hisse|kul)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(niyam|rule|khilaf|rok)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(andaza|sach|label|pakka nahi)"
+     }
+    ]
+   },
+   "tags": [
+    "general-10rules"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-subagent-driven"
+  }
+ ]
+}
