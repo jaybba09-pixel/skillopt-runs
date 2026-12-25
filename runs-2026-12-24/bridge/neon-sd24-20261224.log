@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 101: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-subagent-driven/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 101: 0 sessions -> 24 tasks
+[sleep] held-out 0.354 -> 0.354 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] When handing off or notifying a worker (including mid-task direction changes), include only the new task scope, exact task context, and verified constraints—never session history, chat transcripts, or private/cookie data. Explicitly list both required brief fields and forbidden disclosures.
+   - [skill/add] Keep every section under **Faisla**, **Saboot**, **Kadam**, and **Pitfall/Seema** self-contained, complete, and concise without truncating mid-sentence or leaving placeholders; state who owns responsibility and whether worker wording is quoted or coordinator-verified.
+   - [skill/add] Classify delegable vs. coordinator-owned tasks using concrete criteria (self-contained brief, no private/session context, explicit permission, single file/task owner) with a short concrete example, and separate verification/recovery steps from worker-dispatch authorization.
+   - [memory/add] Match the user's language and register (including Hinglish when used) and answer every part of the prompt explicitly—decision, required vs. forbidden disclosures or boundaries, verification steps, timing, and accountability—without truncating mid-sentence.
+   - [memory/add] State concrete delegation and handover boundaries upfront: specify exact current state and artifacts to share, never leak secrets/credentials/cookies or raw unredacted history across agents, and require evidence before accepting completion claims.
+   - [memory/add] On mid-task scope changes, partial completions, or duplicate workers, define the exact trigger, re-briefing or deduplication action, and ownership split clearly while honoring user priors (never auto-adopt, ask before installing skills, warn about pitfalls).
+   - [memory/add] When reporting another agent's output to the user, separate verbatim findings or evidence from synthesis, state clearly where accountability sits, and avoid boilerplate disclaimers that crowd out the direct answer.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-104725
+[sleep] review it, then: python -m skillopt_sleep adopt

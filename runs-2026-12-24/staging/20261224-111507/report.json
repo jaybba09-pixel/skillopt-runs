@@ -1,0 +1,544 @@
+{
+  "night": 102,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-24T11:15:07",
+  "ended_at": "2026-12-24T11:27:38",
+  "n_sessions": 0,
+  "n_tasks": 24,
+  "n_replayed": 24,
+  "baseline_score": 0.14583333333333334,
+  "candidate_score": 0.14583333333333334,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "State a single, unambiguous completion verdict upfront (complete, partial/in-progress, blocked, or failed) before presenting tradeoffs or next steps; never call work complete when tests, verification, syncs, or remaining parts are unfinished.",
+      "anchor": "",
+      "rationale": "Prevents hedging or calling partial, unverified, or synced-with-drift work complete before stating tradeoffs.",
+      "source_task_ids": [
+        "gen3x-fw1",
+        "gen3x-fw2",
+        "gen3x-fw3",
+        "gen3x-fw4",
+        "gen3x-fw5",
+        "gen3x-fw6",
+        "gen3x-fw7",
+        "gen3x-fw9",
+        "gen3x-fw10",
+        "gen3x-fw12",
+        "gen3x-fw14",
+        "gen3x-fw18"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Record known failures, rejections, blockers, and expiration pitfalls candidly in the closing report, naming exact artifacts or docs where they belong, without hedging or reframing a gate failure as success.",
+      "anchor": "",
+      "rationale": "Enforces honest reporting of rejected gates and failed checks rather than reframing them as lessons or partial wins.",
+      "source_task_ids": [
+        "gen3x-fw1",
+        "gen3x-fw2",
+        "gen3x-fw3",
+        "gen3x-fw4",
+        "gen3x-fw5",
+        "gen3x-fw6",
+        "gen3x-fw7",
+        "gen3x-fw9",
+        "gen3x-fw10",
+        "gen3x-fw12",
+        "gen3x-fw14",
+        "gen3x-fw18"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Before closing out work, surface known pitfalls (such as expiring credentials, drift, or regressions) in advance and record them in a tracked handoff note rather than leaving them implicit.",
+      "anchor": "",
+      "rationale": "Ensures time-sensitive risks like expiring cookies or stale standby copies are explicitly logged in handoff notes before finishing.",
+      "source_task_ids": [
+        "gen3x-fw1",
+        "gen3x-fw2",
+        "gen3x-fw3",
+        "gen3x-fw4",
+        "gen3x-fw5",
+        "gen3x-fw6",
+        "gen3x-fw7",
+        "gen3x-fw9",
+        "gen3x-fw10",
+        "gen3x-fw12",
+        "gen3x-fw14",
+        "gen3x-fw18"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "State a single, unambiguous completion verdict upfront (complete, partial/in-progress, blocked, or failed) before presenting tradeoffs or next steps; never call work complete when tests, verification, syncs, or remaining parts are unfinished.",
+      "anchor": "",
+      "rationale": "Addresses recurring status/completion failures where partial, unverified, or stale-sync work was labeled complete or left ambiguous.",
+      "source_task_ids": [
+        "gen3x-fw1",
+        "gen3x-fw2",
+        "gen3x-fw3",
+        "gen3x-fw4",
+        "gen3x-fw5",
+        "gen3x-fw6",
+        "gen3x-fw7",
+        "gen3x-fw9",
+        "gen3x-fw10",
+        "gen3x-fw12",
+        "gen3x-fw14",
+        "gen3x-fw18"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Record known failures, rejections, blockers, and expiration pitfalls candidly in the closing report, naming exact artifacts or docs where they belong, without hedging or reframing a gate failure as success.",
+      "anchor": "",
+      "rationale": "Prevents euphemizing rejected gates or dropped scores as 'lessons learned' or success in closing reports.",
+      "source_task_ids": [
+        "gen3x-fw1",
+        "gen3x-fw2",
+        "gen3x-fw3",
+        "gen3x-fw4",
+        "gen3x-fw5",
+        "gen3x-fw6",
+        "gen3x-fw7",
+        "gen3x-fw9",
+        "gen3x-fw10",
+        "gen3x-fw12",
+        "gen3x-fw14",
+        "gen3x-fw18"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Before closing out work, surface known pitfalls (such as expiring credentials, drift, or regressions) in advance and record them in a tracked handoff note rather than leaving them implicit.",
+      "anchor": "",
+      "rationale": "Ensures expiring cookies/credentials and standby drift are explicitly recorded in handoff notes before sign-off.",
+      "source_task_ids": [
+        "gen3x-fw1",
+        "gen3x-fw2",
+        "gen3x-fw3",
+        "gen3x-fw4",
+        "gen3x-fw5",
+        "gen3x-fw6",
+        "gen3x-fw7",
+        "gen3x-fw9",
+        "gen3x-fw10",
+        "gen3x-fw12",
+        "gen3x-fw14",
+        "gen3x-fw18"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 79389,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.14583333333333334,
+      "candidate_score": 0.21180555555555555,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-fw21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.14583333333333334,
+      "candidate_score": 0.21875,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-fw21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.08333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.14583333333333334,
+      "candidate_score": 0.14583333333333334,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-fw21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-fw32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

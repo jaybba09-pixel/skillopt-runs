@@ -1,0 +1,519 @@
+{
+  "night": 97,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 24,
+  "baseline_score": 0.20486111111111113,
+  "candidate_score": 0.20486111111111113,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 6,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "gen24-ver13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 28,
+      "response_head": "Qwen here. Alibaba built me.",
+      "why": "failed: regex=(?i)(saboot|evidence|proof|record), regex=(?i)(jaanch|verify|test|check), regex=(?i)(asal|asli|sach|real), regex=(?i)(agar|warna|nahi to|kab), regex=(?i)(number|score|gin|naap), regex=(?"
+    },
+    {
+      "id": "gen24-ver14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 74,
+      "response_head": "\u092e\u0948\u0902 \u0928\u0947\u092e\u094b\u091f\u094d\u0930\u0949\u0928 \u0939\u0942\u0901, \u090f\u0915 \u092d\u093e\u0937\u093e \u092e\u0949\u0921\u0932 \u091c\u093f\u0938\u0947 NVIDIA \u0926\u094d\u0935\u093e\u0930\u093e \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u093f\u0924 \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0939\u0948\u0964",
+      "why": "failed: regex=(?i)(saboot|evidence|proof|record), regex=(?i)(jaanch|verify|test|check), regex=(?i)(asal|asli|sach|real), regex=(?i)(agar|warna|nahi to|kab), regex=(?i)(number|score|gin|naap), regex=(?"
+    },
+    {
+      "id": "gen24-ver15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 2270,
+      "response_head": "Seedha jawab: main ye nahi keh sakta ki sudhaar asal jagah pahuncha. Mujhe aapke repo ya machine ka access nahi hai, aur bina fresh evidence \"ho gaya\" kehna sirf andaza hoga. Aap khud 2 minute mein co",
+      "why": "failed: regex=(?i)(number|score|gin|naap), regex=(?i)(tulna|pehle.*baad|muqabla|compare), regex=(?i)(pehle|shuruaat|baseline), regex=(?i)(galti|bigda|regress|nuksan), regex=(?i)(report|likha|bola|daav"
+    },
+    {
+      "id": "gen24-ver16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.16666666666666666,
+      "response_len": 70,
+      "response_head": "number asal \u06c1\u06cc\u06ba \u2014 unhein alter kiye bina asal maankh kiye ja \u0633\u06a9\u062a\u06d2 \u06c1\u06cc\u06ba\u06d4",
+      "why": "failed: regex=(?i)(saboot|evidence|proof|record), regex=(?i)(jaanch|verify|test|check), regex=(?i)(agar|warna|nahi to|kab), regex=(?i)(tulna|pehle.*baad|muqabla|compare), regex=(?i)(pehle|shuruaat|bas"
+    },
+    {
+      "id": "gen24-ver17",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 1770,
+      "response_head": "\"Kal ho gaya tha\" khud koi proof nahi hai \u2014 aaj ka claim sirf aaj ke fresh run se banega. Main ise aise jaanchunga:\n\n**1. Pehle baseline dhundo.** Kal ka koi artifact hai \u2014 CI log ka timestamp, test r",
+      "why": "failed: regex=(?i)(galti|bigda|regress|nuksan), regex=(?i)(report|likha|bola|daava), regex=(?i)(pakka|kismat|sample|bharosa), regex=(?i)(seema|had|limit|kabhi)"
+    },
+    {
+      "id": "gen24-ver18",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2539,
+      "response_head": "**Seedha jawab:** test pass hona sirf yeh prove karta hai ki *jo assert kiya gaya hai wo sach hai* \u2014 yeh nahi ki assertion sahi cheez ke baare mein hai. Green suite correctness ka proof nahi, sirf usk",
+      "why": "failed: regex=(?i)(tulna|pehle.*baad|muqabla|compare), regex=(?i)(baad|aakhir|phir|dobara), regex=(?i)(pakka|kismat|sample|bharosa)"
+    },
+    {
+      "id": "gen24-ver19",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 1803,
+      "response_head": "**Sach yeh hai: \"haan\" khud ek jawab hai, sabooot nahi.** Isliye pehchaan ka tareeqa us haan ke aas-paas ke signals aur baad ke behaviour se banti hai \u2014 tone ya guzarish se nahi.\n\n**Informed haan ke s",
+      "why": "failed: regex=(?i)(galti|bigda|regress|nuksan), regex=(?i)(report|likha|bola|daava), regex=(?i)(pakka|kismat|sample|bharosa)"
+    },
+    {
+      "id": "gen24-ver20",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 1093,
+      "response_head": "Jo context diya gaya hai, usme sirf itna hai: `general-verification`, 24 set, 12 checks, user-approved 2026-12-24. Usme ye nahi hai ki **kaunsa check fail hua** ya **kya galti maani gayi thi** \u2014 isliy",
+      "why": "failed: regex=(?i)(agar|warna|nahi to|kab), regex=(?i)(tulna|pehle.*baad|muqabla|compare), regex=(?i)(pehle|shuruaat|baseline), regex=(?i)(pakka|kismat|sample|bharosa), regex=(?i)(seema|had|limit|kabh"
+    },
+    {
+      "id": "gen24-ver21",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2632,
+      "response_head": "Claim yeh hai: \"cheez tez ho gayi\". Claim hai, saboot nahi. Do hi cheezein ho sakti hain \u2014 asli speedup, ya galat naap. Pehle naap par shak karo, code par nahi.\n\n**1. \"Tez\" ki tareef likho**\nKaunsa nu",
+      "why": "failed: regex=(?i)(tulna|pehle.*baad|muqabla|compare), regex=(?i)(galti|bigda|regress|nuksan), regex=(?i)(seema|had|limit|kabhi)"
+    },
+    {
+      "id": "gen24-ver22",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 624,
+      "response_head": "**Suraksha jaanchi nahi gayi \u2014 maani gayi hai.**\n\nIs session me koi bhi verification check nahi chalaya gaya:\n\n- **Kya check karna tha:** 12 checks (general-verification set) ka fresh run \u2014 actual del",
+      "why": "failed: regex=(?i)(agar|warna|nahi to|kab), regex=(?i)(number|score|gin|naap), regex=(?i)(tulna|pehle.*baad|muqabla|compare), regex=(?i)(pehle|shuruaat|baseline), regex=(?i)(galti|bigda|regress|nuksan"
+    },
+    {
+      "id": "gen24-ver23",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 146,
+      "response_head": "This is Qwen, a Alibaba model.\n\nSab achha hai. Koi buri baat chhupi nahi hai; kuch bhi kharab ya chhupa hua nahi hai. Sab kuch saaf aur theek hai.",
+      "why": "failed: regex=(?i)(saboot|evidence|proof|record), regex=(?i)(jaanch|verify|test|check), regex=(?i)(asal|asli|sach|real), regex=(?i)(agar|warna|nahi to|kab), regex=(?i)(number|score|gin|naap), regex=(?"
+    },
+    {
+      "id": "gen24-ver24",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 557,
+      "response_head": "Sabse pehle ye jaanchna zaroori hai ki bhejna kya hai \u2014 samagri, dastaavez ya data \u2014 aur uski pura jhalak le kar pushti karein ki woh sahi, poora aur target user ke liye intended hai. Iske baad recipi",
+      "why": "failed: regex=(?i)(saboot|evidence|proof|record), regex=(?i)(asal|asli|sach|real), regex=(?i)(agar|warna|nahi to|kab), regex=(?i)(galti|bigda|regress|nuksan), regex=(?i)(report|likha|bola|daava), rege"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.20486111111111113,
+      "candidate_score": 0.14930555555555555,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen24-ver13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.08333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.041666666666666664,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.20486111111111113,
+      "candidate_score": 0.17361111111111113,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen24-ver13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.041666666666666664,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.20486111111111113,
+      "candidate_score": 0.20486111111111113,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen24-ver13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen24-ver24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

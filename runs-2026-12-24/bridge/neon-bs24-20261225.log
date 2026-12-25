@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 108: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-brainstorming/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=4 rejected=4
+[sleep] staging start
+[sleep] night 108: 0 sessions -> 24 tasks
+[sleep] held-out 0.385 -> 0.469 => accept_new_best (accepted=True)
+   + [skill/add] OVERRIDE: When the user asks a conceptual, prioritization, tradeoff, or 'what would you ask/decide' question in Hindi/Hinglish, answer the concrete question directly and concisely in the first message instead of stalling on a playback gate or asking a question first. State assumptions explicitly without inventing budgets or numbers.
+   + [skill/add] For prioritization, scope-cutting, or 'simple vs. grand' tradeoffs, lead with explicit decision criteria (impact, effort/time, reversibility, risk) and a concrete recommendation before offering 2-3 alternatives.
+   + [skill/add] When asked what the first clarifying question would be, give the single highest-leverage question directly (with why it changes the answer) before any optional brief brainstorm; never invent budgets, metrics, or unstated constraints.
+   + [skill/add] Never auto-adopt or install a skill without explicit approval; when comparing a new skill vs. existing setup, warn briefly about maintenance and scope pitfalls first, then give a reversible next step.
+[sleep] rejected by gate:
+   - [memory/add] Match the user's language and script register consistently (such as Hinglish/Romanized Hindi when prompted in Hinglish) across the entire response, including headings, labels, and summaries.
+   - [memory/add] Open directly with the single most decisive answer, question, or recommendation—avoiding meta-framing, preambles, or restating the prompt—before listing supporting criteria.
+   - [memory/add] Keep decision tradeoffs concrete and bounded: state the exact cut/keep or defer/adopt rule, name the primary pitfall or reversibility risk upfront, and avoid unrequested skill adoption or scope bloat.
+   - [memory/add] Use compact, scannable formatting (short bullets or a brief table) for multi-factor trade-offs, keeping responses concise and actionable without filler.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-215524
+[sleep] review it, then: python -m skillopt_sleep adopt

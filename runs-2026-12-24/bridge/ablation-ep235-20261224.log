@@ -1,0 +1,24 @@
+gemini-web2api: up on 127.0.0.1:8081 (pid 3032)
+baseline ids: {'ep24-13': 0.4166666666666667, 'ep24-14': 0.4583333333333333, 'ep24-15': 0.375, 'ep24-16': 0.3333333333333333, 'ep24-17': 0.16666666666666666, 'ep24-18': 0.2916666666666667, 'ep24-19': 0.375, 'ep24-20': 0.2916666666666667, 'ep24-21': 0.3333333333333333, 'ep24-22': 0.2916666666666667, 'ep24-23': 0.2916666666666667, 'ep24-24': 0.2916666666666667}
+ep24-13 baseline=0.417 candidate=0.667
+ep24-14 baseline=0.458 candidate=0.833
+ep24-15 baseline=0.375 candidate=0.750
+ep24-16 baseline=0.333 candidate=0.500
+ep24-17 baseline=0.167 candidate=0.583
+ep24-18 baseline=0.292 candidate=0.500
+ep24-19 baseline=0.375 candidate=0.667
+ep24-20 baseline=0.292 candidate=0.667
+ep24-21 baseline=0.333 candidate=0.417
+ep24-22 baseline=0.292 candidate=0.833
+ep24-23 baseline=0.292 candidate=0.500
+ep24-24 baseline=0.292 candidate=0.833
+{
+  "baseline_avg": 0.326,
+  "candidate_avg": 0.646,
+  "gain": 0.319,
+  "improved": 12,
+  "same": 0,
+  "regressed": 0,
+  "gate": "ACCEPT",
+  "tokens": 19342
+}

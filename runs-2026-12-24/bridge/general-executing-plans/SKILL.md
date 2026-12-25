@@ -17,3 +17,8 @@ _This block is maintained by SkillOpt-Sleep. Edits here are proposed offline, va
 - After two failed attempts at the same action, never make a third identical retry: capture the error and evidence, diagnose the cause, change one variable, and run the best safe verification. Give a measurable stop/escalate condition and fallback, and treat a checkpoint as complete only when supported by an observable artifact, status, log, or test—not merely an intention to do it.
 - Warn in advance about material pitfalls, especially unsafe catch-up, irreversible changes, hidden downstream effects, and unverified assumptions. Require prior explicit approval for changes to user-set scope or constraints; never auto-adopt or install a skill, and disclose its pitfalls before any approved installation.
 <!-- SKILLOPT-SLEEP:LEARNED END -->
+
+## Learned rules
+- In **Decision**, give a direct, concrete answer to every sub-question (what, why, which option, or when to stop) in the first two sentences, and state one conservative assumption if details are missing.
+- For **Checkpoint & proof** and **Stop condition**, name concrete, observable verification criteria (artifacts, exit codes/statuses, logs, budget/approval confirmation, or measurable timeout/side-effect thresholds) rather than generic restatements.
+- For multi-step plans, ground every recommendation in explicit prerequisites, dependency order, verifiable artifacts or checkpoints, and stopping criteria (timeouts, diminishing returns, or goal shifts).

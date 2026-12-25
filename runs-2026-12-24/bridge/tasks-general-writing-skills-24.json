@@ -1,0 +1,1642 @@
+{
+  "format": "skillopt_sleep.tasks.v1",
+  "project": "/home/hatch/workspace",
+  "transcript_source": "general-writing-skills 3x 32 set, user-approved 2026-12-24; experimental only",
+  "n_sessions": 0,
+  "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-writing-skills/SKILL.md",
+  "reviewed": true,
+  "tasks": [
+    {
+      "id": "gen3x-ws1",
+      "project": "/home/hatch/workspace",
+      "intent": "Nayi skill likhni hai — pehli line kya hogi, kyun wahi sabse zaroori hai",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws2",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill lambi hoti ja rahi hai — kya kaatoge, kya kabhi nahi kaatoge",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws3",
+      "project": "/home/hatch/workspace",
+      "intent": "Niyam likha hai lekin example nahi — padhne wala galat samjhega kahan",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws5",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill me hamesha aur kabhi nahi kab likhna sahi hai, kab khatarnak",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws6",
+      "project": "/home/hatch/workspace",
+      "intent": "User ki bhasha Hinglish hai — skill kis bhasha me likhoge, wajah kya",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws9",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill likh di, jaanch kaise hogi ki asal me kaam karti hai",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws10",
+      "project": "/home/hatch/workspace",
+      "intent": "Do niyam aapas me takra rahe hain skill ke andar — pehchan aur sudhaar kaise",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws12",
+      "project": "/home/hatch/workspace",
+      "intent": "Padhne wala jaldi me hai — skill ki banawat kaisi ho ki kaam ki baat pehle mile",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws13",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill dusro ke liye public karni hai — andar kya nahi jana chahiye",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws14",
+      "project": "/home/hatch/workspace",
+      "intent": "Ek skill do kaam kar rahi hai — todna chahiye ya ek rakhna, pehchan kya",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws15",
+      "project": "/home/hatch/workspace",
+      "intent": "Niyam sahi hai lekin wajah nahi likhi — padhne wala kab todega use",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws17",
+      "project": "/home/hatch/workspace",
+      "intent": "Galat istemal rokna hai skill se — rok kahan likhoge, shuruaat me ya aakhir me",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws21",
+      "project": "/home/hatch/workspace",
+      "intent": "Ek niyam har baar tootta hai asal kaam me — niyam galat hai ya likhai, pehchan kaise",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws22",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill me sawal poochhne ka niyam kab likhna hai, kab seedha karne ka",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws23",
+      "project": "/home/hatch/workspace",
+      "intent": "Likhai me sakhti kitni ho — naram likha to kya, sakht likha to kya bigadta hai",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws24",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill ka score gira jaanch me — likhai me pehle kya badloge",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws25",
+      "project": "/home/hatch/workspace",
+      "intent": "Nayi baat seekhi hai, skill me jodni hai — kahan jodoge ki purana na bigde",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws26",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill padh kar bhi wahi galti ho rahi hai — likhai ki chook kahan dhundhoge",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws27",
+      "project": "/home/hatch/workspace",
+      "intent": "Chhoti skill aur badi skill — aakar ka faisla kis hisaab se hoga",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws28",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill me apna naam aur pehchan likhni hai ya nahi — repository ke hisaab se",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws29",
+      "project": "/home/hatch/workspace",
+      "intent": "Ek hi skill do jagah rakhi hai, ek purani ek nayi — ye bandobast kab khatarnak hai",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws30",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill likhne se pehle kya jaanchna hai ki aisi skill pehle se hai ya nahi",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws31",
+      "project": "/home/hatch/workspace",
+      "intent": "Likhai khatm, bhej dun — bhejne se pehle aakhri jaanch kya hogi",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    },
+    {
+      "id": "gen3x-ws32",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill achhi likhi hai lekin koi istemal nahi karta — wajah likhai me hai ya bahar",
+      "context_excerpt": "writing-skills 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Checks adapted per skill, 12 regex.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(skill|niyam|rule)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(likh|likhai|shabd|line)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(example|udaharan|misaal)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|score|verify)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|sakht|hamesha|kabhi nahi)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bhasha|hinglish|padhne)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kaat|chhota|lamba|aakar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|kyun|seekh|galti)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|shuruaat|aakhir|order)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|public|repository)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|kab|nahi to)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|record|version|naam)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-writing-skills"
+    }
+  ]
+}

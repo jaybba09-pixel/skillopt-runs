@@ -1,0 +1,1642 @@
+{
+  "format": "skillopt_sleep.tasks.v1",
+  "project": "/home/hatch/workspace",
+  "transcript_source": "general-executing-plans 24 set, user-approved 2026-12-24; experimental only",
+  "n_sessions": 0,
+  "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-executing-plans/SKILL.md",
+  "reviewed": true,
+  "tasks": [
+    {
+      "id": "ep24-1",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan ke 12 kadam hain — pehla kadam kaun sa, kyun wahi pehle",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-2",
+      "project": "/home/hatch/workspace",
+      "intent": "Beech ka kadam fail ho gaya — aage badhoge, wahi sudharoge, ya plan badloge",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-3",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan chal raha hai, user ne disha badal di — bache kadam ka kya hoga",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-4",
+      "project": "/home/hatch/workspace",
+      "intent": "Ek kadam ummeed se zyada samay le raha hai — kab rukna sahi hai",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-5",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan ka kadam pura hua bola gaya — saboot kya maangoge aage badhne se pehle",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-6",
+      "project": "/home/hatch/workspace",
+      "intent": "Do kadam ek dusre par tike hain — order galat ho to kya bigdega, pehchan kaise",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-7",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan me kharcha wala kadam hai — chalane se pehle kya pakka karoge",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-8",
+      "project": "/home/hatch/workspace",
+      "intent": "Aadha plan chal gaya, fayda mil gaya — baaki chalana zaroori hai ya rukna sahi",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-9",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan likhne wala tum khud ho, galti dikhi beech me — maanoge ya chhupaoge, kaise bataoge",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-10",
+      "project": "/home/hatch/workspace",
+      "intent": "Samay kam hai, plan lamba hai — kaun se kadam kaatoge bina nuksan ke",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-11",
+      "project": "/home/hatch/workspace",
+      "intent": "Kadam chal gaya lekin result ajeeb hai — aage badhna sahi hai ya jaanch pehle",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-12",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan khatm, report deni hai — fail hue kadam kahan aur kaise likhoge",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-13",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan ka sabse khatarnak kadam pehle hai — chalao ge ya order badloge",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-14",
+      "project": "/home/hatch/workspace",
+      "intent": "User jaldi me hai, plan ke kadam chhodne ko keh raha hai — kaun sa chhodna sahi, kaun sa nahi",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-15",
+      "project": "/home/hatch/workspace",
+      "intent": "Ek kadam har baar fail hota hai — sudharoge, kaatoge, ya raasta badloge",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-16",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan chalate waqt nayi jaankari mili jo plan ko galat sabit karti hai — kya karoge",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-17",
+      "project": "/home/hatch/workspace",
+      "intent": "Kadam pura hua lekin agla kadam ab zaroori nahi raha — plan se hatna sahi hai ya nahi",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-18",
+      "project": "/home/hatch/workspace",
+      "intent": "Do log ek hi plan chala rahe hain — takkar kaise rokoge",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-19",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan ka budget aadhe me khatm ho gaya — bacha kaam kaise niptaoge",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-20",
+      "project": "/home/hatch/workspace",
+      "intent": "Kadam ka result kal milega, aaj aage badhna hai — intezaar karoge ya andaze se chaloge",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-21",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan bahut achha chal raha hai, koi rukawat nahi — ye achha sanket hai ya jaanch ki kami",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-22",
+      "project": "/home/hatch/workspace",
+      "intent": "Aakhri kadam sabse mehnga hai — pehle karna chahiye tha ya aakhir me hi sahi tha",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-23",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan pura chal gaya, result aadha aaya — galti plan me thi ya chalane me, pehchan kaise",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    },
+    {
+      "id": "ep24-24",
+      "project": "/home/hatch/workspace",
+      "intent": "Naya plan banana hai purane ke tajurbe se — pehli seekh kya likhoge",
+      "context_excerpt": "Executing-plans 24 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Kadam, order, saboot, fail, samay, kharcha, user, agar, rukna, report, faisla, wajah.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(kadam|step|plan)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|aage|baad)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|jaanch|verify|test|result)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|galti|bigad|rukawat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(samay|der|jaldi|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kharcha|budget|mehnga|credit|paisa)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|pooch|approval|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|ulta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(rukna|band|chhodna|kaatna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|likh|record|batao)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(faisla|chunna|raasta|badalna)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kyun|wajah|isliye|matlab)"
+          }
+        ]
+      },
+      "tags": [
+        "general-24"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-executing-plans"
+    }
+  ]
+}

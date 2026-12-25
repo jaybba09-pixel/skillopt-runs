@@ -33,7 +33,7 @@ FREELLM_URL = "http://127.0.0.1:3001/v1/chat/completions"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 OPENCODE_URL = "https://opencode.ai/zen/v1/chat/completions"
 GEMINI_URL = "http://127.0.0.1:8081/v1/chat/completions"
-APINEX_URL = "https://api.apinex.bond/v1/chat/completions"  # free/* student (Spark 1.3), key ROUTE_PROXY_APINEX_KEY surrogate
+student-provider_URL = "https://api.student-provider.bond/v1/chat/completions"  # free/* student (Spark 1.3), key ROUTE_PROXY_student-provider_KEY surrogate
 PORT = int(os.environ.get("ROUTE_PROXY_PORT","18910"))
 CACHE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "answer-cache.jsonl")
 _cache_lock = threading.Lock()
@@ -187,14 +187,14 @@ class Handler(BaseHTTPRequestHandler):
             self._send(status, body)
             return
         if model.startswith("free/"):
-            # Student: ApiNex free models (free/muse-spark-1.3), surrogate key
-            # swapped at egress for api.apinex.bond only. No failover.
-            key = os.environ.get("ROUTE_PROXY_APINEX_KEY", "")
+            # Student: student-provider free models (free/muse-spark-1.3), surrogate key
+            # swapped at egress for api.student-provider.bond only. No failover.
+            key = os.environ.get("ROUTE_PROXY_student-provider_KEY", "")
             t0 = time.time()
-            status, body = _call(APINEX_URL, key, raw)
-            _log_usage("apinex-student", None, model, status,
+            status, body = _call(student-provider_URL, key, raw)
+            _log_usage("student-provider-student", None, model, status,
                        (time.time() - t0) * 1000, body)
-            print(f"[route-proxy] apinex-student model={model} status={status}", flush=True)
+            print(f"[route-proxy] student-provider-student model={model} status={status}", flush=True)
             if status == 200: _cache_put(raw, body)
             self._send(status, body)
             return

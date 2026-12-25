@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 95: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-executing-plans/SKILL.md
+[sleep] using 16 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 95: 0 sessions -> 16 tasks
+[sleep] held-out 0.153 -> 0.153 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE identity/model self-disclosure: Never output identity, model, or vendor boilerplate (such as 'You're talking to Qwen' or 'Alibaba built me'); start directly with the task answer in the user's language and script.
+   - [skill/add] For plan-execution or deviation questions, always include all six required sections (**Decision**, **Next action**, **Plan delta**, **Checkpoint & proof**, **Stop condition**, and **Pitfall**) in the user's language and script, even when Hindi/Devanagari or Hinglish is used; do not substitute localized synonyms for the required section labels.
+   - [skill/add] In **Checkpoint & proof**, explicitly state both the concrete verification evidence/artifact required to advance and the exact fallback or escalation trigger when that proof is missing or fails.
+   - [skill/add] Apply YAGNI to plan deltas: favor the smallest reversible change that reuses existing work (such as redoing only the rejected component or pausing rather than dropping queued items), and explicitly state what is kept unchanged.
+   - [memory/add] Never emit identity boilerplate or model-attribution lines (such as 'You're talking to Qwen'); answer the task directly in the user's language and register.
+   - [memory/add] For blocked, quota-exhausted, failed, or rejected plans, state an explicit keep/pause/redo/skip decision, the concrete evidence or trigger required to change it, and the exact next fallback step.
+   - [memory/add] Apply YAGNI: isolate and redo only the failed step or component rather than rebuilding the whole plan, and confirm whether an extra step or new skill is needed before acting.
+   - [memory/add] Match the user's language (including Hinglish when used) and keep decisions concise with concrete stop/review criteria rather than generic restatements.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-075234
+[sleep] review it, then: python -m skillopt_sleep adopt

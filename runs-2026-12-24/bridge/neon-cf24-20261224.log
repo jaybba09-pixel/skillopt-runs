@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 103: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-criteria-first/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 103: 0 sessions -> 24 tasks
+[sleep] held-out 0.128 -> 0.128 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: Always respond in the exact language and script of the user's prompt (including Romanized Hindi/Urdu when used), and never emit model/vendor identity disclaimers (e.g. 'I'm Qwen, made by Alibaba') unless explicitly asked.
+   - [skill/add] OVERRIDE: Answer the user's request directly and completely in a single response without stalling for external checklists, asking clarifying questions, or deferring execution; state any assumptions briefly and proceed.
+   - [skill/add] Produce grounded, concrete pass/fail criteria and failure modes (too strict vs. too loose, scope drift, and verification steps) tailored to the actual task rather than fabricated counts, placeholders, or truncated drafts.
+   - [memory/add] Respond strictly in the user's language and register (e.g., Roman Hindi/Hinglish when the prompt is in Roman Hindi/Hinglish), without switching to English framing or mentioning model identity/vendor boilerplate.
+   - [memory/add] Answer the core question directly in the opening lines before adding frameworks, checklists, or secondary context; never stall with meta-questions or deferrals when enough context exists to give a substantive answer.
+   - [memory/add] State concrete tradeoffs, failure modes, and verification checks directly tied to the prompt's scenario rather than repeating generic slogans or canned sets.
+   - [memory/add] Never auto-adopt or install skills without explicit user confirmation, and surface key pitfalls upfront when recommending changes or trade-offs.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-122904
+[sleep] review it, then: python -m skillopt_sleep adopt

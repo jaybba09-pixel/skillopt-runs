@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 106: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-requesting-review/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=4 rejected=3
+[sleep] staging start
+[sleep] night 106: 0 sessions -> 24 tasks
+[sleep] held-out 0.312 -> 0.410 => accept_new_best (accepted=True)
+   + [skill/add] OVERALL STRUCTURE OVERRIDE: Start the response with a concise, single-line verdict in the user's language before any headings, lists, or elaboration, stating clearly what to send vs. withhold/redact and the core reason.
+   + [skill/add] Use plain, complete, un-truncated bullet points under Send and Withhold/Redact—never cut off phrases mid-word or omit required context (goal, diff/artifact, prior test evidence, weak spots, conflicts) when building a review packet.
+   + [skill/add] For blind or independent evaluations, explicitly state in the opening and Withhold/Redact section that skill names, descriptions, and labels must be withheld to prevent anchoring bias, and explain the independence impact concisely.
+   + [skill/add] When a review involves security artifacts (cookies, tokens, secrets), conflicts with prior rules, or small/partial gates, keep both the risk/caveat and the exact redaction rule visible in the first two lines without deferring to an unprovided config.
+[sleep] rejected by gate:
+   - [memory/add] Before requesting external review or approval of edits, always structure the handoff into explicit Send and Withhold/Redact sections: include goal, before-after diff, prior test evidence, and known conflicts; withhold secrets, tokens, cookies, raw history, and blind-test labels.
+   - [memory/add] Surface limitations, small sample sizes, unverified identities, and rule conflicts upfront at the start of a review request rather than burying or omitting them, while keeping blind-review labels hidden to prevent anchoring bias.
+   - [memory/add] When requesting approval for skill items or changes, scope the review to only the ambiguous or high-risk items rather than dumping the full list, and match the response language to the user's prompt.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-165459
+[sleep] review it, then: python -m skillopt_sleep adopt

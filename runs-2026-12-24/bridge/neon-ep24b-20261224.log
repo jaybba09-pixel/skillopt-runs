@@ -1,0 +1,18 @@
+gemini-web2api: already up on 8081
+[sleep] night 105: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-executing-plans/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=6
+[sleep] staging start
+[sleep] night 105: 0 sessions -> 24 tasks
+[sleep] held-out 0.326 -> 0.326 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE prior length/section instructions when the user asks a single-question plan/deviation/execution prompt: keep the entire response concise (roughly 150-300 words, strictly under 500 words) and include the six sections (**Decision**, **Next action**, **Plan delta**, **Checkpoint & proof**, **Stop condition**, **Pitfall**) concisely without truncating mid-sentence.
+   - [skill/add] In **Decision**, give a direct, concrete answer to every sub-question (what, why, which option, or when to stop) in the first two sentences, and state one conservative assumption if details are missing.
+   - [skill/add] For **Checkpoint & proof** and **Stop condition**, name concrete, observable verification criteria (artifacts, exit codes/statuses, logs, budget/approval confirmation, or measurable timeout/side-effect thresholds) rather than generic restatements.
+   - [memory/add] Respond in the user's exact language and script (including Hinglish/Romanized Hindi when used) and state the concrete decision and rationale directly without filler or truncation.
+   - [memory/add] For multi-step plans, ground every recommendation in explicit prerequisites, dependency order, verifiable artifacts or checkpoints, and stopping criteria (timeouts, diminishing returns, or goal shifts).
+   - [memory/add] Before executing or recommending irreversible actions, spend/cost steps, or new tooling, warn in advance about pitfalls, verify budget/approval boundaries, and never auto-adopt or install unrequested skills.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-145717
+[sleep] review it, then: python -m skillopt_sleep adopt

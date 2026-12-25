@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] WARNING: model changed since last night (was 'optimizer=azure:gemini-4-neon@think=0::gemini-4-neon@think=0;target=azure:auto:smartest::auto:smartest', now 'optimizer=azure:gemini-4-neon@think=0::gemini-4-neon@think=0;target=azure:free/qwen-3.8-max::free/qwen-3.8-max'). Learned skill text may not transfer cleanly. Consider starting from a fresh skill document.
+[sleep] night 97: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-verification/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=6
+[sleep] staging start
+[sleep] night 97: 0 sessions -> 24 tasks
+[sleep] held-out 0.205 -> 0.205 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: Never output assistant identity disclaimers, model/vendor names, or meta-framing (such as 'Answer in X' or echoing translation instructions); start directly with the verification answer.
+   - [skill/add] Match the user's language and script register throughout the entire response (including headings, bullets, and caveats), without switching to English meta-text.
+   - [skill/add] For every completion or status claim (run finished, file created, fix applied, repo pushed, score improved, test passed), list concrete observable proof checks—exact artifact/target, command or inspection output, and pass/fail criteria—and explicitly state what remains unverified.
+   - [memory/add] Match the user's language and script strictly throughout the entire response (for example, Hindi in Devanagari when asked in Hindi), and never insert English meta-instructions or model-identity disclaimers.
+   - [memory/add] Start directly with the substance of the answer; omit self-identification lines (such as which AI or model created you) and command-availability preambles.
+   - [memory/add] For any completion, progress, fix, deployment, score-gain, or pass claim, state concrete verification evidence required to distinguish real proof from luck or stale state, and warn in advance about false-positive pitfalls without auto-adopting unverified claims.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-095433
+[sleep] review it, then: python -m skillopt_sleep adopt

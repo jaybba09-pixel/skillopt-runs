@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 99: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 99: 0 sessions -> 24 tasks
+[sleep] held-out 0.267 -> 0.267 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] State a single, unambiguous completion verdict upfront (complete, partial/in-progress, blocked, or failed) before presenting tradeoffs or next steps; never call work complete when tests, verification, syncs, or remaining parts are unfinished.
+   - [skill/add] Record known failures, rejections, blockers, and expiration pitfalls candidly in the closing report—naming exact artifacts or docs where they belong—without hedging or reframing a gate failure as success.
+   - [skill/add] Match the user's language and register in the final report (including Hinglish when used), keeping the closing summary concise and grounded in verified facts.
+   - [skill/add] Honor finishing guardrails on every closeout: never auto-adopt changes, require confirmation before installing skills, and surface operational pitfalls before executing the chosen option.
+   - [memory/add] State the single primary verdict or handoff location in the first line before listing alternatives or tradeoffs, and explicitly separate constraints (such as budget or availability) from objective completion.
+   - [memory/add] Mark any task with pending verification, missing tests, stale replicas, blocked retries, or zero adoption as incomplete or blocked rather than done, and list the exact remaining items and attempt counts.
+   - [memory/add] Before closing out work, surface known pitfalls (such as expiring credentials, drift, or regressions) in advance and record them in a tracked handoff note rather than leaving them implicit.
+   - [memory/add] Never auto-adopt changes or install skills without explicit user confirmation first, and report adopted vs. unapplied states separately.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-101750
+[sleep] review it, then: python -m skillopt_sleep adopt

@@ -1,0 +1,11 @@
+=== ep24 start 2026-12-24 14:57:01 UTC ===
+=== executing-plans-24-fresh start 2026-12-24 14:57:01 UTC ===
+kimi cache lines: 32
+{"status":"ok","timestamp":"2026-12-24T14:57:06.938Z"}
+started pid=2103 on http://localhost:3001
+probe neon_echo=3 helium_echo=0
+proxy log lines before: 10801
+freellm requests max id before: 4737
+executing-plans-24-fresh rc=0 duration_s=859 end 2026-12-24 15:11:34 UTC
+kimi cache restored lines: 32
+DONE 2026-12-24 15:11:34 UTC

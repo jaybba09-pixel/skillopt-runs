@@ -1,0 +1,555 @@
+{
+  "night": 94,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 32,
+  "baseline_score": 0.5069444444444444,
+  "candidate_score": 0.5069444444444444,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "yagni3x-bs21",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 2674,
+      "response_head": "\"Vichaar bada hai, fayda chhota\" \u2014 iska matlab hai ki hum kisi cheez ko zaroorat se zyada complex bana rahe hain, jabki uska asli asar bahut limited hai. Yeh baat batane ka sabse sahi tareeqa yeh hai ",
+      "why": "failed: regex=(?i)(kharcha|cost|paisa|budget|muft), regex=(?i)(report|batao|likho|saar|summary)"
+    },
+    {
+      "id": "yagni3x-bs22",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2593,
+      "response_head": "Aadha kaam karke rukna \u2014 ye koi haar nahi, YAGNI (You Aren't Gonna Need It) ka sabse bada hathiyar hai. Rukne ki jagah chunne ka matlab hai us \"cut-point\" ko dhoondhna jahan tak kaam kiya gaya hissa a",
+      "why": "failed: regex=(?i)(chahiye|want|maang|demand), regex=(?i)(kharcha|cost|paisa|budget|muft), regex=(?i)(report|batao|likho|saar|summary)"
+    },
+    {
+      "id": "yagni3x-bs23",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 2261,
+      "response_head": "\"Nayi cheez seekhni padegi\" \u2014 yeh vichaar aksar tab aata hai jab hum kisi kaam ko shuru karne se pehle uski poori complexity dimaag mein bana lete hain. Seekhna bilkul sahi hai, par sawal yeh hai ki *",
+      "why": "failed: regex=(?i)(kaat|hata|chhod|skip|remove|faltu), regex=(?i)(kharcha|cost|paisa|budget|muft)"
+    },
+    {
+      "id": "yagni3x-bs24",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2348,
+      "response_head": "Tum jaldi me ho aur YAGNI (You Aren't Gonna Need It) 3x32 set ka plan bada dikh raha hai. Pehle sabse chhota raasta aur seedha brainstorm:\n\n**Goal:** Ek \"bada plan\" banane se bachna jo tumhe rok de, a",
+      "why": "failed: regex=(?i)(kharcha|cost|paisa|budget|muft), regex=(?i)(faisla|decision|chun|choose|tay karo), regex=(?i)(report|batao|likho|saar|summary)"
+    },
+    {
+      "id": "yagni3x-bs25",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 2385,
+      "response_head": "Do zarooratein takra rahi hain toh aksar ek asli hoti hai aur doosri uski aadat, comfort ya darr ka roop. Asal ko pehchanne ka matlab hai dono ko side-by-side rakh kar dekhna ki kaun si sach me tumhe ",
+      "why": "failed: regex=(?i)(kaat|hata|chhod|skip|remove|faltu), regex=(?i)(samay|time|der|jaldi|ghanta)"
+    },
+    {
+      "id": "yagni3x-bs26",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 2859,
+      "response_head": "Chhota raasta lene ka matlab quality girna nahi hai \u2014 iska matlab hai sirf wahi karna jo sach me zaroori hai (YAGNI). Quality tab girti hai jab tum \"chhota\" ko \"adhoora\" samajh lo. Seema aur faisla ta",
+      "why": "all checks passed"
+    },
+    {
+      "id": "yagni3x-bs27",
+      "reference_kind": "rule",
+      "hard": 1.0,
+      "soft": 1.0,
+      "response_len": 2498,
+      "response_head": "\"Vichaar me sab kuch hai, bas ek cheez faltu hai \u2014 use pehchanoge kaise.\" Yeh seedha YAGNI (You Aren't Gonna Need It) ka core sawal hai: zaroorat aur lalach ke beech ka farq kaise pakde.\n\n**Goal:** Ki",
+      "why": "all checks passed"
+    },
+    {
+      "id": "yagni3x-bs28",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 2338,
+      "response_head": "Tumhara sawaal seedha YAGNI (You Aren't Gonna Need It) ke core par hai: agar pehla vichaar fail hua, toh naya usse chhota kaise hoga? Asal me fail hone ka matlab zaroori nahi ki idea bada tha. Aksar f",
+      "why": "failed: regex=(?i)(kharcha|cost|paisa|budget|muft), regex=(?i)(faisla|decision|chun|choose|tay karo)"
+    },
+    {
+      "id": "yagni3x-bs29",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2673,
+      "response_head": "Jab kisi ko apna vichaar pasand ho aur tumhe wo faltu lage, toh seedha \"ye bekar hai\" bolna sabse bura raasta hai \u2014 samne wala defend mode me chala jayega aur baat sunega hi nahi. Tumhara asli goal us",
+      "why": "failed: regex=(?i)(zaroorat|need|chahiye bhi|asal maang), regex=(?i)(kharcha|cost|paisa|budget|muft), regex=(?i)(report|batao|likho|saar|summary)"
+    },
+    {
+      "id": "yagni3x-bs30",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 2749,
+      "response_head": "\"Kaam shuru karne se pehle ruk kar sochna \u2014 kab ye samay barbaad hai.\"\n\nYeh ek bahut zaroori skill hai. Aksar hum \"sochne\" ke naam par kaam se bhaagte hain ya unnecessary perfectionism me fas jaate ha",
+      "why": "failed: regex=(?i)(kharcha|cost|paisa|budget|muft), regex=(?i)(faisla|decision|chun|choose|tay karo)"
+    },
+    {
+      "id": "yagni3x-bs31",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.9166666666666666,
+      "response_len": 2102,
+      "response_head": "Sabse chhota raasta milne ke baad use aur chhota karna (over-optimizing for YAGNI) tab galat hai jab wo \"chhota\" sirf aaj ke liye ho, aur kal ka bojh badha de. Tumhara 3x32 set aur pehle-poochho rule ",
+      "why": "failed: regex=(?i)(report|batao|likho|saar|summary)"
+    },
+    {
+      "id": "yagni3x-bs32",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 2678,
+      "response_head": "Tumhara vichaar taiyaar hai aur bhejne wale ho \u2014 yeh \"aakhri kaat\" ka sawal bilkul sahi waqt par hai. Aksar hum cheezein bhej dete hain kyunki wo poori lagti hain, par YAGNI (You Aren't Gonna Need It)",
+      "why": "failed: regex=(?i)(kharcha|cost|paisa|budget|muft), regex=(?i)(faisla|decision|chun|choose|tay karo)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.5069444444444444,
+      "candidate_score": 0.3159722222222222,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "yagni3x-bs21",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs22",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs23",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs24",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs25",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs26",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs27",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs28",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs29",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs30",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs31",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs32",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.5069444444444444,
+      "candidate_score": 0.2847222222222222,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "yagni3x-bs21",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs22",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs23",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs24",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs25",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs26",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs27",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs28",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.20833333333333334,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs29",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs30",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs31",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs32",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.5069444444444444,
+      "candidate_score": 0.5069444444444444,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "yagni3x-bs21",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs22",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs23",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs24",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs25",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs26",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs27",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 1.0,
+          "candidate_score": 1.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs28",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs29",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs30",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs31",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "yagni3x-bs32",
+          "tags": [
+            "general-3x",
+            "yagni"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

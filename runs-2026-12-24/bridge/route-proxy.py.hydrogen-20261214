@@ -91,7 +91,7 @@ def _nvidia_keys():
 NVIDIA_KEYS = _nvidia_keys()
 OPENROUTER_KEYS = [k.strip() for k in os.environ.get("ROUTE_PROXY_OPENROUTER_KEYS", "").split(",") if k.strip()]
 HYDROGEN_GOOGLE_KEY = os.environ.get("ROUTE_PROXY_HYDROGEN_GOOGLE_KEY", "")
-HYDROGEN_APINEX_KEY = os.environ.get("ROUTE_PROXY_HYDROGEN_APINEX_KEY", "")
+HYDROGEN_student-provider_KEY = os.environ.get("ROUTE_PROXY_HYDROGEN_student-provider_KEY", "")
 HYDROGEN_UNOROUTER_KEY = os.environ.get("ROUTE_PROXY_HYDROGEN_UNOROUTER_KEY", "")
 HYDROGEN_TOKENHARBOR_KEY = os.environ.get("ROUTE_PROXY_HYDROGEN_TOKENHARBOR_KEY", "")
 GEMINI_NATIVE_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent"
@@ -211,7 +211,7 @@ class Handler(BaseHTTPRequestHandler):
             model = ""
         if model in ("google/gemini-4-hydrogen", "gemini-4-hydrogen"):
             # Optimizer: Gemini 4 Hydrogen, 5-provider failover, user order 2026-12-14.
-            # Order: Google native (free) -> OpenRouter (paid) -> Apinex -> UnoRouter -> TokenHarbor.
+            # Order: Google native (free) -> OpenRouter (paid) -> student-provider -> UnoRouter -> TokenHarbor.
             # Any non-200 moves to the next provider; only a 200 is cached/sent as success.
             status, body = 502, b'{"error":"no hydrogen provider succeeded"}'
             if HYDROGEN_GOOGLE_KEY:
@@ -229,11 +229,11 @@ class Handler(BaseHTTPRequestHandler):
                     _log_usage("hydrogen-openrouter", idx, model, status, (time.time() - t0) * 1000, body)
                     print(f"[route-proxy] hydrogen-openrouter model={model} key={idx} status={status}", flush=True)
                     if status == 200: break
-            if status != 200 and HYDROGEN_APINEX_KEY:
+            if status != 200 and HYDROGEN_student-provider_KEY:
                 t0 = time.time()
-                status, body = _call_with_model("https://api.apinex.bond/v1/chat/completions", HYDROGEN_APINEX_KEY, raw, "free/gemini-4-hydrogen")
-                _log_usage("hydrogen-apinex", 0, model, status, (time.time() - t0) * 1000, body)
-                print(f"[route-proxy] hydrogen-apinex model={model} status={status}", flush=True)
+                status, body = _call_with_model("https://api.student-provider.bond/v1/chat/completions", HYDROGEN_student-provider_KEY, raw, "free/gemini-4-hydrogen")
+                _log_usage("hydrogen-student-provider", 0, model, status, (time.time() - t0) * 1000, body)
+                print(f"[route-proxy] hydrogen-student-provider model={model} status={status}", flush=True)
             if status != 200 and HYDROGEN_UNOROUTER_KEY:
                 t0 = time.time()
                 status, body = _call_with_model("https://api.unorouter.com/v1/chat/completions", HYDROGEN_UNOROUTER_KEY, raw, "gemini-4-hydrogen")

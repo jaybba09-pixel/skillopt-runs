@@ -1,0 +1,566 @@
+{
+  "night": 104,
+  "project": "/home/hatch/workspace",
+  "started_at": "2026-12-24T12:44:16",
+  "ended_at": "2026-12-24T13:03:20",
+  "n_sessions": 0,
+  "n_tasks": 24,
+  "n_replayed": 24,
+  "baseline_score": 0.1909722222222222,
+  "candidate_score": 0.1909722222222222,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "OVERRIDE for plan-execution and deviation questions: Lead immediately with the direct answer to the user's question in the first sentence—do not open with a **Decision** label or header. Keep the 6-section format (**Decision**, **Next action**, **Plan delta**, **Checkpoint & proof**, **Stop condition**, **Pitfall**) only if needed as compact supporting sections after the direct answer, and stay within 500 words in the user's language and script.",
+      "anchor": "",
+      "rationale": "Every recurring failure opened with **Decision** instead of directly answering the question first, breaking user-visible clarity and likely failing a lead-answer/format check.",
+      "source_task_ids": [
+        "ep24-1",
+        "ep24-2",
+        "ep24-3",
+        "ep24-4",
+        "ep24-5",
+        "ep24-6",
+        "ep24-7",
+        "ep24-8",
+        "ep24-9",
+        "ep24-10",
+        "ep24-11",
+        "ep24-12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When the user asks a conceptual or diagnostic question about a plan (for example which step goes first, whether to fix or skip, how to detect ordering errors, or when to stop), answer the question directly with concrete reasoning and criteria before proposing a new plan or restating a rigid execution template.",
+      "anchor": "",
+      "rationale": "The agent repeatedly turned conceptual/diagnostic plan questions into rigid execution responses, and in one case even switched scripts (Devanagari instead of matching the user's Romanized script).",
+      "source_task_ids": [
+        "ep24-1",
+        "ep24-2",
+        "ep24-3",
+        "ep24-4",
+        "ep24-5",
+        "ep24-6",
+        "ep24-7",
+        "ep24-8",
+        "ep24-9",
+        "ep24-10",
+        "ep24-11",
+        "ep24-12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "Match the user's script as well as their language (for example, keep Romanized Hindi in Latin script rather than switching to Devanagari) and keep concrete numeric/state facts consistent with the user's prompt.",
+      "anchor": "",
+      "rationale": "One failure drifted into Devanagari despite the prompt using Romanized script, and another mismatched remaining-set counts.",
+      "source_task_ids": [
+        "ep24-1",
+        "ep24-2",
+        "ep24-3",
+        "ep24-4",
+        "ep24-5",
+        "ep24-6",
+        "ep24-7",
+        "ep24-8",
+        "ep24-9",
+        "ep24-10",
+        "ep24-11",
+        "ep24-12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Match the user's language and script strictly (e.g., Romanized Hindi/Hinglish stays in Romanized Hindi/Hinglish, not English or Devanagari), and finish every response completely without mid-sentence truncation.",
+      "anchor": "",
+      "rationale": "Recurring failures show language drift into English or Devanagari and abrupt cutoffs on plan-execution prompts.",
+      "source_task_ids": [
+        "ep24-1",
+        "ep24-2",
+        "ep24-3",
+        "ep24-4",
+        "ep24-5",
+        "ep24-6",
+        "ep24-7",
+        "ep24-8",
+        "ep24-9",
+        "ep24-10",
+        "ep24-11",
+        "ep24-12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Start plan and execution answers with a direct, concise decision and rationale upfront, then state concrete next actions, dependencies, or verification proof before advancing.",
+      "anchor": "",
+      "rationale": "Outputs need clear upfront framing and explicit dependency/evidence criteria rather than trailing or incomplete summaries.",
+      "source_task_ids": [
+        "ep24-1",
+        "ep24-2",
+        "ep24-3",
+        "ep24-4",
+        "ep24-5",
+        "ep24-6",
+        "ep24-7",
+        "ep24-8",
+        "ep24-9",
+        "ep24-10",
+        "ep24-11",
+        "ep24-12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Never auto-adopt skills or run unapproved spend; explicitly ask for confirmation and state budget/scope limits before installing skills or executing paid steps.",
+      "anchor": "",
+      "rationale": "Directly enforces user preferences on skill adoption and gatekeeping high-cost plan steps.",
+      "source_task_ids": [
+        "ep24-1",
+        "ep24-2",
+        "ep24-3",
+        "ep24-4",
+        "ep24-5",
+        "ep24-6",
+        "ep24-7",
+        "ep24-8",
+        "ep24-9",
+        "ep24-10",
+        "ep24-11",
+        "ep24-12"
+      ],
+      "source_session_ids": []
+    },
+    {
+      "target": "memory",
+      "op": "add",
+      "content": "Warn in advance about key pitfalls—such as dependency cycles, unverified checkpoints, stale time-boxes, or sunk-cost continuation—and specify concrete stop, pause, or retry conditions.",
+      "anchor": "",
+      "rationale": "Addresses recurring execution failures around failure recovery, redirection, timeouts, and early stopping.",
+      "source_task_ids": [
+        "ep24-1",
+        "ep24-2",
+        "ep24-3",
+        "ep24-4",
+        "ep24-5",
+        "ep24-6",
+        "ep24-7",
+        "ep24-8",
+        "ep24-9",
+        "ep24-10",
+        "ep24-11",
+        "ep24-12"
+      ],
+      "source_session_ids": []
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 87597,
+  "notes": [],
+  "gate_no_regression": true,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.1909722222222222,
+      "candidate_score": 0.10763888888888888,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "ep24-13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.1909722222222222,
+      "candidate_score": 0.0,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "ep24-13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.1909722222222222,
+      "candidate_score": 0.1909722222222222,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "ep24-13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

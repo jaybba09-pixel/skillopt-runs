@@ -1,0 +1,12 @@
+=== fw24 queue wait start 2026-12-24 09:55:28 UTC ===
+=== fw24 queue wait start 2026-12-24 09:55:41 UTC ===
+prior queues DONE, starting fw24 2026-12-24 10:17:43 UTC
+=== finishing-work-24 start 2026-12-24 10:17:43 UTC ===
+kimi cache lines: 32
+already running pid=2142
+probe neon_echo=3 helium_echo=0
+proxy log lines before: 9980
+freellm requests max id before: 4737
+finishing-work-24 rc=0 duration_s=657 end 2026-12-24 10:28:45 UTC
+kimi cache restored lines: 32
+DONE 2026-12-24 10:28:45 UTC

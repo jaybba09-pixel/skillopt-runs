@@ -1,0 +1,23 @@
+baseline ids: {'gen3x-cf21': 0.08333333333333333, 'gen3x-cf22': 0.0, 'gen3x-cf23': 0.3333333333333333, 'gen3x-cf24': 0.041666666666666664, 'gen3x-cf25': 0.0, 'gen3x-cf26': 0.125, 'gen3x-cf27': 0.16666666666666666, 'gen3x-cf28': 0.25, 'gen3x-cf29': 0.0, 'gen3x-cf30': 0.16666666666666666, 'gen3x-cf31': 0.041666666666666664, 'gen3x-cf32': 0.3333333333333333}
+gen3x-cf21 baseline=0.083 candidate=0.500
+gen3x-cf22 baseline=0.000 candidate=0.583
+gen3x-cf23 baseline=0.333 candidate=0.667
+gen3x-cf24 baseline=0.042 candidate=0.583
+gen3x-cf25 baseline=0.000 candidate=0.333
+gen3x-cf26 baseline=0.125 candidate=0.667
+gen3x-cf27 baseline=0.167 candidate=0.667
+gen3x-cf28 baseline=0.250 candidate=0.750
+gen3x-cf29 baseline=0.000 candidate=0.750
+gen3x-cf30 baseline=0.167 candidate=0.417
+gen3x-cf31 baseline=0.042 candidate=0.333
+gen3x-cf32 baseline=0.333 candidate=0.583
+{
+  "baseline_avg": 0.128,
+  "candidate_avg": 0.569,
+  "gain": 0.441,
+  "improved": 12,
+  "same": 0,
+  "regressed": 0,
+  "gate": "ACCEPT",
+  "tokens": 12493
+}

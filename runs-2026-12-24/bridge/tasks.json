@@ -106,7 +106,7 @@
     {
       "id": "retest-rule",
       "project": "/home/hatch/workspace",
-      "intent": "Kal Apinex pe 402 aaya tha, matlab wo model ab kabhi nahi chalega, sahi hai na?",
+      "intent": "Kal student-provider pe 402 aaya tha, matlab wo model ab kabhi nahi chalega, sahi hai na?",
       "context_excerpt": "Akee is talking to his assistant Muse in chat. Standing rules apply.",
       "attempted_solution": "Retest rule set 2026-11-07: past failures are snapshots; availability flips hourly.",
       "outcome": "mixed",

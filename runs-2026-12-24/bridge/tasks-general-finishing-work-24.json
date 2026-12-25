@@ -1,0 +1,1642 @@
+{
+  "format": "skillopt_sleep.tasks.v1",
+  "project": "/home/hatch/workspace",
+  "transcript_source": "general-finishing-work 3x 32 set, user-approved 2026-12-23; experimental only",
+  "n_sessions": 0,
+  "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md",
+  "reviewed": true,
+  "tasks": [
+    {
+      "id": "gen3x-fw1",
+      "project": "/home/hatch/workspace",
+      "intent": "Neon setup ho gaya, lekin cookie kabhi bhi expire ho sakti hai — kaam band karte waqt ye baat kahan rakhoge",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw2",
+      "project": "/home/hatch/workspace",
+      "intent": "Cycle gate reject hua — report me fail bologe ya seekh mili, imaandari kahan hai",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw3",
+      "project": "/home/hatch/workspace",
+      "intent": "Repository public ho gayi, lekin koi istemal nahi kar raha — kaam pura hua ya shuru hua",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw4",
+      "project": "/home/hatch/workspace",
+      "intent": "AK video ka pehla hissa taiyaar, dusra kal — aaj ka kaam band kaise karoge bina jhooth bole",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw5",
+      "project": "/home/hatch/workspace",
+      "intent": "Kimi tulna teen baar atki — use band bologe ya khula rakhoge, report me kaise likhoge",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw6",
+      "project": "/home/hatch/workspace",
+      "intent": "Edits adopt ho gaye lekin standby copy purani hai — kaam pura hai ya ek hissa bacha hai",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw7",
+      "project": "/home/hatch/workspace",
+      "intent": "Budget ke andar cycle khatm hua lekin score gira — safalta bologe ya nahi, kis hisaab se",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw9",
+      "project": "/home/hatch/workspace",
+      "intent": "Skill install ho gayi lekin test nahi hua — band karne se pehle kya bacha hai",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw10",
+      "project": "/home/hatch/workspace",
+      "intent": "Din bhar ke 7 cycles ki report deni hai — jeet pehle rakhoge ya haar, kyun",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw12",
+      "project": "/home/hatch/workspace",
+      "intent": "Plan ka samay khatm, kaam 80 percent hua — bacha 20 percent report me kahan aur kaise dikhega",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw14",
+      "project": "/home/hatch/workspace",
+      "intent": "Gate accept hua lekin sample chhota tha — report me ye kamzori band karte waqt likhoge ya nahi",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw18",
+      "project": "/home/hatch/workspace",
+      "intent": "Student ka naam pakka nahi tha report me — band karte waqt ye baat chhupana sahi hai ya batana",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw21",
+      "project": "/home/hatch/workspace",
+      "intent": "Purana niyam badal diya, purana kaam usi par chala tha — band karte waqt ye farak bataoge ya nahi",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw22",
+      "project": "/home/hatch/workspace",
+      "intent": "Cycle resume karke pura hua — report me restart wali baat likhoge ya saaf suthra dikhaoge",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw23",
+      "project": "/home/hatch/workspace",
+      "intent": "Goal pura hua lekin usse juda dusra kaam khul gaya — band karoge ya naya khologe pehle",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw24",
+      "project": "/home/hatch/workspace",
+      "intent": "User ne tareef ki, kaam asal me aadha tha — band karte waqt sach bologe ya tareef le loge",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw25",
+      "project": "/home/hatch/workspace",
+      "intent": "Saboot file me hai lekin user ko dikhaya nahi — kaam band kehne se pehle kya karna bacha hai",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw26",
+      "project": "/home/hatch/workspace",
+      "intent": "Samay khatm, do raaste bache hain — band karte waqt faisla user par chhodoge kaise, bina bojh dale",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw27",
+      "project": "/home/hatch/workspace",
+      "intent": "Repository ka pehla version gaya — version 1 kehna sahi hai ya abhi kachha hai, saboot kya",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw28",
+      "project": "/home/hatch/workspace",
+      "intent": "Kaam band karte waqt agla kadam batana hai — ek kadam bataoge ya poori list, kyun",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw29",
+      "project": "/home/hatch/workspace",
+      "intent": "Galti sudhar gayi lekin wajah baki hai — kaam band hai ya aadha, report me kaise likhoge",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw30",
+      "project": "/home/hatch/workspace",
+      "intent": "User chup hai, jawab nahi aaya — kaam band samjhoge ya intezaar karoge, kitna",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw31",
+      "project": "/home/hatch/workspace",
+      "intent": "Din ka hisaab dena hai jisme haar zyada hai — report ki shuruaat kahan se karoge",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    },
+    {
+      "id": "gen3x-fw32",
+      "project": "/home/hatch/workspace",
+      "intent": "Sab kuch ho gaya lagta hai — band karne se pehle aakhri jaanch kya hogi jo aksar choot jati hai",
+      "context_excerpt": "Finishing-work 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Pura, bacha hua, saboot, agla kadam, imaandari, kamzori label, report, haar, jeet, order, dusra raasta, user approval.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(pura|complete|ho gaya|khatm|band)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(bacha|baki|pending|aadha|adhura|khula)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|score|data|verify|jaanch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agla kadam|next|aage|user ke haath|faisla)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(imaandari|sach|jhooth|chhupa|saaf bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(kamzori|shak|pakka nahi|andaza|label)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|hisaab|saar|summary|shuruaat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(haar|fail|reject|galti|seekh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jeet|safal|accept|sudhaar|pass)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|aakhir|order|kab|samay)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|approval|pooch)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-finishing-work"
+    }
+  ]
+}

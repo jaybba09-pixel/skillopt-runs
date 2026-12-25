@@ -6,7 +6,7 @@ That repository ships the skills. **This one shows the work**: every question se
 
 ## How a cycle works
 
-1. **Questions** are written from real tasks, at high difficulty — traps, conflicting evidence, false-success signals. 32 per skill: 20 train, 12 held-out.
+1. **Questions** are written from real tasks, at high difficulty — traps, conflicting evidence, false-success signals. 24 per skill in current sets: 12 train, 12 held-out (earlier sets were 32: 20 train, 12 held-out).
 2. **The student** (a free model in Muse's strength band) answers with the current skill.
 3. **The teacher** (a stronger model) sees only the training questions and the student's failures, then proposes skill edits.
 4. **The gate** is deterministic code, not an AI judge. The held-out score must improve, and no held-out question may regress — one regression is forgiven only on a large overall gain, two never are.
@@ -17,13 +17,24 @@ That repository ships the skills. **This one shows the work**: every question se
 | Skill | Held-out before → after | Improved / same / regressed | Verdict |
 |---|---|---|---|
 | general-systematic-debugging | 0.285 → 0.375 | 5 / 1 / 0 | Adopted |
-| general-requesting-review | 0.250 → 0.323 | 8 / 4 / 0 | Adopted |
+| general-systematic-debugging (later run) | 0.472 → 0.302 candidate | 0 / 0 / 12 | Rejected — compact-answer edit removed the checks |
+| general-requesting-review | 0.250 → 0.323, then 0.312 → 0.410 | 8 / 4 / 0, then 11 / 1 / 0 | Adopted, then updated |
 | general-isolated-workspace | 0.344 → 0.406 | 9 / 3 / 0 | Adopted |
 | general-agent-reach | 0.052 → 0.153 | 7 / 4 / 1 | Adopted |
-| general-diagnosing | 0.260 → 0.410 | 10 / 0 / 2 | Rejected (2 regressions) |
-| general-using-superpowers | 0.201 → 0.264 | 9 / 0 / 3 | Rejected |
-| general-writing-skills | 0.306 → 0.267 | 4 / 2 / 6 | Rejected |
-| general-custom-connector-setup | 0.264 → 0.146 | 0 / 2 / 10 | Rejected |
+| general-receiving-feedback | 0.240 → 0.410, then 0.240 → 0.472 | 8 / 2 / 2, then 9 / 2 / 1 | Adopted (two fresh samples, average gain +0.201) |
+| general-dispatching-parallel | 0.215 → 0.274 selected edits | 7 / 0 / 5 | Adopted by maintainer decision after gate reject |
+| general-subagent-driven | 0.354 → 0.295 selected edits | 3 / 2 / 7 | Adopted by maintainer decision after gate reject |
+| general-criteria-first | 0.128 → 0.569 selected edits | 12 / 0 / 0 | Adopted, gate accept |
+| general-executing-plans | 0.326 → 0.646 selected edits | 12 / 0 / 0 | Adopted, gate accept |
+| general-diagnosing | 0.233 → 0.580 | 12 / 0 / 0 | Adopted, gate accept |
+| general-brainstorming | 0.385 → 0.469 | 7 / 5 / 0 | Adopted, gate accept |
+| general-verification | 0.205 → 0.149 candidate | 3 / 1 / 8 | Rejected |
+| general-finishing-work | 0.267 → 0.233 candidate | 8 / 0 / 4 | Rejected |
+| general-using-superpowers | 0.201 → 0.264 candidate | 9 / 0 / 3 | Rejected |
+| general-writing-skills | 0.306 → 0.267 candidate | 4 / 2 / 6 | Rejected |
+| general-custom-connector-setup | 0.264 → 0.146 candidate | 0 / 2 / 10 | Rejected |
+
+Eleven skills are adopted in the main repository. Selected-edit rows are ablation tests: only the named edits from a rejected full bundle were applied and measured on the same held-out questions. Full-bundle rejects, ablation results, and every cycle log are in `runs-2026-12-24/` — including the 2026-12-24 afternoon/evening cycles and the three night runs of 2026-12-25 (systematic-debugging reject, brainstorming accept, diagnosing accept).
 
 Full history, including every earlier cycle, is in the main repository's [evidence file](https://github.com/jaybba09-pixel/muse-optimized-skills/blob/main/evidence/RESULTS.md).
 

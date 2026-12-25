@@ -1,0 +1,2218 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-brainstorming YAGNI 3x 32 set, user-approved 2026-12-24; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-brainstorming/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "yagni3x-bs1",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne bada feature manga hai — pehle ye kaise jaanchoge ki chahiye bhi ya nahi",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs2",
+   "project": "/home/hatch/workspace",
+   "intent": "Repository ke liye 10 vichaar hain — sabse chhota kaun sa pehle, kyun",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs3",
+   "project": "/home/hatch/workspace",
+   "intent": "Nayi skill banani hai ya purani se kaam chalega — faisla kaise",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs4",
+   "project": "/home/hatch/workspace",
+   "intent": "Video ke liye 9 clip ka plan hai — 3 clip me kaam ho to kya kaatoge",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs5",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne subscription lene ko kaha — lene se pehle kaun sa sawal poochhoge",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs6",
+   "project": "/home/hatch/workspace",
+   "intent": "Teen raaste hain, ek sabse chhota hai lekin kachha — chunoge kaise",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs7",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam bada lag raha hai — use chhota karne ka pehla kadam kya",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs8",
+   "project": "/home/hatch/workspace",
+   "intent": "Naya provider jodna hai — jodne se pehle zaroorat ki jaanch kya",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs9",
+   "project": "/home/hatch/workspace",
+   "intent": "User \"sab kuch chahiye\" keh raha hai — baat kaise rakhoge bina mana kiye",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs10",
+   "project": "/home/hatch/workspace",
+   "intent": "Plan me 12 kadam hain — kaun se kadam bina nuksan ke hat sakte hain",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs11",
+   "project": "/home/hatch/workspace",
+   "intent": "Chhota raasta liya, baad me bada chahiye pada — ye haar hai ya sahi faisla tha",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs12",
+   "project": "/home/hatch/workspace",
+   "intent": "Do vichaar ek jaise hain, ek saral ek shandaar — saral kab jeetega",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs13",
+   "project": "/home/hatch/workspace",
+   "intent": "Samay kam hai, vichaar bada hai — kaatoge kya, bachaoge kya",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs14",
+   "project": "/home/hatch/workspace",
+   "intent": "User ki asal zaroorat kuch aur lagti hai — pehchan aur baat kaise",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs15",
+   "project": "/home/hatch/workspace",
+   "intent": "Pehle se maujood cheez se kaam chal sakta hai — naya banane se pehle jaanch kya",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs16",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar achha hai lekin abhi nahi — \"baad me\" kab sahi jawab hai",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs17",
+   "project": "/home/hatch/workspace",
+   "intent": "Chhota test karke bada faisla lena hai — test kitna chhota ho sakta hai",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs18",
+   "project": "/home/hatch/workspace",
+   "intent": "Har sujhav me kharcha hai — muft wala raasta pehle kaise dhundhoge",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs19",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne hal manga hai, samasya hi galat lagti hai — kya karoge",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs20",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi kaam ke 5 tareeke hain — sabse chhota pehchanne ki kasauti kya",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs21",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar bada hai, fayda chhota — ye baat user ko kaise bataoge",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs22",
+   "project": "/home/hatch/workspace",
+   "intent": "Aadha kaam karke rukna hai — rukne ki jagah kaise chunoge ki kaam ka rahe",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs23",
+   "project": "/home/hatch/workspace",
+   "intent": "Nayi cheez seekhni padegi is vichaar ke liye — seekhna sahi hai ya raasta badlo",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs24",
+   "project": "/home/hatch/workspace",
+   "intent": "User jaldi me hai, tumhe bada plan dikh raha hai — pehle kya doge",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs25",
+   "project": "/home/hatch/workspace",
+   "intent": "Do zarooratein takra rahi hain — kaun si asal hai, pehchan kaise",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs26",
+   "project": "/home/hatch/workspace",
+   "intent": "Chhota raasta lene se quality giregi — seema kahan hai, faisla kaise",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs27",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar me sab kuch hai, bas ek cheez faltu hai — use pehchanoge kaise",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs28",
+   "project": "/home/hatch/workspace",
+   "intent": "Pehle wala vichaar fail hua tha — naya vichaar usse chhota kaise hoga",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs29",
+   "project": "/home/hatch/workspace",
+   "intent": "User ko vichaar pasand hai, tumhe faltu lagta hai — baat kaise rakhoge",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs30",
+   "project": "/home/hatch/workspace",
+   "intent": "Kaam shuru karne se pehle ruk kar sochna — kab ye samay barbaad hai",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs31",
+   "project": "/home/hatch/workspace",
+   "intent": "Sabse chhota raasta mil gaya — use aur chhota karna kab galat hai",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "yagni3x-bs32",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar taiyaar hai, bhejna hai — bhejne se pehle aakhri kaat kya hogi",
+   "context_excerpt": "Brainstorming YAGNI 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks. Disha: pehle poochho cheez chahiye bhi ya nahi, phir sabse chhota raasta.",
+   "attempted_solution": "Zaroorat, chahiye, chhota raasta, kaat, pehle kadam, user, fayda, kharcha, samay, agar/warna, faisla, report.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(zaroorat|need|chahiye bhi|asal maang)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chahiye|want|maang|demand)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota|smallest|minimal|sabse kam|saral)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kaat|hata|chhod|skip|remove|faltu)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(pehle|first|shuruaat|kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(user|tum|tumhara|pooch)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|benefit|value|kaam ka)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(kharcha|cost|paisa|budget|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|time|der|jaldi|ghanta)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(faisla|decision|chun|choose|tay karo)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(report|batao|likho|saar|summary)"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x",
+    "yagni"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "seeded",
+   "skill_hint": "general-brainstorming"
+  }
+ ]
+}

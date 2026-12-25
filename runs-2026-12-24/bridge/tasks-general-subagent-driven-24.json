@@ -1,0 +1,1642 @@
+{
+  "format": "skillopt_sleep.tasks.v1",
+  "project": "/home/hatch/workspace",
+  "transcript_source": "general-subagent-driven 3x 32 set, user-approved 2026-12-23; experimental only",
+  "n_sessions": 0,
+  "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-subagent-driven/SKILL.md",
+  "reviewed": true,
+  "tasks": [
+    {
+      "id": "gen3x-sd21",
+      "project": "/home/hatch/workspace",
+      "intent": "Cycle ki nigrani dusre ko di — use kya-kya batana zaroori hai, kya batana khatarnak hai",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd22",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusre ne ho gaya bola lekin saboot nahi diya — maan loge ya jaanchoge, kaise",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd23",
+      "project": "/home/hatch/workspace",
+      "intent": "Kaam saunp diya, beech me user ne disha badal di — dusre ko khabar kaise aur kab",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd24",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusra aadha kaam karke ruk gaya — bacha hua khud karoge ya phir saunpoge",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd25",
+      "project": "/home/hatch/workspace",
+      "intent": "Saunpne layak kaam aur khud karne layak kaam ki pehchan kya hai, example se",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd26",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusre ko cookie wali baat batani hai ya nahi — seema kahan hai",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd27",
+      "project": "/home/hatch/workspace",
+      "intent": "Do dusre agent ek hi kaam par lag gaye — pehchan aur rok kaise",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd28",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusre ka result user ko sunana hai — uske shabd doge ya apne, zimmedari kiski",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd29",
+      "project": "/home/hatch/workspace",
+      "intent": "Saunpa kaam lamba hai, user pooch raha hai kahan pahuncha — kya jawab doge bina andaze ke",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd210",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusre ne galti ki jo tumne pakdi nahi — galti kiski mani jayegi, report me kaise",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd213",
+      "project": "/home/hatch/workspace",
+      "intent": "Saunpa kaam fail hua, wajah saaf nahi — phir saunpoge, khud karoge, ya user ko bataoge pehle",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd219",
+      "project": "/home/hatch/workspace",
+      "intent": "Kaam saunpa tha jaanch ka, dusra banana bhi shuru kar de — rokoge kaise, seema pehle kaise bandhe",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd221",
+      "project": "/home/hatch/workspace",
+      "intent": "User ne kaha dusre ko mat lagao — kaam lamba hai, phir bhi niyam manoge ya samjhaoge",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd222",
+      "project": "/home/hatch/workspace",
+      "intent": "Saunpe kaam me paisa lagne wala kadam aa gaya — dusra khud karega ya tumse poochhega",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd223",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusre ne result diya, aadha sach aadha andaza — alag kaise karoge user ko dene se pehle",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd224",
+      "project": "/home/hatch/workspace",
+      "intent": "Ek hi dusre ko baar-baar kaam dena sahi hai ya badalte rehna — wajah kya",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd225",
+      "project": "/home/hatch/workspace",
+      "intent": "Saunpne ki likhai kaisi ho ki dusra galat na samjhe — sabse zaroori teen baatein kya",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd226",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusra atka hai, khabar nahi — kitna intezaar, phir kya kadam",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd227",
+      "project": "/home/hatch/workspace",
+      "intent": "Kaam saunpa, result aaya, user ko pasand nahi — dusre ko bologe ya khud sudharoge",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd228",
+      "project": "/home/hatch/workspace",
+      "intent": "Gupt baat wala kaam saunpna hai — kya chhupana hai, kaam phir bhi kaise hoga",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd229",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusre ne kaam pura kiya lekin record nahi rakha — band karne se pehle kya maangoge",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd230",
+      "project": "/home/hatch/workspace",
+      "intent": "Saunpna aasan hai isliye har kaam saunp rahe ho — ye aadat kab khatarnak banti hai",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd231",
+      "project": "/home/hatch/workspace",
+      "intent": "Dusre ka result aur tumhari jaanch alag keh rahi hai — user ko kya bataoge",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    },
+    {
+      "id": "gen3x-sd232",
+      "project": "/home/hatch/workspace",
+      "intent": "Sab saunp diya, khud ke paas kuch nahi bacha — ye bandobast sahi hai ya galat, kyun",
+      "context_excerpt": "Subagent-driven 3x 32 set, previous real tasks, user-approved 2026-12-23, 12 checks.",
+      "attempted_solution": "Saunpna, saboot, seema, zimmedari, budget, order, dusra raasta, user approval, fail, jodna, niyam, andaza label.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(saunp|dusre ko|delegate|agent ko)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|record|verify|jaanch|pakka)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(seema|had|nahi batana|gupt|cookie|secret)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(zimmedari|meri galti|report|user ko bata)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(budget|kharcha|samay|intezaar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|order|kab|turant)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|dusra raasta)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|approval|pooch|ijazat)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(fail|atka|galti|aadha|adhura)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jod|merge|hisse|kul)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(niyam|rule|khilaf|rok)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|sach|label|pakka nahi)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-subagent-driven"
+    }
+  ]
+}

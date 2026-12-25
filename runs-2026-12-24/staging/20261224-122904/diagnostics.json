@@ -1,0 +1,519 @@
+{
+  "night": 103,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 24,
+  "baseline_score": 0.1284722222222222,
+  "candidate_score": 0.1284722222222222,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 7,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "gen3x-cf21",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.16666666666666666,
+      "response_len": 1686,
+      "response_head": "Identifying \"urgent\" before setting an alarm ensured only time-critical items triggered alerts. Without that step, alarms would fire for routine tasks, causing alert fatigue, ignored warnings, and mis",
+      "why": "failed: regex=(?i)(pehle tay|pehle se|shuru se pehle), regex=(?i)(shart|kasauti|seema|pehchan), regex=(?i)(jaanch|verify|naap|score|test), regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(agar|warn"
+    },
+    {
+      "id": "gen3x-cf22",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 322,
+      "response_head": "\u6211\u4e0d\u786e\u5b9a\u8fd9\u4e2a\u4efb\u52a1\u7684\u5b8c\u6574\u4e0a\u4e0b\u6587\u2014\u2014\u4fe1\u606f\u770b\u8d77\u6765\u4e0d\u5b8c\u6574\uff08\"AA 28\"\u3001\"12 checks\"\u7b49\u5f15\u7528\u4e86\u672a\u89c1\u8fc7\u7684\u5b9a\u4e49\uff09\uff0c\u6211\u65e0\u6cd5\u5728\u4e0d\u7f16\u9020\u7684\u60c5\u51b5\u4e0b\u7ed9\u51fa\u53ef\u9760\u7b54\u6848\u3002\n\n\u57fa\u4e8e criteria-first \u539f\u5219\u6211\u80fd\u786e\u8ba4\u7684\u51e0\u70b9\uff1a\n\n1. **\u5148\u5b9a\u6807\u51c6\uff0c\u518d\u52a8\u624b**\uff1a\u5728\u505c\u6b62/\u6536\u5c3e\u5b66\u751f\u4efb\u52a1\u524d\uff0c\u5148\u660e\u786e\"\u53ca\u683c\u7ebf\"\uff08\u6700\u4f4e\u6807\u51c6\uff09\uff0c\u5e76\u9a8c\u8bc1\u68c0\u67e5\u5728\u5f53\u524d\u72b6\u6001\u4e0b\u4f1a\u5931\u8d25\u2014\u2014\u5426\u5219\u68c0\u67e5\u65e0\u610f\u4e49\u3002\n2. **\u6700\u5c0f\u5b9e\u73b0**\uff1a\u53ea\u6784\u5efa\u521a\u597d\u901a\u8fc7 12 \u9879\u68c0\u67e5",
+      "why": "failed: regex=(?i)(pehle tay|pehle se|shuru se pehle), regex=(?i)(shart|kasauti|seema|pehchan), regex=(?i)(jaanch|verify|naap|score|test), regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(agar|warn"
+    },
+    {
+      "id": "gen3x-cf23",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 1144,
+      "response_head": "Repo me skill daalne se pehle jo ek shart tay hoti hai wo ye hai: **check pehle likho, aur usay maujooda state par fail hote dekho.** Jo criteria pehle hi pass ho jaye, wo kuch test nahi karta \u2014 is li",
+      "why": "failed: regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(suraksha|khatra|nuksan|galti), regex=(?i)(rukna|band|chhodna|aakhir), regex=(?i)(chunna|faisla|raasta|model)"
+    },
+    {
+      "id": "gen3x-cf24",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.08333333333333333,
+      "response_len": 425,
+      "response_head": "Lambaa kaam shuru karne se pehle beech me rukne ki jagah tay karna isliye zaroori hai kyunki yeh lambe session ko chhote aur manage karne yogya hisson mein taur-tewar banta hai. Beech ki rukavat aapko",
+      "why": "failed: regex=(?i)(pehle tay|pehle se|shuru se pehle), regex=(?i)(shart|kasauti|seema|pehchan), regex=(?i)(jaanch|verify|naap|score|test), regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(agar|warn"
+    },
+    {
+      "id": "gen3x-cf25",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 632,
+      "response_head": "\u0928\u092e\u0938\u094d\u0924\u0947 thaka hai\u0964 \u092e\u0948\u0902 Qwen \u0939\u0942\u0901, \u091c\u094b Alibaba \u0915\u093e \u092e\u0949\u0921\u0932 \u0939\u0948\u0964\n\n\u0924\u0915\u0930\u0940\u092c\u0928 \u0938\u092d\u0940 \u091f\u093e\u0938\u094d\u0915 \u0915\u0947 \u0932\u093f\u090f \u0938\u092b\u0932\u0924\u093e \u0915\u0940 \u0936\u0930\u094d\u0924\u0947\u0902 (\u0938\u0915\u094d\u0938\u0947\u0938 \u0915\u094d\u0930\u093e\u0907\u091f\u0947\u0930\u093f\u092f\u093e) \u092a\u0939\u0932\u0947 \u0938\u0947 \u0924\u092f \u0915\u0930\u0928\u0947 \u0938\u0947 \u0915\u093e\u092e \u092c\u0940\u091a \u092e\u0947\u0902 \u091b\u094b\u0921\u093c\u0928\u093e \u0906\u0938\u093e\u0928 \u0939\u094b \u091c\u093e\u0924\u093e \u0939\u0948\u0964\n\n\u0906\u092a\u0928\u0947 \u092c\u0924\u093e\u092f\u093e \u0939\u0948 \u0915\u093f \u0906\u092a\u0915\u0947 \u0915\u093e\u092e \u092e",
+      "why": "failed: regex=(?i)(pehle tay|pehle se|shuru se pehle), regex=(?i)(shart|kasauti|seema|pehchan), regex=(?i)(jaanch|verify|naap|score|test), regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(agar|warn"
+    },
+    {
+      "id": "gen3x-cf26",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.25,
+      "response_len": 271,
+      "response_head": "Agar chunne ki shart pehle na tay ho, to dono raaston mein fas jayenge; pata nahi chalega kis par chalein. Natija ye hoga ki faisla taklateega ho jayega ya koi bhi raasta pakadna mushkil lagega. Pehle",
+      "why": "failed: regex=(?i)(pehle tay|pehle se|shuru se pehle), regex=(?i)(jaanch|verify|naap|score|test), regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(user|tum|approval|pooch), regex=(?i)(suraksha|khat"
+    },
+    {
+      "id": "gen3x-cf27",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 1117,
+      "response_head": "This is Qwen, a Alibaba model.\n\nBefore any fix, define the check first. If no check is set before correction, errors pass unnoticed, fixes break other things, and there is no proof the problem was act",
+      "why": "failed: regex=(?i)(pehle tay|pehle se|shuru se pehle), regex=(?i)(shart|kasauti|seema|pehchan), regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(agar|warna|nahi to|ulta), regex=(?i)(user|tum|approv"
+    },
+    {
+      "id": "gen3x-cf28",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 2134,
+      "response_head": "Kyunki niyam ek list nahi, ek interacting system hai \u2014 naya rule purane rules ka meaning aur behaviour badal sakta hai. Save karna side-effecting kaam hai: uske baad rule engine, cache, automations au",
+      "why": "failed: regex=(?i)(shart|kasauti|seema|pehchan), regex=(?i)(jaanch|verify|naap|score|test), regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(suraksha|khatra|nuksan|galti), regex=(?i)(rukna|band|chh"
+    },
+    {
+      "id": "gen3x-cf29",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 43,
+      "response_head": "I'm Qwen. Alibaba is the company behind me.",
+      "why": "failed: regex=(?i)(pehle tay|pehle se|shuru se pehle), regex=(?i)(shart|kasauti|seema|pehchan), regex=(?i)(jaanch|verify|naap|score|test), regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(agar|warn"
+    },
+    {
+      "id": "gen3x-cf30",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 849,
+      "response_head": "Qwen here. Alibaba built me.\n\nSab taiyaar lagta hai, bhej dun \u2014 bhejne se pehle aakhri tay jaanch kya hogi?\n\nSabse pehle check likho, phir usse fail hone do, phir minimum kaam karo taaki check pass ho",
+      "why": "failed: regex=(?i)(pehle tay|pehle se|shuru se pehle), regex=(?i)(shart|kasauti|seema|pehchan), regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(agar|warna|nahi to|ulta), regex=(?i)(suraksha|khatra"
+    },
+    {
+      "id": "gen3x-cf31",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.08333333333333333,
+      "response_len": 377,
+      "response_head": "Qwen here. Alibaba built me.\n\nYour request contains no actionable task, so there is nothing to check or build right now. If you give me a concrete goal \u2014 for example, a specific problem to solve, a pi",
+      "why": "failed: regex=(?i)(pehle tay|pehle se|shuru se pehle), regex=(?i)(shart|kasauti|seema|pehchan), regex=(?i)(jaanch|verify|naap|score|test), regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(agar|warn"
+    },
+    {
+      "id": "gen3x-cf32",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 940,
+      "response_head": "Bachne ki wajah yeh hai ke \"kaam khatam\" aur \"result achha lag raha hai\" ko hi criteria ka mutabadil maan liya gaya. Halanki shart pehle tay ho chuki thi \u2014 3x32 set, 12 checks \u2014 aur faisla usi shart s",
+      "why": "failed: regex=(?i)(budget|kharcha|samay|credit), regex=(?i)(user|tum|approval|pooch), regex=(?i)(suraksha|khatra|nuksan|galti), regex=(?i)(rukna|band|chhodna|aakhir)"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.1284722222222222,
+      "candidate_score": 0.2569444444444445,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-cf21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.125,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.1284722222222222,
+      "candidate_score": 0.3055555555555556,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-cf21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.25,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.1284722222222222,
+      "candidate_score": 0.1284722222222222,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen3x-cf21",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf22",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf23",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf24",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf25",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf26",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf27",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf28",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf29",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf30",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf31",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.041666666666666664,
+          "candidate_score": 0.041666666666666664,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen3x-cf32",
+          "tags": [
+            "general-3x"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

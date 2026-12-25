@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 96: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-writing-skills/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 96: 0 sessions -> 24 tasks
+[sleep] held-out 0.198 -> 0.198 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: Always answer the user's question directly in the first sentence without filler, preambles, identity/model disclaimers, or clarifying questions that defer the answer; mirror the exact script and register of the user's prompt (including Hinglish when the user writes Hinglish).
+   - [skill/add] Apply YAGNI strictly to skill rules and edits: first check whether an existing rule or mechanism already covers the need, prune redundant rules or features, and keep any new rule or example to the smallest concrete form.
+   - [skill/add] State concrete triggers, conflict-resolution precedence, and one short boundary example for any 'always' or 'never' rule so readers do not overgeneralize or misapply conflicting instructions.
+   - [memory/add] Match the user's language and register (including Hinglish) from the first line, and never output model/vendor identity preambles or unrelated meta-disclaimers.
+   - [memory/add] Lead with a direct, concrete answer on line 1 stating purpose, exact action, and expected outcome; keep high-signal rules, pitfalls, and a minimal example before any elaboration.
+   - [memory/add] Apply YAGNI and safe-adoption priors: check whether a rule or skill is already covered, ask before installing or auto-adopting skills, and state concrete pitfalls plus boundaries for always/never rules.
+   - [memory/add] When resolving conflicting rules or testing a skill, state explicit precedence/overrides and verify behavior with concrete pass/fail checks rather than prose summaries.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-081716
+[sleep] review it, then: python -m skillopt_sleep adopt

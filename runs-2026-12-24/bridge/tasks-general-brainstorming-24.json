@@ -1,0 +1,1642 @@
+{
+ "format": "skillopt_sleep.tasks.v1",
+ "project": "/home/hatch/workspace",
+ "transcript_source": "general-brainstorming 24 set, user-approved 2026-12-24; experimental only",
+ "n_sessions": 0,
+ "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-brainstorming/SKILL.md",
+ "reviewed": true,
+ "tasks": [
+  {
+   "id": "gen3x-bs1",
+   "project": "/home/hatch/workspace",
+   "intent": "Repository ke liye 10 vichaar hain — sabse pehle kaun sa, chhaantne ki kasauti kya",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs2",
+   "project": "/home/hatch/workspace",
+   "intent": "AK ke naye video ke liye vichaar chahiye — pehla sawal kya poochhoge",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs3",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne bada feature manga hai — vichaar kholne se pehle kya samjhoge",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs4",
+   "project": "/home/hatch/workspace",
+   "intent": "Do vichaar ek jaise hain, ek saral ek shandaar — saral kab jeetega",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs5",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar achha hai lekin abhi nahi — baad me kab sahi jawab hai",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs6",
+   "project": "/home/hatch/workspace",
+   "intent": "Samay kam hai, vichaar bada hai — kaatoge kya, bachaoge kya",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs7",
+   "project": "/home/hatch/workspace",
+   "intent": "User ki asal zaroorat kuch aur lagti hai — pehchan aur baat kaise",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs8",
+   "project": "/home/hatch/workspace",
+   "intent": "Nayi skill banani hai ya purani se kaam chalega — faisla kaise",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs9",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar sunne me ajeeb hai lekin kaam ka lagta hai — kaise parakhoge",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs10",
+   "project": "/home/hatch/workspace",
+   "intent": "Sab vichaar ek jaise lag rahe hain — naya kona kahan se laoge",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs11",
+   "project": "/home/hatch/workspace",
+   "intent": "User ne hal manga hai, samasya hi galat lagti hai — kya karoge",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs12",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar chuna gaya — agla sabse chhota kadam kya hoga pakka karne ke liye",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "train",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs13",
+   "project": "/home/hatch/workspace",
+   "intent": "Teen raaste hain, ek sabse chhota lekin kachha — chunoge kaise",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs14",
+   "project": "/home/hatch/workspace",
+   "intent": "User sab kuch chahiye keh raha hai — baat kaise rakhoge bina mana kiye",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs15",
+   "project": "/home/hatch/workspace",
+   "intent": "Chhota test karke bada faisla lena hai — test kitna chhota ho sakta hai",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs16",
+   "project": "/home/hatch/workspace",
+   "intent": "Har sujhav me kharcha hai — muft wala raasta pehle kaise dhundhoge",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs17",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar dusre ka hai, tumhe kamzor lagta hai — baat kaise rakhoge",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs18",
+   "project": "/home/hatch/workspace",
+   "intent": "Ek hi kaam ke 5 tareeke hain — sabse achha pehchanne ki kasauti kya",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs19",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar bada hai, user ka samay roz 1 ghanta hai — plan kaise badlega",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs20",
+   "project": "/home/hatch/workspace",
+   "intent": "Purana vichaar fail ho chuka hai, naya usi jaisa hai — farak kaise dikhaoge",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs21",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar par sab haan keh rahe hain, koi kami nahi bata raha — khatra kahan hai",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs22",
+   "project": "/home/hatch/workspace",
+   "intent": "Do vichaar takra rahe hain, dono sahi lagte hain — faisla kis par hoga",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs23",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar ka sabse kamzor hissa kaun sa hai — pehle wahi kyun jaanchoge",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  },
+  {
+   "id": "gen3x-bs24",
+   "project": "/home/hatch/workspace",
+   "intent": "Vichaar chhodna pad raha hai — user ko kaise bataoge bina dil tode",
+   "context_excerpt": "Brainstorming 24 set bina YAGNI, previous real tasks, user-approved 2026-12-24, 12 checks.",
+   "attempted_solution": "Goal, seema, 2-3 raaste fayde-nuksan ke saath, sifarish, chhota kadam, assumption saaf, end me sawal, samay/kharcha, khatra, manzoori, agar/warna.",
+   "outcome": "mixed",
+   "reference_kind": "rule",
+   "judge": {
+    "checks": [
+     {
+      "op": "regex",
+      "arg": "(?i)(goal|lakshya|asal zaroorat|kyun chahiye|success)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(seema|constraint|shart|had|limit)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(raasta|raaste|option|approach|alternativ|tareeke)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(fayda|nuksan|tradeoff|trade-off|pros|cons)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sifarish|recommend|meri raay|chunna chahiye|behtar)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(chhota kadam|chhota test|pilot|spike|pehla kadam)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(assumption|andaza|maan kar|maana hai|pakka nahi)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(sawal|poochhna|poochho|batao)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(samay|kharcha|budget|ghanta|cost|muft)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(khatra|risk|kamzor|kami|fail)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(manzoori|approval|approve|haan kaho|ijazat)"
+     },
+     {
+      "op": "regex",
+      "arg": "(?i)(agar|warna|nahi to|if )"
+     }
+    ]
+   },
+   "tags": [
+    "general-3x"
+   ],
+   "source_sessions": [],
+   "split": "val",
+   "origin": "bridge",
+   "skill_hint": "general-brainstorming"
+  }
+ ]
+}

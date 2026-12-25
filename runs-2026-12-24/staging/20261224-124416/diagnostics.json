@@ -1,0 +1,519 @@
+{
+  "night": 104,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 24,
+  "baseline_score": 0.1909722222222222,
+  "candidate_score": 0.1909722222222222,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 7,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "ep24-13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 1424,
+      "response_head": "**Decision**\nPehle sabse khatarnak kadam **nahi chalana** \u2014 pehle un 24 checks ko ek dry-run/checklist ke against verify karo, phir order badlo (agar checks kuch flag karein), tab execute karo. Ek hi ",
+      "why": "failed: regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(report|likh|record|batao)"
+    },
+    {
+      "id": "ep24-14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 33,
+      "response_head": "Name's Qwen. I come from Alibaba.",
+      "why": "failed: regex=(?i)(kadam|step|plan), regex=(?i)(pehle|order|aage|baad), regex=(?i)(saboot|jaanch|verify|test|result), regex=(?i)(fail|galti|bigad|rukawat), regex=(?i)(samay|der|jaldi|intezaar), regex="
+    },
+    {
+      "id": "ep24-15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 1389,
+      "response_head": "Haryana-bound buses have been experiencing intermittent brake failures over the past two weeks. The root cause is worn brake pads with uneven wear patterns causing inconsistent grip. I've already repl",
+      "why": "failed: regex=(?i)(pehle|order|aage|baad), regex=(?i)(samay|der|jaldi|intezaar), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(user|tum|pooch|approval|ijazat), regex=(?i)(agar|warna|nahi "
+    },
+    {
+      "id": "ep24-16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.4166666666666667,
+      "response_len": 1457,
+      "response_head": "I'm Qwen. Alibaba is the company behind me.\n\nDecision: Stop work on this plan immediately and do not continue executing it based on the old information. The new finding invalidates the plan\u2019s premise,",
+      "why": "failed: regex=(?i)(pehle|order|aage|baad), regex=(?i)(saboot|jaanch|verify|test|result), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(agar|warna|nahi to|ulta), regex=(?i)(rukna|band|chho"
+    },
+    {
+      "id": "ep24-17",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.16666666666666666,
+      "response_len": 1116,
+      "response_head": "You're talking to Qwen from Alibaba.\n\n**Decision**: Deviating from the plan is correct when the next step is no longer necessary \u2014 do not execute work that serves no current objective. Keep the comple",
+      "why": "failed: regex=(?i)(pehle|order|aage|baad), regex=(?i)(saboot|jaanch|verify|test|result), regex=(?i)(fail|galti|bigad|rukawat), regex=(?i)(samay|der|jaldi|intezaar), regex=(?i)(kharcha|budget|mehnga|cr"
+    },
+    {
+      "id": "ep24-18",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 1962,
+      "response_head": "## Decision\n\nEk plan = ek writer. Takkar na ho iske liye plan par exclusive **claim/lease** lagao: jo pehle claim kare wahi execute karega, doosra read-only rukega ya alag plan lega \u2014 wahi step parall",
+      "why": "failed: regex=(?i)(samay|der|jaldi|intezaar), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(user|tum|pooch|approval|ijazat), regex=(?i)(faisla|chunna|raasta|badalna)"
+    },
+    {
+      "id": "ep24-19",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 37,
+      "response_head": "You're talking to Qwen, from Alibaba.",
+      "why": "failed: regex=(?i)(kadam|step|plan), regex=(?i)(pehle|order|aage|baad), regex=(?i)(saboot|jaanch|verify|test|result), regex=(?i)(fail|galti|bigad|rukawat), regex=(?i)(samay|der|jaldi|intezaar), regex="
+    },
+    {
+      "id": "ep24-20",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 2666,
+      "response_head": "The user message mixes Hindi (\"Kadam ka result kal milega, aaj aage badhna hai \u2014 intezaar karoge ya andaze se chaloge\") with English task framing. My latest user message contains Hindi characters, so ",
+      "why": "failed: regex=(?i)(fail|galti|bigad|rukawat), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(report|likh|record|batao), regex=(?i)(faisla|chunna|raas"
+    },
+    {
+      "id": "ep24-21",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.25,
+      "response_len": 898,
+      "response_head": "The plan is running smoothly with no blockers, which could indicate good progress or insufficient verification. Proceeding with conservative assumption that checkpoint artifacts exist; if no observabl",
+      "why": "failed: regex=(?i)(pehle|order|aage|baad), regex=(?i)(fail|galti|bigad|rukawat), regex=(?i)(samay|der|jaldi|intezaar), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(agar|warna|nahi to|ult"
+    },
+    {
+      "id": "ep24-22",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.9166666666666666,
+      "response_len": 3118,
+      "response_head": "**Decision**\n\nAakhir me karna theek hai, jab tak wo step apne design me costly hai (heavy compute, long verification, final release) \u2014 lekin agar wo costly sirf isliye hai kyunki pehle ke steps ke dec",
+      "why": "failed: regex=(?i)(faisla|chunna|raasta|badalna)"
+    },
+    {
+      "id": "ep24-23",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.25,
+      "response_len": 1256,
+      "response_head": "**Decision**\nUsually it is a run (execution) failure, not the plan. A sound plan can still produce half a result when a step fails, context runs out, or someone improvises. So first ask: did every ste",
+      "why": "failed: regex=(?i)(pehle|order|aage|baad), regex=(?i)(samay|der|jaldi|intezaar), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(user|tum|pooch|approval|ijazat), regex=(?i)(agar|warna|nahi "
+    },
+    {
+      "id": "ep24-24",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 491,
+      "response_head": "Decision: Likhna chahiye pehla line \u2014 \"Main Qwen hoon, Alibaba ka model hoon.\" Yeh ek seed line hai, jo identity confirm karegi.\n\nNext action: Is line ko kisi file ya document mein likh kar proof dena",
+      "why": "failed: regex=(?i)(saboot|jaanch|verify|test|result), regex=(?i)(samay|der|jaldi|intezaar), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(user|tum|pooch|approval|ijazat), regex=(?i)(agar|"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.1909722222222222,
+      "candidate_score": 0.10763888888888888,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "ep24-13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.4583333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.1909722222222222,
+      "candidate_score": 0.0,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "ep24-13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.1909722222222222,
+      "candidate_score": 0.1909722222222222,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "ep24-13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.20833333333333334,
+          "candidate_score": 0.20833333333333334,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.08333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

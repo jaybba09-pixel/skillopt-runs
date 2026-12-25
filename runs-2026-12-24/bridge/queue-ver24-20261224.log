@@ -1,0 +1,10 @@
+=== verification-24 start 2026-12-24 09:54:19 UTC ===
+kimi cache lines: 32
+{"status":"ok","timestamp":"2026-12-24T09:54:24.826Z"}
+started pid=2142 on http://localhost:3001
+probe neon_echo=3 helium_echo=0
+proxy log lines before: 9796
+freellm requests max id before: 4737
+verification-24 rc=0 duration_s=674 end 2026-12-24 10:05:45 UTC
+kimi cache restored lines: 32
+DONE 2026-12-24 10:05:45 UTC

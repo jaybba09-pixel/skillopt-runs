@@ -1,0 +1,12 @@
+=== dp24 queue wait start 2026-12-24 10:00:34 UTC ===
+=== dp24 queue wait start 2026-12-24 10:34:17 UTC ===
+prior queues DONE, starting dp24 2026-12-24 10:34:17 UTC
+=== dispatching-parallel-24 start 2026-12-24 10:34:17 UTC ===
+kimi cache lines: 32
+already running pid=2142
+probe neon_echo=3 helium_echo=0
+proxy log lines before: 10110
+freellm requests max id before: 4737
+dispatching-parallel-24 rc=0 duration_s=768 end 2026-12-24 10:47:10 UTC
+kimi cache restored lines: 32
+DONE 2026-12-24 10:47:10 UTC

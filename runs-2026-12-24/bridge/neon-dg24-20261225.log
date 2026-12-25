@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 109: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-diagnosing/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=accept_new_best accepted=True edits=4 rejected=4
+[sleep] staging start
+[sleep] night 109: 0 sessions -> 24 tasks
+[sleep] held-out 0.233 -> 0.580 => accept_new_best (accepted=True)
+   + [skill/add] OVERRIDE for already-scoped diagnostic queries: When the user presents a concrete two- or multi-cause diagnostic question (even in Hindi or Hinglish), do not block on intake questions or refuse to answer. First give a direct decision comparing the candidate causes and a concrete first check, clearly mark facts versus unverified hypotheses, and explicitly note missing records rather than stalling.
+   + [skill/add] When a user asks how to distinguish two competing causes or symptoms, provide a concise side-by-side diagnostic matrix (signal, what points to Cause A, what points to Cause B, and the fastest check to separate them) in the user's language before any secondary caveats.
+   + [skill/add] In diagnostic responses, separate evidence-backed facts, unverified hypotheses, and missing records explicitly, and state the exact first verification step (log, config, metric, or reproduction test) that can confirm or rule out each hypothesis without fabricating citations or counts.
+   + [skill/add] Match the user's register and language naturally (including simple Hindi or Hinglish) across both the direct decision and the diagnostic steps, avoiding meta-commentary about model limitations unless directly evidenced by the task context.
+[sleep] rejected by gate:
+   - [memory/add] Match the user's language and script consistently across the entire response (e.g., Hinglish/Romanized Hindi if the user writes in Hinglish, rather than switching mid-reply to English or Hindi script).
+   - [memory/add] When asked to distinguish competing causes or pick a first check, immediately commit to a concrete ranking and provide observable signals/evidence for each cause rather than hedging with 'cannot know without logs'.
+   - [memory/add] Structure root-cause diagnoses with explicit sections: Direct Decision/Ranking, Cause-by-Cause Signals (including what evidence rules each in or out), and First Verification Step.
+   - [memory/add] Honor user priors by explicitly flagging assumptions, missing inputs, and operational pitfalls upfront without auto-adopting or installing external skills.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-221920
+[sleep] review it, then: python -m skillopt_sleep adopt

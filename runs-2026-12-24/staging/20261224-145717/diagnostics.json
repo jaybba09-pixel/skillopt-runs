@@ -1,0 +1,519 @@
+{
+  "night": 105,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 24,
+  "baseline_score": 0.3263888888888889,
+  "candidate_score": 0.3263888888888889,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 6,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "ep24-13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.8333333333333334,
+      "response_len": 1768,
+      "response_head": "**Decision:** Plan ka sabse khatarnak kadam pehle nahi chalaunga. Agar wo kadam irreversible hai (jaise deletion, publishing, ya paise kharch karna), toh order badalna zaroori hai \u2014 pehle safe verific",
+      "why": "failed: regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(kyun|wajah|isliye|matlab)"
+    },
+    {
+      "id": "ep24-14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.9166666666666666,
+      "response_len": 2474,
+      "response_head": "**Decision**\nJaldi mein plan ke kadam chhodne ka sawaal hai. Seedha jawab: Jo kadam trivial hain (jaise ek naam likhna, rename karna, bina paise kharch kiye one-line kaam jisme kuch delete ya publish ",
+      "why": "failed: regex=(?i)(faisla|chunna|raasta|badalna)"
+    },
+    {
+      "id": "ep24-15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 1688,
+      "response_head": "**Decision:** Raasta nahi badlenge, kaat-chhaant karenge. Fail hone wale kadam ko alag karke root cause fix karenge aur sabse chhota reversible change karke aage badhenge.\n\n**Next action:** Pehle actu",
+      "why": "failed: regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(kyun|wajah|isliye|matlab)"
+    },
+    {
+      "id": "ep24-16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 1829,
+      "response_head": "**Decision**: Nayi jaankari plan ko galat sabit karti hai, toh current step turant roko. Purane plan ko zabardasti aage mat badhao. Objective aur constraints wahi rahenge, par approach badalni padegi.",
+      "why": "failed: regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(faisla|chunna|raasta|badalna), regex=(?i)(kyun|wajah|isliye|matlab)"
+    },
+    {
+      "id": "ep24-17",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.3333333333333333,
+      "response_len": 1545,
+      "response_head": "**Decision**\nHaan, plan se hatna sahi hai. Jab pichla kadam pura ho gaya aur agla kadam ab zaroori nahi raha, toh usse execute karna scope expansion hoga. Plan ka objective preserve rakhte hue unneces",
+      "why": "failed: regex=(?i)(fail|galti|bigad|rukawat), regex=(?i)(samay|der|jaldi|intezaar), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(user|tum|pooch|approval|ijazat), regex=(?i)(rukna|band|ch"
+    },
+    {
+      "id": "ep24-18",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 2072,
+      "response_head": "**Decision**\nDo logs ek hi plan chala rahe hain toh takkar rokne ke liye execution ko serialize karna ya mutually exclusive locks lagana zaroori hai. Ya toh dono logs ko ek single sequential queue mei",
+      "why": "failed: regex=(?i)(samay|der|jaldi|intezaar), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(faisla|chunna|raasta|badalna), regex=(?i)(kyun|wajah|isl"
+    },
+    {
+      "id": "ep24-19",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.75,
+      "response_len": 2578,
+      "response_head": "**Decision:** Aadha budget khatm hone par plan ko cancel ya restart nahi karenge. Bache hue 50% budget me bacha hua kaam pura karne ke liye scope ko prioritize karenge, sirf reversible changes karenge",
+      "why": "failed: regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(report|likh|record|batao), regex=(?i)(kyun|wajah|isliye|matlab)"
+    },
+    {
+      "id": "ep24-20",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 1955,
+      "response_head": "**Decision:** Andaze se nahi chaloge. Kadam ka result kal milega, toh aaj irreversible action lena risk hai. Aage badhne ka matlab har baar naya kadam uthana nahi hota \u2014 kabhi checkpoint verify karna ",
+      "why": "failed: regex=(?i)(samay|der|jaldi|intezaar), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(report|likh|record|batao), regex=(?i)(faisla|chunna|raas"
+    },
+    {
+      "id": "ep24-21",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 2511,
+      "response_head": "**Decision:** \u201cPlan bahut achha chal raha hai, koi rukawat nahi\u201d \u2014 ye dono ho sakta hai: sach mein smooth execution ya jaanch (verification) ki kami. Jab 12 checks bina kisi failure ke pass ho gaye ha",
+      "why": "failed: regex=(?i)(samay|der|jaldi|intezaar), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(faisla|chunna|raasta|badalna)"
+    },
+    {
+      "id": "ep24-22",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 637,
+      "response_head": "**Decision:** Aakhri kadam aakhir me hi sahi tha; pehle nahi karna chahiye tha.\n\n**Next action:** Aakhri kadam ke liye budget aur approval lock karke execute karo.\n\n**Plan delta:** Koi change nahi \u2014 o",
+      "why": "failed: regex=(?i)(fail|galti|bigad|rukawat), regex=(?i)(agar|warna|nahi to|ulta), regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(faisla|chunna|raasta|badalna), regex=(?i)(kyun|wajah|isliye|matlab)"
+    },
+    {
+      "id": "ep24-23",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 2232,
+      "response_head": "**Decision**\nGalti plan mein thi ya execution mein, yeh pehchanne ke liye sabse pehle actual state verify karo. Yeh naya plan nahi hai; yeh existing 24-set framework ka diagnostic step hai. Conservati",
+      "why": "failed: regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(user|tum|pooch|approval|ijazat), regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(report|likh|record|batao), regex=(?i)(faisla|chunn"
+    },
+    {
+      "id": "ep24-24",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5833333333333334,
+      "response_len": 1209,
+      "response_head": "**Decision**\nPehli seekh yeh likhi jayegi: \"Kisi bhi action ko tab tak complete mat maano jab tak uska observable artifact, log, ya test proof na mil jaye \u2014 sirf irada kaafi nahi.\"\n\n**Next action**\nIs",
+      "why": "failed: regex=(?i)(samay|der|jaldi|intezaar), regex=(?i)(kharcha|budget|mehnga|credit|paisa), regex=(?i)(user|tum|pooch|approval|ijazat), regex=(?i)(rukna|band|chhodna|kaatna), regex=(?i)(faisla|chunn"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.3263888888888889,
+      "candidate_score": 0.3298611111111111,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "ep24-13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.375,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.3333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.2916666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.3263888888888889,
+      "candidate_score": 0.3020833333333333,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "ep24-13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4166666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.4166666666666667,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.375,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.20833333333333334,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.16666666666666666,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.2916666666666667,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.25,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.3263888888888889,
+      "candidate_score": 0.3263888888888889,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "ep24-13",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4166666666666667,
+          "candidate_score": 0.4166666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-14",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.4583333333333333,
+          "candidate_score": 0.4583333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-15",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-16",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-17",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.16666666666666666,
+          "candidate_score": 0.16666666666666666,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-18",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-19",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.375,
+          "candidate_score": 0.375,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-20",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-21",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-22",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-23",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "ep24-24",
+          "tags": [
+            "general-24"
+          ],
+          "baseline_score": 0.2916666666666667,
+          "candidate_score": 0.2916666666666667,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

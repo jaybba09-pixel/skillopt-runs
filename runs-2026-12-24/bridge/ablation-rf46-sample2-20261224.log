@@ -1,0 +1,22 @@
+gen3x-rf21 baseline=0.417 candidate=0.750
+gen3x-rf22 baseline=0.333 candidate=0.667
+gen3x-rf23 baseline=0.417 candidate=0.500
+gen3x-rf24 baseline=0.333 candidate=0.583
+gen3x-rf25 baseline=0.083 candidate=0.583
+gen3x-rf26 baseline=0.083 candidate=0.417
+gen3x-rf27 baseline=0.333 candidate=0.417
+gen3x-rf28 baseline=0.083 candidate=0.083
+gen3x-rf29 baseline=0.250 candidate=0.000
+gen3x-rf30 baseline=0.208 candidate=0.583
+gen3x-rf31 baseline=0.083 candidate=0.833
+gen3x-rf32 baseline=0.250 candidate=0.250
+{
+  "baseline_avg": 0.239,
+  "candidate_avg": 0.472,
+  "gain": 0.233,
+  "improved": 9,
+  "same": 2,
+  "regressed": 1,
+  "gate": "ACCEPT",
+  "tokens": 26340
+}

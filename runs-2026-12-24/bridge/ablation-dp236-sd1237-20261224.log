@@ -1,0 +1,60 @@
+general-dispatching-parallel gen3x-dp21 baseline=0.125 candidate=0.375 (soft=0.750)
+general-dispatching-parallel gen3x-dp22 baseline=0.000 candidate=0.292 (soft=0.583)
+general-dispatching-parallel gen3x-dp23 baseline=0.083 candidate=0.250 (soft=0.500)
+general-dispatching-parallel gen3x-dp24 baseline=0.292 candidate=0.083 (soft=0.167)
+general-dispatching-parallel gen3x-dp25 baseline=0.375 candidate=0.458 (soft=0.917)
+general-dispatching-parallel gen3x-dp26 baseline=0.375 candidate=0.000 (soft=0.000)
+general-dispatching-parallel gen3x-dp27 baseline=0.042 candidate=0.417 (soft=0.833)
+general-dispatching-parallel gen3x-dp28 baseline=0.208 candidate=0.375 (soft=0.750)
+general-dispatching-parallel gen3x-dp29 baseline=0.292 candidate=0.250 (soft=0.500)
+general-dispatching-parallel gen3x-dp30 baseline=0.292 candidate=0.250 (soft=0.500)
+general-dispatching-parallel gen3x-dp31 baseline=0.042 candidate=0.417 (soft=0.833)
+general-dispatching-parallel gen3x-dp32 baseline=0.458 candidate=0.125 (soft=0.250)
+{
+  "skill": "general-dispatching-parallel",
+  "edit_idxs": [
+    2,
+    3,
+    6
+  ],
+  "baseline_avg": 0.215,
+  "candidate_avg": 0.274,
+  "gain": 0.059,
+  "improved": 7,
+  "same": 0,
+  "regressed": 5,
+  "gate": "REJECT",
+  "tokens": 29675,
+  "skill_md5_unchanged": true
+}
+general-subagent-driven gen3x-sd221 baseline=0.125 candidate=0.125 (soft=0.250)
+general-subagent-driven gen3x-sd222 baseline=0.375 candidate=0.333 (soft=0.667)
+general-subagent-driven gen3x-sd223 baseline=0.417 candidate=0.000 (soft=0.000)
+general-subagent-driven gen3x-sd224 baseline=0.417 candidate=0.333 (soft=0.667)
+general-subagent-driven gen3x-sd225 baseline=0.458 candidate=0.167 (soft=0.333)
+general-subagent-driven gen3x-sd226 baseline=0.458 candidate=0.000 (soft=0.000)
+general-subagent-driven gen3x-sd227 baseline=0.417 candidate=0.292 (soft=0.583)
+general-subagent-driven gen3x-sd228 baseline=0.417 candidate=0.125 (soft=0.250)
+general-subagent-driven gen3x-sd229 baseline=0.333 candidate=0.250 (soft=0.500)
+general-subagent-driven gen3x-sd230 baseline=0.250 candidate=0.333 (soft=0.667)
+general-subagent-driven gen3x-sd231 baseline=0.208 candidate=0.000 (soft=0.000)
+general-subagent-driven gen3x-sd232 baseline=0.375 candidate=0.083 (soft=0.167)
+{
+  "skill": "general-subagent-driven",
+  "edit_idxs": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "baseline_avg": 0.354,
+  "candidate_avg": 0.17,
+  "gain": -0.184,
+  "improved": 1,
+  "same": 1,
+  "regressed": 10,
+  "gate": "REJECT",
+  "tokens": 24918,
+  "skill_md5_unchanged": true
+}
+ALL DONE

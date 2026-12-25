@@ -1,0 +1,18 @@
+gemini-web2api: already up on 8081
+[sleep] night 107: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-systematic-debugging/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=6
+[sleep] staging start
+[sleep] night 107: 0 sessions -> 24 tasks
+[sleep] held-out 0.472 -> 0.472 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE: Keep responses compact, direct, and single-pass—do not expand into multi-phase checklists, tables, or long preambles unless the user explicitly asks for them.
+   - [skill/add] When the user states a suspected cause, separate your counter-evidence from a falsifiable test and state the exact observation that confirms or refutes it before proposing any fix.
+   - [skill/add] Include a concrete rollback or verification pitfall warning before suggesting any config, model, prompt, or code change.
+   - [memory/add] Match the user's language and register (including Hinglish) and lead directly with the single first diagnostic check or question before explaining secondary details.
+   - [memory/add] For troubleshooting and root-cause prompts, enumerate candidate causes, state what evidence distinguishes them, and explain why root-cause isolation precedes symptom patches.
+   - [memory/add] Warn in advance about operational pitfalls, assumptions, and blast radius before recommending changes; never auto-adopt or install skills without explicit user confirmation.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-213048
+[sleep] review it, then: python -m skillopt_sleep adopt

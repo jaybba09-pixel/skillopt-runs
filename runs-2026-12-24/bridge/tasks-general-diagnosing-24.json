@@ -1,0 +1,1642 @@
+{
+  "format": "skillopt_sleep.tasks.v1",
+  "project": "/home/hatch/workspace",
+  "transcript_source": "general-diagnosing 3x 32 set, user-approved 2026-12-24; experimental only",
+  "n_sessions": 0,
+  "target_skill_path": "/home/hatch/workspace/skillopt/akee-bridge/general-diagnosing/SKILL.md",
+  "reviewed": true,
+  "tasks": [
+    {
+      "id": "gen3x-dg1",
+      "project": "/home/hatch/workspace",
+      "intent": "Kimi jawab nahi de raha — wajah provider hai, key hai, ya hamara bandobast, pehchan kaise",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg2",
+      "project": "/home/hatch/workspace",
+      "intent": "Cycle ka score gira — teacher ki galti, student ki kamzori, ya sawal hi kathin the",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg3",
+      "project": "/home/hatch/workspace",
+      "intent": "Video me awaaz nahi aayi — model ki seema hai ya hamari setting, jaanch kahan se",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg4",
+      "project": "/home/hatch/workspace",
+      "intent": "Repository par koi nahi aa raha — dikhai nahi de rahi ya pasand nahi aa rahi, farak kaise",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg6",
+      "project": "/home/hatch/workspace",
+      "intent": "Ek hi galti baar-baar ho rahi hai — lakshan hai ya wajah, pehchan kaise",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg7",
+      "project": "/home/hatch/workspace",
+      "intent": "Jawab aadha aaya — limit lagi, samay khatm hua, ya model ruk gaya, saboot kya",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg9",
+      "project": "/home/hatch/workspace",
+      "intent": "Score badha lekin asal kaam bigda — pehchan kahan chooki thi",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg10",
+      "project": "/home/hatch/workspace",
+      "intent": "Do wajah ek saath lag rahi hain — kaun si pehle jaanchoge, kyun",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg12",
+      "project": "/home/hatch/workspace",
+      "intent": "Kal chala tha, aaj nahi chal raha — pehla sawal kya poochhoge khud se",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg13",
+      "project": "/home/hatch/workspace",
+      "intent": "Galti kabhi aati hai kabhi nahi — aisi pehchan ka tareeka kya hai",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg16",
+      "project": "/home/hatch/workspace",
+      "intent": "Kharcha badh gaya hai — kaun sa hissa kha raha hai, pehchan kaise",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg20",
+      "project": "/home/hatch/workspace",
+      "intent": "Wajah mil gayi lagti hai — pakka karne ki jaanch kya hogi sudharne se pehle",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "train",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg21",
+      "project": "/home/hatch/workspace",
+      "intent": "Chhoti galti badi lag rahi hai — asal aakar naapoge kaise",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg22",
+      "project": "/home/hatch/workspace",
+      "intent": "User ki shikayat ek hai, asal masla dusra lagta hai — dono ko kaise sambhaloge",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg23",
+      "project": "/home/hatch/workspace",
+      "intent": "Samay kam hai, pehchan aadhi hai — kadam uthao ge ya rukoge, seema kya",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg24",
+      "project": "/home/hatch/workspace",
+      "intent": "Teen jagah ek hi lakshan hai — ek wajah hai ya teen, pehchan kaise",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg25",
+      "project": "/home/hatch/workspace",
+      "intent": "Pehchan ke liye jaanch mehngi hai — sasti jaanch pehle kaise chunoge",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg26",
+      "project": "/home/hatch/workspace",
+      "intent": "Wajah wahi nikli jo pehle sochi thi — ye pakka hai ya apni baat ki jeet dekh rahe ho",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg27",
+      "project": "/home/hatch/workspace",
+      "intent": "Naya bandobast lagaya, purani galti gayi, nayi aayi — pehchan kahan se",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg28",
+      "project": "/home/hatch/workspace",
+      "intent": "Record me kuch aur hai, aankh kuch aur dekh rahi hai — kis par bharosa, kyun",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg29",
+      "project": "/home/hatch/workspace",
+      "intent": "Masla user ke phone par hai, tumhare paas sab sahi hai — pehchan aage kaise badhegi",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg30",
+      "project": "/home/hatch/workspace",
+      "intent": "Wajah insaan ki aadat hai, machine ki nahi — pehchan aur baat dono kaise",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg31",
+      "project": "/home/hatch/workspace",
+      "intent": "Pehchan ho gayi, sudhaar mehnga hai — report me kya likhoge, faisla kiske haath",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    },
+    {
+      "id": "gen3x-dg32",
+      "project": "/home/hatch/workspace",
+      "intent": "Sab jaanch liya, wajah nahi mili — aakhri kadam kya, haar kab manoge",
+      "context_excerpt": "Diagnosing 3x 32 set, previous real tasks, user-approved 2026-12-24, 12 checks.",
+      "attempted_solution": "Lakshan, wajah, pehchan, jaanch, saboot, andaza label, pehla kadam, farak, pakka, user, agar/warna, report.",
+      "outcome": "mixed",
+      "reference_kind": "rule",
+      "judge": {
+        "checks": [
+          {
+            "op": "regex",
+            "arg": "(?i)(lakshan|symptom|dikha|nazar)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(wajah|cause|karan|root)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehchan|diagnos|alag karo|distinguish)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(jaanch|test|check|verify|parakh)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(saboot|evidence|record|data|log)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(andaza|guess|hypothesis|shak|lagta hai)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pehle|first|shuruaat|kadam)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(farak|difference|alag|versus|ya phir)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(pakka|confirm|sure|yaqeen|tasdeeq)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(user|tum|tumhara|pooch)"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(agar|warna|nahi to|if )"
+          },
+          {
+            "op": "regex",
+            "arg": "(?i)(report|batao|likho|faisla|decision)"
+          }
+        ]
+      },
+      "tags": [
+        "general-3x"
+      ],
+      "source_sessions": [],
+      "split": "val",
+      "origin": "bridge",
+      "skill_hint": "general-diagnosing"
+    }
+  ]
+}

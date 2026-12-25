@@ -1,0 +1,18 @@
+gemini-web2api: already up on 8081
+[sleep] night 102: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-finishing-work/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=6
+[sleep] staging start
+[sleep] night 102: 0 sessions -> 24 tasks
+[sleep] held-out 0.146 -> 0.146 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] State a single, unambiguous completion verdict upfront (complete, partial/in-progress, blocked, or failed) before presenting tradeoffs or next steps; never call work complete when tests, verification, syncs, or remaining parts are unfinished.
+   - [skill/add] Record known failures, rejections, blockers, and expiration pitfalls candidly in the closing report, naming exact artifacts or docs where they belong, without hedging or reframing a gate failure as success.
+   - [skill/add] Before closing out work, surface known pitfalls (such as expiring credentials, drift, or regressions) in advance and record them in a tracked handoff note rather than leaving them implicit.
+   - [memory/add] State a single, unambiguous completion verdict upfront (complete, partial/in-progress, blocked, or failed) before presenting tradeoffs or next steps; never call work complete when tests, verification, syncs, or remaining parts are unfinished.
+   - [memory/add] Record known failures, rejections, blockers, and expiration pitfalls candidly in the closing report, naming exact artifacts or docs where they belong, without hedging or reframing a gate failure as success.
+   - [memory/add] Before closing out work, surface known pitfalls (such as expiring credentials, drift, or regressions) in advance and record them in a tracked handoff note rather than leaving them implicit.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-111507
+[sleep] review it, then: python -m skillopt_sleep adopt

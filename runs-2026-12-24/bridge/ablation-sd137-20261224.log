@@ -1,0 +1,30 @@
+sd137 gen3x-sd221 baseline=0.125 candidate=0.000 (soft=0.000)
+sd137 gen3x-sd222 baseline=0.375 candidate=0.458 (soft=0.917)
+sd137 gen3x-sd223 baseline=0.417 candidate=0.417 (soft=0.833)
+sd137 gen3x-sd224 baseline=0.417 candidate=0.375 (soft=0.750)
+sd137 gen3x-sd225 baseline=0.458 candidate=0.125 (soft=0.250)
+sd137 gen3x-sd226 baseline=0.458 candidate=0.333 (soft=0.667)
+sd137 gen3x-sd227 baseline=0.417 candidate=0.417 (soft=0.833)
+sd137 gen3x-sd228 baseline=0.417 candidate=0.333 (soft=0.667)
+sd137 gen3x-sd229 baseline=0.333 candidate=0.292 (soft=0.583)
+sd137 gen3x-sd230 baseline=0.250 candidate=0.375 (soft=0.750)
+sd137 gen3x-sd231 baseline=0.208 candidate=0.375 (soft=0.750)
+sd137 gen3x-sd232 baseline=0.375 candidate=0.042 (soft=0.083)
+{
+  "skill": "general-subagent-driven",
+  "edit_idxs": [
+    1,
+    3,
+    7
+  ],
+  "baseline_avg": 0.354,
+  "candidate_avg": 0.295,
+  "gain": -0.059,
+  "improved": 3,
+  "same": 2,
+  "regressed": 7,
+  "gate": "REJECT",
+  "tokens": 43409,
+  "skill_md5_unchanged": true
+}
+ALL DONE

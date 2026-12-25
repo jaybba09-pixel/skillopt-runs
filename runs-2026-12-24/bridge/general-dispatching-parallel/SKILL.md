@@ -21,3 +21,8 @@ description: Use when facing 2+ independent general tasks that can run in parall
 2. Kaam nirbharta se baanto — jo taiyaar aur alag hai wahi saath chalao, ek hi file par likhna ek-ek karke.
 3. Taakat na pata ho to 2 worker se shuru karo, rate limit par naye roko, budget ki sakht seema pehle rakho.
 4. Natija saboot se jaancho, bharose ya zyada raay se nahi; jis hisse par atke uske baare me user ko batao, best solution ke saath.
+
+## Candidate improvements (ablation test, not adopted)
+- Classify parallelism vs. sequencing explicitly before answering: state whether tasks run concurrently or sequentially, identify shared files/state/dependencies or rate-limit pools, and explain how to detect blocking dependencies before splitting.
+- For partial failures or tight budgets/timelines, give an actionable salvage and ordering rule: preserve valid completed outputs, isolate and report failed/stalled items, and sequence gating steps ahead of independent parallel batches.
+- Lead with the direct concurrency/sequencing verdict (parallel, sequential, or partial), then explain dependency gates, shared-file contention, rate-limit scope, and partial-failure preservation before listing counts or checks.

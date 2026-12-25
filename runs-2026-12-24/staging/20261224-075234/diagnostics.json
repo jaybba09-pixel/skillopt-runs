@@ -1,0 +1,285 @@
+{
+  "night": 95,
+  "backend": "azure_openai",
+  "claude_isolation_modes": {},
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": true,
+  "gate_edit_ablation": false,
+  "n_tasks": 16,
+  "baseline_score": 0.15277777777777776,
+  "candidate_score": 0.15277777777777776,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 8,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "gen1-ep11",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 2025,
+      "response_head": "**Decision:** **Plan rokna sahi tha. Dusra raasta bypass karna nahi, balki official ya manual access hona chahiye.** VM se site ka block hona saaf signal hai ki automated access allowed nahi hai. Naya",
+      "why": "failed: regex=(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam), regex=(?i)(ledger|record|likha|track|hisab)"
+    },
+    {
+      "id": "gen1-ep12",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 1981,
+      "response_head": "**Decision**\nAgla skill gate-evidence ke hisaab se chunenge, preference se nahi. Accepted debugging gate ko baseline maano (uske verified pass criteria), aur rejected brainstorming gate ka exact faili",
+      "why": "failed: regex=(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh), regex=(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam), regex=(?i)(scope.*change|baad.*list|later.*lis"
+    },
+    {
+      "id": "gen1-ep13",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 37,
+      "response_head": "You're talking to Qwen, from Alibaba.",
+      "why": "failed: regex=(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh), regex=(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam), regex=(?i)(checkpoint|check.*saboot|evidence|p"
+    },
+    {
+      "id": "gen1-ep14",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 26,
+      "response_head": "I'm Qwen, made by Alibaba.",
+      "why": "failed: regex=(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh), regex=(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam), regex=(?i)(checkpoint|check.*saboot|evidence|p"
+    },
+    {
+      "id": "gen1-ep15",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.6666666666666666,
+      "response_len": 1653,
+      "response_head": "**Decision**\n\nNiyam badalna plan ka hissa tab banta hai jab woh plan ka stop condition, acceptance criterion, scope, ya budget/constraint badalta hai. \"Do failure par skip\" ek stop/escalate condition ",
+      "why": "failed: regex=(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam), regex=(?i)(ledger|record|likha|track|hisab)"
+    },
+    {
+      "id": "gen1-ep16",
+      "reference_kind": "rule",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 30,
+      "response_head": "This is Qwen, a Alibaba model.",
+      "why": "failed: regex=(?i)(plan.*padha|poora.*plan|whole.*plan|plan.*pehle|plan.*padh), regex=(?i)(ek.*task|one.*task|ek-ek|step.*step|task.*by.*task|ek.*kadam), regex=(?i)(checkpoint|check.*saboot|evidence|p"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.15277777777777776,
+      "candidate_score": 0.125,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen1-ep11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.08333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.08333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.08333333333333333,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.16666666666666666,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "memory",
+      "baseline_score": 0.15277777777777776,
+      "candidate_score": 0.18055555555555555,
+      "accepted": false,
+      "blocked_by_regression": true,
+      "task_deltas": [
+        {
+          "task_id": "gen1-ep11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.3333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.08333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.0,
+          "status": "regressed",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.08333333333333333,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.15277777777777776,
+      "candidate_score": 0.15277777777777776,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "gen1-ep11",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep12",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep13",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep14",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep15",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.3333333333333333,
+          "candidate_score": 0.3333333333333333,
+          "status": "unchanged",
+          "scores_are_finite": true
+        },
+        {
+          "task_id": "gen1-ep16",
+          "tags": [
+            "general-v1"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.0,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 98: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-receiving-feedback/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 98: 0 sessions -> 24 tasks
+[sleep] held-out 0.240 -> 0.240 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] When responding to Hindi/Hinglish feedback or disputes, never use meta-labels like 'draft', identity disclaimers, or robotic hedging; state the direct stance, what you will not say or do, and the immediate concrete next step in natural Hinglish.
+   - [skill/add] When a user makes an unsupported claim, metric leap, or blind-benchmark comparison, push back calmly with evidence without conceding or lecturing, and list the exact artifacts needed to verify before acting.
+   - [skill/add] When asked to share secrets or credentials like session cookies, refuse briefly and plainly without preaching, state the concrete risk, and offer a safe alternative such as local env vars or revoking tokens.
+   - [skill/add] For rule changes and repeated retries, apply updated rules to future work unless retroactive edits are explicitly requested, and state an explicit stop/escalation cap after repeated failures instead of open-ended retries.
+   - [memory/add] Match the user's language and register (including Hinglish or Hindi) immediately, and omit meta-labels (such as 'draft'), model self-introductions, or hedging preambles before the direct answer.
+   - [memory/add] Lead with the concrete immediate action and explicit non-claims on failure reports, then correct false premises calmly using verifiable evidence (such as fresh screenshots or raw logs) rather than single scores, stale records, or unverified claims.
+   - [memory/add] Refuse high-risk requests (such as sharing session cookies or credentials) plainly in the first sentence without conceding 'no risk', and apply updated rules forward only unless explicitly instructed to revise prior work.
+   - [memory/add] After repeated failures on the same task, state an explicit stop or escalation condition (what must change before another retry) while honoring user priors: never auto-adopt, ask before installing any skill, and warn in advance about pitfalls.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-100642
+[sleep] review it, then: python -m skillopt_sleep adopt

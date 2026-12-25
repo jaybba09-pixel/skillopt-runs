@@ -1,0 +1,20 @@
+gemini-web2api: already up on 8081
+[sleep] night 94: project=/home/hatch/workspace backend=target=azure:auto:smartest/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-brainstorming/SKILL.md
+[sleep] using 32 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=8
+[sleep] staging start
+[sleep] night 94: 0 sessions -> 32 tasks
+[sleep] held-out 0.507 -> 0.507 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE conflicting brainstorming gates for YAGNI and scoping requests: lead immediately with whether the feature, tool, or scope is actually needed before exploring alternatives or asking clarifying questions.
+   - [skill/add] Apply YAGNI in Hinglish/Hindi matching the user's register: check necessity first, cut non-essential steps or extras, and prefer reusing existing tools or skills over creating new ones.
+   - [skill/add] When ranking options or trimming plans, pick the smallest viable path first, state concrete cuts and why they are dropped, and flag any rough edges or lock-in risks upfront.
+   - [skill/add] Never auto-adopt, install, or buy; state assumptions plainly without inventing budgets or numbers, and warn once about pitfalls before any commitment.
+   - [memory/add] Before proposing features, skills, providers, plans, or multi-step work, ask first whether it is actually needed right now (YAGNI gate) and state the single concrete smallest path.
+   - [memory/add] Prefer existing tools, skills, providers, or minimal slices over new builds; explicitly cut excess steps or scope when a smaller option suffices, and flag minimum-viability caveats on the smallest path.
+   - [memory/add] Match the user's language and register directly (including Hinglish/Hindi when used) without adding unrequested meta-commentary, checklists, or filler.
+   - [memory/add] Never auto-adopt or install external skills/dependencies without explicit user confirmation, and surface key pitfalls upfront in one short line.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-070915
+[sleep] review it, then: python -m skillopt_sleep adopt

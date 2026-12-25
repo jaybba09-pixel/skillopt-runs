@@ -1,0 +1,19 @@
+gemini-web2api: already up on 8081
+[sleep] night 104: project=/home/hatch/workspace backend=target=azure:free/qwen-3.8-max/optimizer=azure:gemini-4-neon@think=0
+[sleep] live skill: /home/hatch/workspace/skillopt/akee-bridge/general-executing-plans/SKILL.md
+[sleep] using 24 seeded tasks
+[sleep] consolidate start
+[sleep] consolidate done: gate=reject accepted=False edits=0 rejected=7
+[sleep] staging start
+[sleep] night 104: 0 sessions -> 24 tasks
+[sleep] held-out 0.191 -> 0.191 => reject (accepted=False)
+[sleep] rejected by gate:
+   - [skill/add] OVERRIDE for plan-execution and deviation questions: Lead immediately with the direct answer to the user's question in the first sentence—do not open with a **Decision** label or header. Keep the 6-section format (**Decision**, **Next action**, **Plan delta**, **Checkpoint & proof**, **Stop condition**, **Pitfall**) only if needed as compact supporting sections after the direct answer, and stay within 500 words in the user's language and script.
+   - [skill/add] When the user asks a conceptual or diagnostic question about a plan (for example which step goes first, whether to fix or skip, how to detect ordering errors, or when to stop), answer the question directly with concrete reasoning and criteria before proposing a new plan or restating a rigid execution template.
+   - [skill/add] Match the user's script as well as their language (for example, keep Romanized Hindi in Latin script rather than switching to Devanagari) and keep concrete numeric/state facts consistent with the user's prompt.
+   - [memory/add] Match the user's language and script strictly (e.g., Romanized Hindi/Hinglish stays in Romanized Hindi/Hinglish, not English or Devanagari), and finish every response completely without mid-sentence truncation.
+   - [memory/add] Start plan and execution answers with a direct, concise decision and rationale upfront, then state concrete next actions, dependencies, or verification proof before advancing.
+   - [memory/add] Never auto-adopt skills or run unapproved spend; explicitly ask for confirmation and state budget/scope limits before installing skills or executing paid steps.
+   - [memory/add] Warn in advance about key pitfalls—such as dependency cycles, unverified checkpoints, stale time-boxes, or sunk-cost continuation—and specify concrete stop, pause, or retry conditions.
+[sleep] staged: /home/hatch/workspace/.skillopt-sleep/staging/20261224-124416
+[sleep] review it, then: python -m skillopt_sleep adopt

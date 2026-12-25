@@ -1,3 +1,7 @@
 2026-12-23 21:53:46 IST kimi probe timeout x2 (90s each, retry after 60s) via proxy 18910 - still dead, comparison not run
 2026-12-24 03:53:25 IST kimi probe timeout x2 (90s each, retry after 60s) via proxy 18910 - still dead, comparison not run
 2026-12-24 09:53:11 IST kimi probe timeout x2 (90s each, retry after 60s) via proxy 18910 - still dead, comparison not run
+2026-12-24 15:53:11 IST kimi probe timeout x2 (90s each, retry after 60s) via proxy 18910 - still dead, comparison not run
+2026-12-24 21:53:27 IST kimi probe timeout x2 (90s each, retry after 60s) via proxy 18910 - still dead, comparison not run
+2026-12-24 22:52:03 IST kimi probe timeout x2 (90s each, retry after 60s) via proxy 18910 - still dead, user-requested check, comparison not run
+2026-12-25 03:51:56 IST kimi probe RemoteDisconnected 21.4s, retry after 60s timeout 90.1s via proxy 18910 - still dead, comparison not run
